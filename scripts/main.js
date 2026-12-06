@@ -8,63 +8,38 @@
  * Target: Foundry VTT V13
  */
 
-export const MODULE_ID = 'coc7-cthulhu-invictus';
+import { MODULE_ID } from './constants.js';
+export { MODULE_ID };
 
-// ── Lazy Imports (resolved after init) ──────────────────────────────────────
-let registerSettings;
-let injectInvictusTab;
-let initInvictusData;
-let getInvictusData;
-let InvictusCharacterSheet;
+import { registerSettings } from './settings.js';
+import { createInvictusSheetClass, TAB_TEMPLATE } from './sheets/InvictusCharacterSheet.js';
+import { initInvictusData, getInvictusData } from './data/StatusModel.js';
+import * as infection from './optional-rules/infection.js';
+import * as illOmens from './optional-rules/ill-omens.js';
+import * as faithAndLuck from './optional-rules/faith-and-luck.js';
+import * as augury from './optional-rules/augury.js';
 
-// Optional rule modules (loaded conditionally)
-let registerInfectionHooks;
-let registerIllOmensHooks;
-let registerFaithAndLuckHooks;
-let registerAuguryHooks;
+const { registerInfectionHooks } = infection;
+const { registerIllOmensHooks } = illOmens;
+const { registerFaithAndLuckHooks } = faithAndLuck;
+const { registerAuguryHooks } = augury;
+
+/** CoC7's default investigator sheet, which the Invictus sheet extends. */
+const COC7_SHEET_KEY = 'CoC7.CoC7ModelsActorCharacterSheetV3';
 
 // ═══════════════════════════════════════════════════════════════════════════
 //  INIT — fires during Game#initialize, before the world is ready
 // ═══════════════════════════════════════════════════════════════════════════
-Hooks.once('init', async () => {
+Hooks.once('init', () => {
   console.log(`${MODULE_ID} | Initialising Cthulhu Invictus module`);
 
   // ── Add body class for CSS theming ──────────────────────────────────────
   document.body.classList.add('coc7-cthulhu-invictus-active');
 
-  // Dynamic imports so the module tree is loaded only when Foundry is ready
-  const settingsModule = await import('./settings.js');
-  registerSettings = settingsModule.registerSettings;
-
-  const sheetModule = await import('./sheets/InvictusCharacterSheet.js');
-  injectInvictusTab = sheetModule.injectInvictusTab;
-  InvictusCharacterSheet = sheetModule.InvictusCharacterSheet;
-
-  const dataModule = await import('./data/StatusModel.js');
-  initInvictusData = dataModule.initInvictusData;
-  getInvictusData = dataModule.getInvictusData;
-
-  // Load optional rule modules
-  const infectionModule = await import('./optional-rules/infection.js');
-  registerInfectionHooks = infectionModule.registerInfectionHooks;
-
-  const illOmensModule = await import('./optional-rules/ill-omens.js');
-  registerIllOmensHooks = illOmensModule.registerIllOmensHooks;
-
-  const faithModule = await import('./optional-rules/faith-and-luck.js');
-  registerFaithAndLuckHooks = faithModule.registerFaithAndLuckHooks;
-
-  const auguryModule = await import('./optional-rules/augury.js');
-  registerAuguryHooks = auguryModule.registerAuguryHooks;
-
   // Register world-scope settings (optional rules, currency display, etc.)
   registerSettings();
 
-  // Register Handlebars template partials used by the Invictus tab
-  const templatePaths = [
-    `modules/${MODULE_ID}/templates/sheets/invictus-character.hbs`
-  ];
-  loadTemplates(templatePaths);
+  foundry.applications.handlebars.loadTemplates([TAB_TEMPLATE]);
 
   // ── Custom Handlebars Helpers ───────────────────────────────────────
   Handlebars.registerHelper('invictusLocalize', (key) => {
@@ -98,34 +73,19 @@ Hooks.once('ready', () => {
 
   console.log(`${MODULE_ID} | CoC7 system detected — Cthulhu Invictus is active`);
 
-  // ── Register Sheet Extension ────────────────────────────────────────────
-  // Find the CoC7 character sheet class and register our subclass
-  try {
-    const characterSheets = CONFIG.Actor.sheetClasses?.character ?? {};
-    let coc7SheetClass = null;
-
-    // CONFIG.Actor.sheetClasses.character is an object keyed by "scope.ClassName"
-    for (const [key, entry] of Object.entries(characterSheets)) {
-      if (key.startsWith('CoC7') && entry.cls) {
-        coc7SheetClass = entry.cls;
-        console.log(`${MODULE_ID} | Found CoC7 sheet class: ${key}`);
-        break;
-      }
-    }
-
-    if (coc7SheetClass) {
-      const DynamicInvictusSheet = InvictusCharacterSheet(coc7SheetClass);
-      Actors.registerSheet(MODULE_ID, DynamicInvictusSheet, {
-        types: ['character'],
-        makeDefault: true,
-        label: 'Cthulhu Invictus Character Sheet'
-      });
-      console.log(`${MODULE_ID} | Registered InvictusCharacterSheet as default character sheet`);
-    } else {
-      console.warn(`${MODULE_ID} | Could not find CoC7 character sheet class, using tab injection fallback`);
-    }
-  } catch (e) {
-    console.error(`${MODULE_ID} | Failed to register sheet extension, using tab injection fallback:`, e);
+  // ── Register the Invictus sheet ──────────────────────────────────────────
+  // Not earlier: CONFIG.Actor.sheetClasses is filled after `setup`, just before `ready`.
+  const base = CONFIG.Actor.sheetClasses.character?.[COC7_SHEET_KEY]?.cls;
+  if (base) {
+    foundry.applications.apps.DocumentSheetConfig.registerSheet(Actor, MODULE_ID, createInvictusSheetClass(base), {
+      types: ['character'],
+      makeDefault: true,
+      label: 'INVICTUS.Sheet.Label'
+    });
+    console.log(`${MODULE_ID} | Registered the Invictus character sheet (extends ${COC7_SHEET_KEY})`);
+  } else {
+    console.error(`${MODULE_ID} | ${COC7_SHEET_KEY} not found; the Invictus sheet is not available`);
+    if (game.user.isGM) ui.notifications.error(game.i18n.format('INVICTUS.Error.SheetNotFound', { sheet: COC7_SHEET_KEY }));
   }
 
   // ── Register Optional Rule Hooks ────────────────────────────────────
@@ -145,79 +105,24 @@ Hooks.once('ready', () => {
 
   // ── Expose public API for macros and external modules ───────────────
   game.modules.get(MODULE_ID).api = {
-    // Infection
-    treatInfection: async (...args) => {
-      const mod = await import('./optional-rules/infection.js');
-      return mod.treatInfection(...args);
-    },
-    resolveInfectionTreatment: async (...args) => {
-      const mod = await import('./optional-rules/infection.js');
-      return mod.resolveInfectionTreatment(...args);
-    },
-    // Omens
-    consultOmens: async (...args) => {
-      const mod = await import('./optional-rules/ill-omens.js');
-      return mod.consultOmens(...args);
-    },
-    clearOmenEffect: async (...args) => {
-      const mod = await import('./optional-rules/ill-omens.js');
-      return mod.clearOmenEffect(...args);
-    },
-    // Faith
-    spendFaith: async (...args) => {
-      const mod = await import('./optional-rules/faith-and-luck.js');
-      return mod.spendFaith(...args);
-    },
-    recoverFaith: async (...args) => {
-      const mod = await import('./optional-rules/faith-and-luck.js');
-      return mod.recoverFaith(...args);
-    },
-    // Augury
-    performAugury: async (...args) => {
-      const mod = await import('./optional-rules/augury.js');
-      return mod.performAugury(...args);
-    },
-    // Data
-    getInvictusData: (actor) => getInvictusData(actor)
+    treatInfection: infection.treatInfection,
+    resolveInfectionTreatment: infection.resolveInfectionTreatment,
+    consultOmens: illOmens.consultOmens,
+    clearOmenEffect: illOmens.clearOmenEffect,
+    spendFaith: faithAndLuck.spendFaith,
+    recoverFaith: faithAndLuck.recoverFaith,
+    performAugury: augury.performAugury,
+    getInvictusData,
+    AUGURY_TYPES: augury.AUGURY_TYPES,
+    OMEN_RESULTS: illOmens.OMEN_RESULTS,
+    INFECTION_STAGES: infection.INFECTION_STAGES
   };
-
-  // Populate enum constants on the API
-  import('./optional-rules/augury.js').then(m => {
-    game.modules.get(MODULE_ID).api.AUGURY_TYPES = m.AUGURY_TYPES;
-  });
-  import('./optional-rules/ill-omens.js').then(m => {
-    game.modules.get(MODULE_ID).api.OMEN_RESULTS = m.OMEN_RESULTS;
-  });
-  import('./optional-rules/infection.js').then(m => {
-    game.modules.get(MODULE_ID).api.INFECTION_STAGES = m.INFECTION_STAGES;
-  });
-});
-
-// ═══════════════════════════════════════════════════════════════════════════
-//  SHEET INJECTION — add the Invictus tab to CoC7 character sheets (fallback)
-// ═══════════════════════════════════════════════════════════════════════════
-
-// Hook into legacy Application-based sheet rendering (fallback for tab injection)
-Hooks.on('renderActorSheet', (app, html, data) => {
-  if (!injectInvictusTab) return;
-  const actor = app.actor ?? app.document;
-  if (actor?.type !== 'character') return;
-  injectInvictusTab(app, html, data);
-});
-
-// Also hook into ApplicationV2-based rendering (fallback for tab injection)
-Hooks.on('renderDocumentSheetV2', (app, html, data) => {
-  if (!injectInvictusTab) return;
-  const actor = app.document;
-  if (!actor || !(actor instanceof Actor) || actor.type !== 'character') return;
-  injectInvictusTab(app, html, data);
 });
 
 // ═══════════════════════════════════════════════════════════════════════════
 //  ACTOR CREATION — initialise Invictus data on new characters
 // ═══════════════════════════════════════════════════════════════════════════
 Hooks.on('createActor', async (actor, options, userId) => {
-  if (!initInvictusData) return;
   if (actor.type !== 'character') return;
   if (game.userId !== userId) return;
   await initInvictusData(actor);
@@ -241,9 +146,8 @@ Hooks.on(`${MODULE_ID}.settingChanged`, (key, value) => {
     if (fn) try { fn(); } catch (e) { /* may already be registered */ }
   }
 
-  // Re-render any open character sheets so the Invictus tab reflects the change
-  for (const actor of game.actors) {
-    const sheet = actor.sheet;
-    if (sheet?.rendered) sheet.render(false);
+  // Re-render open character sheets (world, token and compendium actors) so the Invictus tab reflects the change
+  for (const app of foundry.applications.instances.values()) {
+    if (app.rendered && app.document instanceof Actor && app.document.type === 'character') app.render();
   }
 });

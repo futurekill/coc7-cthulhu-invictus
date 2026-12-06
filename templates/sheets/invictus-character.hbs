@@ -1,5 +1,5 @@
 {{!-- Cthulhu Invictus — Character Sheet Tab Content --}}
-{{!-- Injected into the CoC7 character sheet as an additional "Invictus" tab --}}
+{{!-- Rendered by InvictusCharacterSheet into its "Invictus" tab section --}}
 
 <div class="invictus-tab">
 
@@ -9,19 +9,19 @@
     <div class="invictus-name-fields">
       <div class="invictus-field">
         <label>{{localize "INVICTUS.RomanName.Praenomen"}}</label>
-        <input type="text" name="invictus.romanName.praenomen"
+        <input type="text" name="{{flagPath}}.romanName.praenomen"
                value="{{invictus.romanName.praenomen}}"
                placeholder="e.g. Marcus" {{#unless isEditable}}disabled{{/unless}} />
       </div>
       <div class="invictus-field">
         <label>{{localize "INVICTUS.RomanName.Nomen"}}</label>
-        <input type="text" name="invictus.romanName.nomen"
+        <input type="text" name="{{flagPath}}.romanName.nomen"
                value="{{invictus.romanName.nomen}}"
                placeholder="e.g. Tullius" {{#unless isEditable}}disabled{{/unless}} />
       </div>
       <div class="invictus-field">
         <label>{{localize "INVICTUS.RomanName.Cognomen"}}</label>
-        <input type="text" name="invictus.romanName.cognomen"
+        <input type="text" name="{{flagPath}}.romanName.cognomen"
                value="{{invictus.romanName.cognomen}}"
                placeholder="e.g. Cicero" {{#unless isEditable}}disabled{{/unless}} />
       </div>
@@ -35,7 +35,7 @@
     <div class="invictus-status-row">
       <div class="invictus-field invictus-status-score">
         <label>{{localize "INVICTUS.Status.Label"}}</label>
-        <input type="number" name="invictus.status"
+        <input type="number" name="{{flagPath}}.status"
                value="{{invictus.status}}" min="0" max="100" step="1"
                {{#unless isEditable}}disabled{{/unless}} />
       </div>
@@ -47,7 +47,7 @@
 
       <div class="invictus-field invictus-infamy">
         <label>{{localize "INVICTUS.Status.Infamy"}}</label>
-        <input type="checkbox" name="invictus.infamy"
+        <input type="checkbox" name="{{flagPath}}.infamy"
                {{#if invictus.infamy}}checked{{/if}}
                {{#unless isEditable}}disabled{{/unless}} />
       </div>
@@ -77,7 +77,7 @@
     <h3 class="invictus-section-title">{{localize "INVICTUS.Religion.Title"}}</h3>
     <div class="invictus-field">
       <label>{{localize "INVICTUS.Religion.Label"}}</label>
-      <select name="invictus.religion" {{#unless isEditable}}disabled{{/unless}}>
+      <select name="{{flagPath}}.religion" {{#unless isEditable}}disabled{{/unless}}>
         <option value="">— {{localize "INVICTUS.Religion.None"}} —</option>
         {{#each religions}}
         <option value="{{this.key}}" {{#if this.selected}}selected{{/if}}>
@@ -95,13 +95,13 @@
     <div class="invictus-faith-row">
       <div class="invictus-field">
         <label>{{localize "INVICTUS.Faith.Current"}}</label>
-        <input type="number" name="invictus.faith.current"
+        <input type="number" name="{{flagPath}}.faith.current"
                value="{{invictus.faith.current}}" min="0" step="1"
                {{#unless isEditable}}disabled{{/unless}} />
       </div>
       <div class="invictus-field">
         <label>{{localize "INVICTUS.Faith.Max"}}</label>
-        <input type="number" name="invictus.faith.max"
+        <input type="number" name="{{flagPath}}.faith.max"
                value="{{invictus.faith.max}}" min="0" step="1"
                {{#unless isEditable}}disabled{{/unless}} />
       </div>

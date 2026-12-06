@@ -7,13 +7,14 @@ Based on the *7th Edition Guide to Cthulhu Invictus* by Golden Goblin Press.
 ## Requirements
 
 - **Foundry VTT** v13+
-- **Call of Cthulhu 7th Edition** system (`CoC7`) v0.10.0+ by the Miskatonic Investigative Society
+- **Call of Cthulhu 7th Edition** system (`CoC7`) 9.x by the Miskatonic Investigative Society (tested with 9.2). The
+  Invictus sheet extends CoC7's V3 investigator sheet (`CoC7ModelsActorCharacterSheetV3`).
 
 ## Features
 
 ### Character Sheet Extension
 
-An **Invictus** tab is injected into CoC7's character sheet (without replacing it), providing:
+The **Cthulhu Invictus Investigator** sheet is CoC7's V3 investigator sheet plus an **Invictus** tab (helmet ribbon), providing:
 
 - **Roman Name** fields (praenomen, nomen, cognomen)
 - **Status** score (0–100) with automatic social class derivation across 7 tiers (Infamy through Imperial)
@@ -45,10 +46,32 @@ Four toggleable optional rule systems, each controlled by world-scope settings:
 ### Technical Architecture
 
 - **ESModules** with dynamic lazy imports for all subsystems
-- **Flag-based data storage** — Invictus data stored via `actor.setFlag()`, never modifying CoC7 system data
-- **Hook-driven** — Uses `renderActorSheet` for sheet injection, with `renderDocumentSheetV2` future-proofing
+- **Sheet subclass** — `InvictusCharacterSheet` extends CoC7's V3 investigator sheet (ApplicationV2). It adds its tab
+  through `_prepareContext` / `_renderHTML` and validates its fields in `_prepareSubmitData`. It is registered at
+  `ready`, because CoC7 does not export its sheet classes.
+- **Flag-based data storage** — see "Data storage" below; CoC7 system data is never changed
 - **Public API** at `game.modules.get('coc7-cthulhu-invictus').api` for macro and external access
 - **LevelDB compendium packs** with `_source/` JSON files for version control
+
+## Character Sheet
+
+- The module registers **Cthulhu Invictus Investigator** as a character sheet. It is the default where the world has
+  no saved default sheet for characters. Otherwise choose it per actor (sheet header → Sheet Configuration) or for
+  the world (Configure Settings → Core → Configure Default Sheets).
+- The plain CoC7 sheets (V2, V3, Summarized) show no Invictus tab.
+- Known limit: an actor whose sheet object was created before the module registered its sheet keeps the old sheet
+  until the next reload.
+
+## Data storage
+
+Invictus data lives in the actor flag `flags.coc7-cthulhu-invictus.invictus`:
+`{status, infamy, religion, faith: {current, max}, romanName: {praenomen, nomen, cognomen}}`.
+Every write is validated against the `InvictusActorData` DataModel and replaces the whole object.
+
+**Deviation from the spec (2.2, 3.1.2):** the spec asks for a TypeDataModel on the actor. A module can only do that by
+replacing CoC7's character data model, which the spec also forbids, and CoC7's model drops an unknown
+`system.invictus` key when this module is disabled (checked live), so a duplicate, export or compendium import would
+lose the data. Flags keep the data safe when the module is off.
 
 ## Installation
 
@@ -75,11 +98,12 @@ coc7-cthulhu-invictus/
 ├── module.json                          # Foundry manifest
 ├── scripts/
 │   ├── main.js                          # Entry point, hooks, public API
+│   ├── constants.js                     # MODULE_ID
 │   ├── settings.js                      # World-scope setting registration
 │   ├── data/
 │   │   └── StatusModel.js               # Status tiers, wealth derivation, flag helpers
 │   ├── sheets/
-│   │   └── InvictusCharacterSheet.js    # Tab injection into CoC7 sheets
+│   │   └── InvictusCharacterSheet.js    # Invictus sheet (subclass of CoC7's V3 sheet)
 │   └── optional-rules/
 │       ├── infection.js                 # Wound infection system
 │       ├── ill-omens.js                 # Omen consultation system

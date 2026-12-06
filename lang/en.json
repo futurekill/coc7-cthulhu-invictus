@@ -1,7 +1,9 @@
 {
   "INVICTUS.Tab.Label": "Invictus",
+  "INVICTUS.Sheet.Label": "Cthulhu Invictus Investigator",
 
   "INVICTUS.Error.RequiresCoC7": "Cthulhu Invictus requires the Call of Cthulhu 7th Edition (CoC7) system. Please install and activate CoC7.",
+  "INVICTUS.Error.SheetNotFound": "Cthulhu Invictus: the CoC7 investigator sheet ({sheet}) was not found. The Invictus sheet is not available. Check the CoC7 system version.",
 
   "INVICTUS.RomanName.Title": "Roman Name",
   "INVICTUS.RomanName.Praenomen": "Praenomen",

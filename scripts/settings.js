@@ -93,7 +93,10 @@ export function registerSettings() {
       sestertii: 'Sestertii',
       ses: 'ses.'
     },
-    requiresReload: false
+    requiresReload: false,
+    onChange: (value) => {
+      Hooks.callAll(`${MODULE_ID}.settingChanged`, 'currencyUnit', value);
+    }
   });
 }
 

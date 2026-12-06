@@ -1,24 +1,14 @@
 /**
- * StatusModel — TypeDataModel extension for the Cthulhu Invictus Status system.
+ * StatusModel — the Cthulhu Invictus Status system and its data on actors.
  *
- * This model is NOT a standalone TypeDataModel registered as a document subtype.
- * Instead it is applied as additional data on CoC7 actor documents via
- * actor.flags or (preferably) by extending the CoC7 actor data model at init.
+ * CoC7 owns the Actor schema, so Invictus data lives in the flag
+ * actor.flags['coc7-cthulhu-invictus'].invictus. Every write goes through
+ * normalizeInvictusData(), which validates against the InvictusActorData
+ * DataModel, and replaces the whole flag object ("==" key) so stale keys go.
  *
- * Because CoC7 owns the Actor data schema, we store Invictus-specific fields
- * under a namespaced flag path:  actor.flags['coc7-cthulhu-invictus'].invictus
- *
- * The StatusModel class provides:
- *  - Schema definition (status, faith, religion, roman name fields)
- *  - Derived data computation (social class label, wealth values)
- *  - Validation (status clamped 0–100)
- *  - Migration support for future schema changes
- *
- * NOTE: The spec recommends TypeDataModel over flags for persistent mechanical
- * data. However, since we are a *module* extending a *system* (not defining our
- * own Actor subtypes), we use a DataModel attached via flags as the cleanest
- * non-invasive approach. If CoC7 exposes a formal extension API in the future,
- * this can be migrated.
+ * Deviation from spec 2.2 / 3.1.2 (TypeDataModel on the actor): adding
+ * system.invictus would mean replacing CoC7's character model, and CoC7's model
+ * drops unknown system keys when this module is disabled (data loss on copy).
  */
 
 const MODULE_ID = 'coc7-cthulhu-invictus';
@@ -40,7 +30,7 @@ export const STATUS_TIERS = [
  * @returns {object} The matching tier definition.
  */
 export function getTierForStatus(status) {
-  const clamped = Math.clamped(Math.round(status), 0, 100);
+  const clamped = Math.clamp(Math.round(status), 0, 100);
   return STATUS_TIERS.find(t => clamped >= t.min && clamped <= t.max) ?? STATUS_TIERS[0];
 }
 
@@ -140,7 +130,7 @@ export class InvictusActorData extends foundry.abstract.DataModel {
  */
 export function deriveWealth(status) {
   const tier = getTierForStatus(status);
-  const clamped = Math.clamped(Math.round(status), 0, 100);
+  const clamped = Math.clamp(Math.round(status), 0, 100);
   return {
     tier,
     socialClassLabel: tier.label,
@@ -154,8 +144,38 @@ export function deriveWealth(status) {
 // ── Flag Accessors ──────────────────────────────────────────────────────────
 
 /**
+ * Merge a partial Invictus object over the current one, coerce and clamp the
+ * values, and validate the result against InvictusActorData.
+ * Unknown keys are dropped. Throws if the result is invalid.
+ * @param {object} [partial]  Changed fields (may be nested, e.g. {faith: {current: 2}}).
+ * @param {object|null} [current]  The stored flag object, if any.
+ * @returns {object} A complete, valid Invictus data object.
+ */
+export function normalizeInvictusData(partial = {}, current = null) {
+  const opts = { insertKeys: false, insertValues: false, inplace: false };
+  const defaults = new InvictusActorData().toObject();
+  // mergeObject lets a stored null or scalar replace a nested object: put the defaults back.
+  const repair = (d) => {
+    for (const k of ['faith', 'romanName']) {
+      if (foundry.utils.getType(d[k]) !== 'Object') d[k] = foundry.utils.deepClone(defaults[k]);
+    }
+    return d;
+  };
+  let data = repair(foundry.utils.mergeObject(defaults, current ?? {}, opts));
+  data = repair(foundry.utils.mergeObject(data, partial ?? {}, opts));
+  const toInt = (v, min, max = Infinity) => Math.clamp(Math.round(Number(v) || 0), min, max);
+  data.status = toInt(data.status, 0, 100);
+  data.infamy = Boolean(data.infamy);
+  data.faith.current = toInt(data.faith.current, 0);
+  data.faith.max = toInt(data.faith.max, 0);
+  data.religion = String(data.religion ?? '');
+  for (const k of ['praenomen', 'nomen', 'cognomen']) data.romanName[k] = String(data.romanName[k] ?? '').trim();
+  return new InvictusActorData(data).toObject();
+}
+
+/**
  * Retrieve the Invictus data object from an actor's flags.
- * Returns a plain object (not a DataModel instance).
+ * Returns a plain object (not a DataModel instance), or null if never set.
  * @param {Actor} actor
  * @returns {object|null}
  */
@@ -164,34 +184,23 @@ export function getInvictusData(actor) {
 }
 
 /**
- * Write updated Invictus data to an actor's flags.
- * Merges with existing data (Foundry flag merge behaviour).
+ * Write Invictus data: merges `partial` over the stored data, validates it,
+ * and replaces the whole flag object.
  * @param {Actor} actor
- * @param {object} data - Partial or full Invictus data object.
+ * @param {object} partial - Changed fields.
  * @returns {Promise<Actor>}
  */
-export async function setInvictusData(actor, data) {
-  return actor.setFlag(MODULE_ID, 'invictus', data);
+export async function setInvictusData(actor, partial) {
+  const data = normalizeInvictusData(partial, getInvictusData(actor));
+  return actor.update({ [`flags.${MODULE_ID}.==invictus`]: data });
 }
 
 /**
- * Initialise default Invictus data on a newly created actor if it doesn't
- * already have the flag. Called from a preCreateActor or createActor hook.
+ * Initialise default Invictus data on a new actor that has none.
  * @param {Actor} actor
  * @returns {Promise<Actor>}
  */
 export async function initInvictusData(actor) {
-  const existing = getInvictusData(actor);
-  if (existing) return actor;
-
-  const schema = InvictusActorData.defineSchema();
-  const defaults = {};
-  for (const [key, field] of Object.entries(schema)) {
-    defaults[key] = field.initial ?? field.getInitialValue?.() ?? null;
-  }
-  // Build nested defaults manually for SchemaFields
-  defaults.faith = { current: 0, max: 0 };
-  defaults.romanName = { praenomen: '', nomen: '', cognomen: '' };
-
-  return setInvictusData(actor, defaults);
+  if (getInvictusData(actor)) return actor;
+  return setInvictusData(actor, {});
 }
