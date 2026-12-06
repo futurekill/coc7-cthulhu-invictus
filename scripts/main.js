@@ -13,6 +13,8 @@ export { MODULE_ID };
 
 import { registerSettings } from './settings.js';
 import { applyTheme } from './theme.js';
+import { registerDice } from './dice.js';
+import { migrateArt } from './migrate-art.js';
 import { createInvictusSheetClass, TAB_TEMPLATE } from './sheets/InvictusCharacterSheet.js';
 import { initInvictusData, getInvictusData } from './data/StatusModel.js';
 import * as infection from './optional-rules/infection.js';
@@ -24,6 +26,9 @@ const { registerInfectionHooks } = infection;
 const { registerIllOmensHooks } = illOmens;
 const { registerFaithAndLuckHooks } = faithAndLuck;
 const { registerAuguryHooks } = augury;
+
+// Dice So Nice colour sets (only fires when Dice So Nice is active).
+Hooks.once('diceSoNiceReady', dice3d => registerDice(dice3d));
 
 /** CoC7's default investigator sheet, which the Invictus sheet extends. */
 const COC7_SHEET_KEY = 'CoC7.CoC7ModelsActorCharacterSheetV3';
@@ -90,6 +95,9 @@ Hooks.once('ready', () => {
     console.error(`${MODULE_ID} | ${COC7_SHEET_KEY} not found; the Invictus sheet is not available`);
     if (game.user.isGM) ui.notifications.error(game.i18n.format('INVICTUS.Error.SheetNotFound', { sheet: COC7_SHEET_KEY }));
   }
+
+  // ── Point old placeholder icons in this world at the new art (once, GM only) ──
+  migrateArt().catch(e => console.error(`${MODULE_ID} | Art migration failed:`, e));
 
   // ── Register Optional Rule Hooks ────────────────────────────────────
   // Each registration function checks its own setting before activating

@@ -100,6 +100,14 @@ export function registerSettings() {
     }
   });
 
+  // ── Hidden: last art migration run on this world (scripts/migrate-art.js) ──
+  game.settings.register(MODULE_ID, 'artVersion', {
+    scope: 'world',
+    config: false,
+    type: Number,
+    default: 0
+  });
+
   // ── Display: Interface Theme (per player) ─────────────────────────────
   game.settings.register(MODULE_ID, 'theme', {
     name: game.i18n.localize('INVICTUS.Settings.Theme.Name'),

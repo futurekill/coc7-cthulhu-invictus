@@ -136,6 +136,23 @@ sheets, the sidebar and chat cards:
   font sizes, borders and some spacing of chat cards and headers. Known limit: CoC7's own skill icon squares and
   weapon toggle buttons keep CoC7's colours.
 
+### Dice So Nice
+
+With the [Dice So Nice](https://foundryvtt.com/packages/dice-so-nice) module active (optional, verified 5.3.4),
+five dice colour sets match the themes. Pick one in Dice So Nice's 3D Dice Settings under **Cthulhu Invictus**.
+A player who has not picked dice gets the set of their interface theme.
+
+| Dice | Body | Numbers | Font |
+|---|---|---|---|
+| Imperial | white marble, gold edges | gold, dark outline | Cinzel |
+| Scriptorium | parchment | red ink | IM Fell English |
+| Legion | bronze metal | ivory, oxblood outline | Marcellus SC |
+| Mosaic | lapis tesserae | ivory | Marcellus |
+| Tenebrae | dark wax | verdigris | Cormorant Garamond |
+
+With Dice So Nice active, the five dice fonts load at start (from the module, never from the web), whatever the
+theme style.
+
 ## Project Structure
 
 ```

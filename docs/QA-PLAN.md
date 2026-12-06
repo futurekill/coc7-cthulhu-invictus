@@ -108,6 +108,8 @@ Core → User Interface → Applications / Interface (light or dark each).
 | T5 | Keyboard | Tab through sheet inputs, tabs and chat buttons: a 2 px ring in the theme's focus colour. |
 | T6 | Network | Default and Colours only fetch no `assets/fonts/` file; Full skin fetches only its theme's faces; no module request leaves the Foundry host. |
 | T7 | Scope check (snippet below) | `bad` is empty. |
+| T8 | Dice So Nice active (verified 5.3.4) | 3D Dice Settings lists 5 sets under "Cthulhu Invictus". In the preview each set shows its texture (marble veins, tiles, wax), font and readable numbers. A player with theme Legion and no dice choice rolls Legion dice. Without Dice So Nice: no errors. T6 exception: with Dice So Nice active, the five dice fonts load at start. |
+| T9 | Art migration | In a world from 0.4.0 with a compendium weapon on an actor, a chat card showing it, and a bestiary token on a scene: after the update the GM's load sets `artVersion` 1; the item, card and token show the new art; reload: no 404s. |
 
 ```js
 // T7 — every selector in themes.css starts with body.inv- (uses the browser's own CSS parser)

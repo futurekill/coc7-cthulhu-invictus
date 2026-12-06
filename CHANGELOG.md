@@ -11,6 +11,13 @@ All notable changes to the Cthulhu Invictus Foundry VTT module will be documente
   - 6 Active Effect icons for the Ill Omens and Infection optional rules (the files were missing).
   - 71 item icons (weapons, armour, equipment, occupations, skills, tomes) replace the placeholder SVGs.
 - The shield weapons and the Fighting (Shield) skills use the matching shield icon instead of Foundry's generic one.
+- Dice So Nice colour sets (when Dice So Nice is active): Imperial, Scriptorium, Legion, Mosaic and Tenebrae, in the
+  theme's colours and font, listed under "Cthulhu Invictus". Three textures of our own (white marble, mosaic
+  tesserae, wax tablet). The set that matches a player's interface theme becomes that player's default until they
+  pick their own. `module.json` now recommends Dice So Nice (verified 5.3.4).
+- One-time world migration (GM, on load): world actors, their items, world items, placed tokens (including the
+  image and item overrides of unlinked tokens) and chat messages that point to the old `.svg` icons or to the
+  missing `default.webp` token now point to the new art. Compendiums you made yourself are not changed.
 
 ### Removed
 - The placeholder SVG icons (`assets/icons/**/*.svg`), replaced by WebP files.

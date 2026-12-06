@@ -154,3 +154,9 @@ Painterly fantasy RPG illustration, rich oil-paint brushwork, soft directional c
 
 Tokens: the portrait is cropped to a 400 px circle and given a dark-brown and gold ring (ImageMagick).
 Keep new art in the same style block so the set stays consistent.
+
+## Dice textures
+
+`assets/dice/marble.webp`, `tesserae.webp` and `wax.webp` are greyscale textures for the Dice So Nice colour sets
+(`scripts/dice.js`). They were generated the same way (seamless, evenly lit, greyscale) and then lightened with
+ImageMagick so that Dice So Nice's multiply blend keeps the dice colour.

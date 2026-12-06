@@ -85,6 +85,10 @@
   "INVICTUS.Theme.Legion": "Legion (bronze and oxblood)",
   "INVICTUS.Theme.Mosaic": "Mosaic (tesserae)",
   "INVICTUS.Theme.Tenebrae": "Tenebrae (wax tablet and verdigris)",
+  "INVICTUS.Dice.Category": "Cthulhu Invictus",
+  "INVICTUS.Dice.Texture.Marble": "White marble (Invictus)",
+  "INVICTUS.Dice.Texture.Tesserae": "Mosaic tesserae (Invictus)",
+  "INVICTUS.Dice.Texture.Wax": "Wax tablet (Invictus)",
   "INVICTUS.ThemeStyle.Colours": "Colours only",
   "INVICTUS.ThemeStyle.Skin": "Full skin",
 

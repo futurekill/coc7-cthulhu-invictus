@@ -17,6 +17,17 @@
           "verified": "9.2"
         }
       }
+    ],
+    "recommends": [
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "reason": "Adds five Cthulhu Invictus dice colour sets that match the interface themes.",
+        "compatibility": {
+          "minimum": "5.0",
+          "verified": "5.3.4"
+        }
+      }
     ]
   },
   "authors": [
