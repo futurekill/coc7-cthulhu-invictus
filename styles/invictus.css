@@ -411,6 +411,19 @@ select:focus {
   box-shadow: 0 0 8px rgba(139, 26, 26, 0.4), inset 0 0 4px rgba(196, 160, 53, 0.2);
 }
 
+/* CoC7 sheets size their fields tightly (a 24 px characteristic in a 35 px box). The padding and border above
+   made two-digit values overflow, so inside CoC7 sheets these fall back to CoC7's own values (the system layer).
+   Colours stay. Our own Invictus tab keeps its rules. */
+.application.coc7-sheet :is(input[type="text"], input[type="number"]):not(.invictus-tab *) {
+  padding: revert-layer;
+  border-width: revert-layer;
+}
+
+/* The grid and flex rows shrink these boxes when a theme's Full skin font is wider. A floor in `ch` (the width of
+   "0" in the box's own font) keeps two digits, and a roll such as "1D10", visible in every theme. */
+.application.coc7-sheet .characteristic-score { min-width: calc(2ch + 6px); }
+.application.coc7-sheet .san-check input.detail-value { min-width: calc(5ch + 6px); }
+
 textarea {
   border: 2px solid var(--inv-gold-dark);
   background: var(--inv-parchment);

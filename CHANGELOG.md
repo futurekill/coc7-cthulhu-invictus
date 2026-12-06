@@ -4,6 +4,15 @@ All notable changes to the Cthulhu Invictus Foundry VTT module will be documente
 
 ## [Unreleased]
 
+## [0.5.2] - 2026-12-06
+
+### Fixed
+- Character sheets: two-digit characteristics (STR, CON, …) were cut off ("55" showed as "5"). The module's general
+  input padding and border also applied inside CoC7's tight stat boxes; inside CoC7 sheets those fields now use
+  CoC7's own padding and border (colours unchanged). In Full skin themes the characteristic boxes and a creature's
+  Sanity-loss fields also get a minimum width, so wider theme fonts no longer squeeze them. Checked on the V3, V2
+  and creature sheets, every theme and style, light and dark.
+
 ## [0.5.1] - 2026-12-06
 
 ### Fixed
