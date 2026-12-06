@@ -1,5 +1,5 @@
 /**
- * One-time world migration for the painted art that followed 0.4.0 (CHANGELOG): the placeholder icons
+ * One-time world migration for the 0.5.0 painted art (CHANGELOG): the placeholder icons
  * `assets/icons/<group>/<name>.svg` became `.webp` (bestiary icons moved to `assets/art/bestiary/`), and creature
  * tokens that point to the never-shipped `assets/tokens/bestiary/default.webp` get their own token.
  * Rewrites world actors (and their items), world items, placed tokens and the HTML of chat messages. Runs once, on

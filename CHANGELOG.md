@@ -4,6 +4,8 @@ All notable changes to the Cthulhu Invictus Foundry VTT module will be documente
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-06
+
 ### Added
 - Painted art for the whole module, made with image generation from our own prompts (listed in `docs/ART.md`):
   - 30 creature portraits (actor images) and 30 round tokens with a gold ring, drawn from the bestiary
