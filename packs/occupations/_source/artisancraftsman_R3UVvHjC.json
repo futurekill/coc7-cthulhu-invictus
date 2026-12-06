@@ -3,7 +3,7 @@
   "_key": "!items!3OHyQnWTnTf7cmro",
   "name": "Artisan/Craftsman",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.webp",
   "system": {
     "description": {
       "value": "<p>Highly trained creator of in-demand items including sculpture, pottery, clothing, metalwork, or other crafts, possibly a recently freed slave.</p><p><strong>Skill Points:</strong> EDU x 2 + (DEX x 2 or POW x 2)</p><p><strong>Suggested Contacts:</strong> Patrons of the arts, merchants, caravanners</p><p><strong>Occupation Skills (book p. 26):</strong> Art/Craft; Charm; Empire; Fast Talk; Persuade; Read/Write Language</p>",

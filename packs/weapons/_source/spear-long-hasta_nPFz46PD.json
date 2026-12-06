@@ -3,7 +3,7 @@
   "_key": "!items!nPFz46PDjqipVJIq",
   "name": "Spear, long (hasta)",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/spear-long-hasta.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/spear-long-hasta.webp",
   "system": {
     "description": {
       "value": "<p>Longer heavier spear for two hands</p><p>Book p. 54: 1D10+DB, 2 hands, Long, parry No (15 HP), 50 sestertii.</p>",

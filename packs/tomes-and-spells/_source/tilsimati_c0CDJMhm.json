@@ -3,7 +3,7 @@
   "_key": "!items!c0CDJMhmgNkRXU8G",
   "name": "Tilsimati",
   "type": "book",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/book.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/book.webp",
   "system": {
     "description": {
       "value": "<p>Only a few copies of this very rare text are known to exist. The oldest, in Sumerian, is written on clay tablets, and later Aramaic and Greek copies are on parchment scrolls. The text describes a number of powerful symbols and gives detailed instructions on inscribing them to form protective wards, glyphs, and amulets. This text is rare because most copies are deliberately destroyed by members of various cults seeking to limit the defenses against their own dark arts and dread masters.</p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Sumerian, Aramaic, and Greek</td></tr>\n<tr><td><strong>Author</strong></td><td>Unknown</td></tr>\n<tr><td><strong>Date</strong></td><td>4th millennium B.C.</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>1D8</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+2/+4 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>18</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>20</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Create Amulet</li>\n<li>Create Bulla</li>\n<li>Create Charm</li>\n<li>Create Sign of Barzai</li>\n<li>Elder Sign</li>\n</ul>",

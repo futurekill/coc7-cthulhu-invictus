@@ -3,7 +3,7 @@
   "_key": "!items!5NJpk14KWAw682A4",
   "name": "Empire",
   "type": "skill",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/skills/empire.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/skills/empire.webp",
   "system": {
     "description": {
       "value": "<p>Basic knowledge of the empire: its geography, cultures, laws, government, history, religions and mythology; where to get a permit and who to bribe (book p. 44).</p><p>Base: 25% if the investigator grew up in a city, 15% if rural, 0% if from outside the Empire. The skill item uses the city value; set the rural or foreign value on the sheet.</p>",

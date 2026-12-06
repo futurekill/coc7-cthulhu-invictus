@@ -3,7 +3,7 @@
   "_key": "!items!MU8jARrWKKPUVD0l",
   "name": "Shield, Small",
   "type": "weapon",
-  "img": "icons/svg/shield.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/small-shield.webp",
   "system": {
     "description": {
       "value": "<p>A shield used as a weapon to bash or fight back, with Fighting (Shield, Small). When fighting back with a shield, a draw keeps the shield's armour; an attacker with a higher level of success gets past it.</p><p>Book p. 52: 1D3+DB, base 15%. Buy the shield itself from the armour pack.</p>",

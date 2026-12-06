@@ -3,7 +3,7 @@
   "_key": "!items!sb1QzraK3RXVd6MV",
   "name": "Riding Gear",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/camping.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/camping.webp",
   "system": {
     "description": {
       "value": "<p>Basic saddle, saddle blanket, and bridle</p>",

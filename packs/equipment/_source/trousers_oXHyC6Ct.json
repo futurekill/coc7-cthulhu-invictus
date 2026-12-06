@@ -3,7 +3,7 @@
   "_key": "!items!oXHyC6Ct3LBtKNdN",
   "name": "Trousers",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/clothing.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/clothing.webp",
   "system": {
     "description": {
       "value": "<p>Barbarian clothing, generally frowned upon</p>",

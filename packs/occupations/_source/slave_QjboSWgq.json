@@ -3,7 +3,7 @@
   "_key": "!items!N7BRBxnr0BsPUwJs",
   "name": "Slave",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/civic.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/civic.webp",
   "system": {
     "description": {
       "value": "<p>Life not your own, belonging to master or mistress; work their behalf dreaming of freedom; earn coin toward manumission if allowed.</p><p><strong>Skill Points:</strong> EDU x 2 + (STR x 2 or APP x 2)</p><p><strong>Suggested Contacts:</strong> Slavers, overseers, your master</p><p><strong>Occupation Skills (book p. 36):</strong> Art/Craft; Charm; Empire; Insight; Natural World; Stealth; +3 any</p>",

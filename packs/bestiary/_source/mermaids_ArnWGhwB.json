@@ -3,7 +3,7 @@
   "_key": "!actors!ArnWGhwBhsRRLFHQ",
   "name": "Mermaids",
   "type": "creature",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/mermaids.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/art/bestiary/mermaids.webp",
   "system": {
     "characteristics": {
       "str": {
@@ -249,7 +249,7 @@
     "displayName": 20,
     "actorLink": false,
     "texture": {
-      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/default.webp"
+      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/mermaids.webp"
     },
     "disposition": -1,
     "displayBars": 20,

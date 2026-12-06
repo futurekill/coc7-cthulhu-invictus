@@ -3,7 +3,7 @@
   "_key": "!items!0CwFtQ9Gd5j0V0An",
   "name": "Contact Walker in the Wastes (Contact Gnoph-Keh)",
   "type": "spell",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.webp",
   "system": {
     "castingTime": "See source",
     "costs": {

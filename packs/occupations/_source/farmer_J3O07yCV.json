@@ -3,7 +3,7 @@
   "_key": "!items!n1e0MOcyCj7sSyVZ",
   "name": "Farmer",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.webp",
   "system": {
     "description": {
       "value": "<p>Till earth, plant seeds, harvest crops that feed empire; work with wheat, olives, grapes, and orchards; noble and honorable calling.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Merchants, crafts people, local public officials, publicans, caravanners</p><p><strong>Occupation Skills (book p. 30):</strong> Accounting; Art/Craft; Charm; First Aid; Natural World; Repair/Devise; Track</p>",

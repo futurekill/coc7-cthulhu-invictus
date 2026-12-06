@@ -3,7 +3,7 @@
   "_key": "!items!K8ffUF0eWIXiiQE8",
   "name": "Bow",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/bow.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/bow.webp",
   "system": {
     "description": {
       "value": "<p>Standard bow, arrows break 65% of the time</p><p>Book p. 55: 1D8, 60 yds, 1 per round, 60 sestertii. Half damage bonus (thrown weapons, bows and slings; Keeper Rulebook p. 409).</p>",

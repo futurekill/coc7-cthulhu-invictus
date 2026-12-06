@@ -3,7 +3,7 @@
   "_key": "!items!JWIyD7u3mSpKyo2X",
   "name": "Horse (mount)",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/animal.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/animal.webp",
   "system": {
     "description": {
       "value": "<p>Horse trained as a mount</p>",

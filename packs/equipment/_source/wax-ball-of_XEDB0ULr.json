@@ -3,7 +3,7 @@
   "_key": "!items!XEDB0ULru2p17fr4",
   "name": "Wax, ball of",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/misc.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/misc.webp",
   "system": {
     "description": {
       "value": "<p>Fist-sized ball of wax for various uses</p>",

@@ -3,7 +3,7 @@
   "_key": "!items!YHE7HH57hAWk1EqG",
   "name": "Surgeon",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.webp",
   "system": {
     "description": {
       "value": "<p>Embrace new methods cutting into body to repair damage; most call you butcher; develop new methods while saving lives.</p><p><strong>Skill Points:</strong> EDU x 2 + DEX x 2</p><p><strong>Suggested Contacts:</strong> Anyone who needs proper medical attention (which is everyone), apothecaries</p><p><strong>Occupation Skills (book p. 37):</strong> Accounting; Art/Craft (Potions); Charm; First Aid; Insight; Library Use; Medicine; Read/Write Language</p>",

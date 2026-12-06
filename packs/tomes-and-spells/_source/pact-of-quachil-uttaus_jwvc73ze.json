@@ -3,7 +3,7 @@
   "_key": "!items!jwvc73zepLiPUnHs",
   "name": "Pact of Quachil Uttaus",
   "type": "spell",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.webp",
   "system": {
     "castingTime": "See source",
     "costs": {

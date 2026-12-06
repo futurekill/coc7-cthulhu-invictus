@@ -3,7 +3,7 @@
   "_key": "!items!mPOcP1fh1JG8Wslo",
   "name": "Chant of Thoth",
   "type": "spell",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.webp",
   "system": {
     "castingTime": "See source",
     "costs": {

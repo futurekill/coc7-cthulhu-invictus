@@ -3,7 +3,7 @@
   "_key": "!items!Fe7GNBOpLDPnfHyq",
   "name": "Vigilis",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/military.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/military.webp",
   "system": {
     "description": {
       "value": "<p>Fight fires as primary duty in richly appointed barracks; secondary role as policeman issuing beatings for minor offenses; unpopular.</p><p><strong>Skill Points:</strong> EDU x 2 + (STR x 2 or DEX x 2)</p><p><strong>Suggested Contacts:</strong> Local officials, merchants, area residents, thieves, criminal collegium members</p><p><strong>Occupation Skills (book p. 37):</strong> Climb; Empire; Fighting (Axe or Pick); Fighting (Club or Whip); First Aid; Insight; Natural World; Spot Hidden</p><p>Vigilis: \"Fighting (Axe or Pick)\" is Fighting (Axe), as no Pick skill exists (p. 53); \"Fighting (Club or Whip)\" is Fighting (Brawl) (clubs, p. 53) or Fighting (Whip).</p>",

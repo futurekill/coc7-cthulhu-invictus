@@ -3,7 +3,7 @@
   "_key": "!items!saberNukI7d0tGo5",
   "name": "Fighting (Shield, Improvised)",
   "type": "skill",
-  "img": "icons/svg/shield.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/improvised-shield.webp",
   "system": {
     "description": {
       "value": "<p>Anything not made as a shield but used as one (a chair, a small door, a large branch).</p><p>Fighting (Shield) blocks attacks instead of Dodge (later attacks that round get one bonus die; not against missiles) and attacks or fights back with the shield. Each shield type is its own skill; an unfamiliar type uses its base score (book pp. 52–53). Base 10%.</p>",

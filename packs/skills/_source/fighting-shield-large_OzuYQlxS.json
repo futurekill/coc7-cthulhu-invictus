@@ -3,7 +3,7 @@
   "_key": "!items!OzuYQlxS2jEIFNoe",
   "name": "Fighting (Shield, Large)",
   "type": "skill",
-  "img": "icons/svg/shield.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/large-shield.webp",
   "system": {
     "description": {
       "value": "<p>Covers chin to ankles; the legion shield. Can block melee attacks on companions beside the wielder.</p><p>Fighting (Shield) blocks attacks instead of Dodge (later attacks that round get one bonus die; not against missiles) and attacks or fights back with the shield. Each shield type is its own skill; an unfamiliar type uses its base score (book pp. 52–53). Base 15%.</p>",

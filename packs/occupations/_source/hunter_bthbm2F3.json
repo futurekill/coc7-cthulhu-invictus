@@ -3,7 +3,7 @@
   "_key": "!items!Tb3p9x2OU8nRYXv1",
   "name": "Hunter",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/travel.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/travel.webp",
   "system": {
     "description": {
       "value": "<p>Catch animals for market, supply exotic pets, sell to arenas, lead wealthy clients on staged hunts; manage both wilderness and business.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Merchants, barbarians, local guides, gladiatorial games promoters</p><p><strong>Occupation Skills (book p. 32):</strong> Accounting; Charm; Other Kingdom; Natural World; Navigate; Ranged Weapon (Bow or Spear or Net); Spot Hidden; Track; Throw</p><p>Hunter: the book lists \"Ranged Weapon (Bow or Spear or Net)\"; a spear uses Fighting (Spear) (p. 53), so the choice is Ranged Weapons (Bow), Fighting (Spear) or Ranged Weapons (Net).</p>",

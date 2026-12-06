@@ -3,7 +3,7 @@
   "_key": "!items!qgxQfE5BgW0gY2S6",
   "name": "Create Amulet",
   "type": "spell",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.webp",
   "system": {
     "description": {
       "value": "<p><strong>Reference only.</strong> The Invictus guide names this spell (p. 66) and gives its rules in the Grand Grimoire of Cthulhu Mythos Magic, p. 82. Take casting time and costs from there.</p><p><em>Referenced in Tilsimati tome; enables creation of magical amulets</em></p>\n<hr/>\n<table>\n<tr><td><strong>Source</strong></td><td>Grand Grimoire of Cthulhu Mythos Magic, p. 82; listed in the Invictus guide p. 66.</td></tr>\n<tr><td><strong>Origin</strong></td><td>Invictus-appropriate spell</td></tr>\n<tr><td><strong>Effect</strong></td><td>Creates protective amulets</td></tr>\n</table><p>Found in: Tilsimati (p. 70).</p>",

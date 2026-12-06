@@ -3,7 +3,7 @@
   "_key": "!items!WC7by3yteOBcRsrs",
   "name": "Druid",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/religious.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/religious.webp",
   "system": {
     "description": {
       "value": "<p>Member of religious order of Celtic peoples; symbol of culture and identity; hunted by Romans; keep faith and people&#x27;s allegiance secret.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Bards, barbarians, skops, soothsayers</p><p><strong>Occupation Skills (book p. 30):</strong> Insight; Natural World; Occult; Persuade; Science (Astrology); Science (Augury); Status; Stealth</p><p><strong>Note:</strong> +20 to Status with Celtic peoples.</p>",

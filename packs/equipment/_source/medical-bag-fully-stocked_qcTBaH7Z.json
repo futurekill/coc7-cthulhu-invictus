@@ -3,7 +3,7 @@
   "_key": "!items!qcTBaH7ZIRU8VVQm",
   "name": "Medical Bag (fully stocked)",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/tool.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/tool.webp",
   "system": {
     "description": {
       "value": "<p>Bandages, salves, tonics, needle/thread to heal 50 HP</p>",

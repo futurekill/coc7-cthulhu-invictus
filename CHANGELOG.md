@@ -4,6 +4,17 @@ All notable changes to the Cthulhu Invictus Foundry VTT module will be documente
 
 ## [Unreleased]
 
+### Added
+- Painted art for the whole module, made with image generation from our own prompts (listed in `docs/ART.md`):
+  - 30 creature portraits (actor images) and 30 round tokens with a gold ring, drawn from the bestiary
+    descriptions. Each creature now has its own token instead of the missing `default.webp`.
+  - 6 Active Effect icons for the Ill Omens and Infection optional rules (the files were missing).
+  - 71 item icons (weapons, armour, equipment, occupations, skills, tomes) replace the placeholder SVGs.
+- The shield weapons and the Fighting (Shield) skills use the matching shield icon instead of Foundry's generic one.
+
+### Removed
+- The placeholder SVG icons (`assets/icons/**/*.svg`), replaced by WebP files.
+
 ## [0.4.0] - 2026-12-06
 
 ### Added

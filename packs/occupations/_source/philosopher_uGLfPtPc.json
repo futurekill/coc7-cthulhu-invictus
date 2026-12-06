@@ -3,7 +3,7 @@
   "_key": "!items!lNHpSUHwb3IREebi",
   "name": "Philosopher",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.webp",
   "system": {
     "description": {
       "value": "<p>Student and teacher dedicated to learning proper life; committed to specific philosophy like Stoicism, Epicureanism, or Skepticism.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Advocates/Jurisconsults, patricians, Scholars, teachers, writers, vigilis, any students of their discipline</p><p><strong>Occupation Skills (book p. 34):</strong> Charm; Insight; Library Use; Natural World; Oratory/Rhetoric; Persuade; Read/Write Language; Science (Philosophy/Religion)</p>",

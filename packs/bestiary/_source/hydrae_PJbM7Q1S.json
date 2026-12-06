@@ -3,7 +3,7 @@
   "_key": "!actors!PJbM7Q1SrblrSWt6",
   "name": "Hydrae",
   "type": "creature",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/hydrae.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/art/bestiary/hydrae.webp",
   "system": {
     "characteristics": {
       "str": {
@@ -359,7 +359,7 @@
     "displayName": 20,
     "actorLink": false,
     "texture": {
-      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/default.webp"
+      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/hydrae.webp"
     },
     "disposition": -1,
     "displayBars": 20,

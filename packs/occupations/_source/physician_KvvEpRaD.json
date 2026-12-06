@@ -3,7 +3,7 @@
   "_key": "!items!5ftGmedvQBWSCNNL",
   "name": "Physician",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.webp",
   "system": {
     "description": {
       "value": "<p>Follow Greek and Babylonian teachings treating illnesses and injuries with salves, tonics, ointments, and diets; save lives without cutting.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Anyone who needs medical attention, apothecaries</p><p><strong>Occupation Skills (book p. 35):</strong> Art/Craft (Potions); Fighting (Knife); First Aid; Insight; Library Use; Medicine; Natural World; Occult</p>",

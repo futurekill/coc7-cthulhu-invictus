@@ -2,10 +2,6 @@
 
 Version 0.4.0, Foundry 13.351, CoC7 9.2.
 
-## Missing art
-- Creature tokens point to `assets/tokens/bestiary/default.webp`, which does not exist yet. New art is in progress.
-- The Ill Omens Active Effect icons (`assets/icons/effects/omen-*.webp`) do not exist yet.
-
 ## Content
 - The lore journal pages (setting overview, Roman society, legions and so on) are still placeholders that point to
   the book. The **Rules Reference** journal is complete.

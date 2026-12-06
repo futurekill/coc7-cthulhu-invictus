@@ -3,7 +3,7 @@
   "_key": "!items!nGqi7w4e4pxskC1I",
   "name": "Small Shield",
   "type": "armor",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/small-shield.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/small-shield.webp",
   "system": {
     "description": {
       "value": "<p><strong>Armour:</strong> 1D3 (shield, while wielded). <strong>Base:</strong> 15%. <strong>Damage:</strong> 1D3+DB. <strong>Absorb/HP:</strong> 5/20. <strong>Deflects missiles:</strong> No. <strong>STR/DEX:</strong> —. <strong>Cost:</strong> 40 sestertii.</p><p></p><p>Block or attack with Fighting (Shield, Small); attack with the \"Shield, Small\" weapon. Rules: see the journal page Rules Reference: Armour and Shields. Book pp. 52–53.</p>",

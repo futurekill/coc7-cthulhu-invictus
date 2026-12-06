@@ -3,7 +3,7 @@
   "_key": "!items!UpkDyr7OSJoRu1XX",
   "name": "Pilum (thrusted)",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/pilum-thrusted.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/pilum-thrusted.webp",
   "system": {
     "description": {
       "value": "<p>Heavy weighted throwing spear that bends</p><p>Book p. 54: 1D6, 1 hand, Long, parry Yes (20 HP), 45 sestertii.</p>",

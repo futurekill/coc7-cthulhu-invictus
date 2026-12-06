@@ -3,7 +3,7 @@
   "_key": "!items!TtNZPHaQ0Jt7Qg84",
   "name": "Medium Shield",
   "type": "armor",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/medium-shield.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/medium-shield.webp",
   "system": {
     "description": {
       "value": "<p><strong>Armour:</strong> 1D4 (shield, while wielded). <strong>Base:</strong> 15%. <strong>Damage:</strong> 1D4+DB. <strong>Absorb/HP:</strong> 6/24. <strong>Deflects missiles:</strong> Yes. <strong>STR/DEX:</strong> 30/40. <strong>Cost:</strong> 60 sestertii.</p><p></p><p>Block or attack with Fighting (Shield, Medium); attack with the \"Shield, Medium\" weapon. Rules: see the journal page Rules Reference: Armour and Shields. Book pp. 52–53.</p>",

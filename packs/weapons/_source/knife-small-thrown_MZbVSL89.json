@@ -3,7 +3,7 @@
   "_key": "!items!MZbVSL89Aw4Bh78z",
   "name": "Knife, small (thrown)",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/knife-small.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/knife-small.webp",
   "system": {
     "description": {
       "value": "<p>Small knife thrown at a target. Uses Throw (book pp. 53, 55).</p><p>Book p. 55: 1D4, 10 yds, 1 per round, 10 sestertii. Half damage bonus (thrown weapons, bows and slings; Keeper Rulebook p. 409).</p>",

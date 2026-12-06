@@ -3,7 +3,7 @@
   "_key": "!items!aMuFbh7x41Ztpdp4",
   "name": "Trident",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/trident.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/trident.webp",
   "system": {
     "description": {
       "value": "<p>Fishing spear with parallel barbed spikes</p><p>Book p. 54: 1D6+DB, 1 hand, Long, parry Yes (20 HP), 75 sestertii.</p>",

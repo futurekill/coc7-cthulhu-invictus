@@ -3,7 +3,7 @@
   "_key": "!items!sYhXYNkx5a9gAt82",
   "name": "Entertainer",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/entertainment.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/entertainment.webp",
   "system": {
     "description": {
       "value": "<p>Make people forget their lives through performance as actor, musician, juggler, comedian, singer, dancer, storyteller, or street magician.</p><p><strong>Skill Points:</strong> EDU x 2 + (APP x 2 or DEX x 2)</p><p><strong>Suggested Contacts:</strong> Courtesans, patricians, patrons, fans</p><p><strong>Occupation Skills (book p. 30):</strong> Art/Craft; Charm; Climb; Jump; Persuade; Sleight of Hand; +2 any</p>",

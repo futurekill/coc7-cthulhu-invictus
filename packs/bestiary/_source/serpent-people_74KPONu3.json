@@ -3,7 +3,7 @@
   "_key": "!actors!74KPONu3OujCeECO",
   "name": "Serpent People",
   "type": "creature",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/serpent-people.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/art/bestiary/serpent-people.webp",
   "system": {
     "characteristics": {
       "str": {
@@ -658,7 +658,7 @@
     "displayName": 20,
     "actorLink": false,
     "texture": {
-      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/default.webp"
+      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/serpent-people.webp"
     },
     "disposition": -1,
     "displayBars": 20,

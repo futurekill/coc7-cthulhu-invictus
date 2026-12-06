@@ -3,7 +3,7 @@
   "_key": "!items!rZkApHI9mTRYX9yJ",
   "name": "Crossbow Bolts (x5)",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/misc.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/misc.webp",
   "system": {
     "description": {
       "value": "<p>Five crossbow bolts. Once shot, a bolt is usually lost or broken (80%). Book p. 55.</p>",

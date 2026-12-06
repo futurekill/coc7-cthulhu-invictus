@@ -3,7 +3,7 @@
   "_key": "!items!EDWQR5I2C494nx3r",
   "name": "Mind Transfer",
   "type": "spell",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.webp",
   "system": {
     "castingTime": "See source",
     "costs": {

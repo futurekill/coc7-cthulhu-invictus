@@ -174,7 +174,9 @@ coc7-cthulhu-invictus/
 │   ├── tomes-and-spells/_source/        # 103 tomes, spells, artifacts
 │   └── journal/_source/                 # 10 lore JournalEntries
 └── assets/
-    ├── icons/                           # Item and actor icons
+    ├── art/bestiary/                    # Creature portraits (actor images)
+    ├── tokens/bestiary/                 # Round creature tokens
+    ├── icons/                           # Item and effect icons (see docs/ART.md)
     ├── fonts/                           # OFL theme fonts + FONTS.md
     └── ui/laurel.svg                    # Imperial theme ornament (our own drawing)
 ```

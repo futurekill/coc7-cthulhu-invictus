@@ -3,7 +3,7 @@
   "_key": "!items!xQ8VS8IALVUj4APg",
   "name": "Entertainer",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/service.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/service.webp",
   "system": {
     "description": {
       "value": "<p>Performers or musicians for events</p>",

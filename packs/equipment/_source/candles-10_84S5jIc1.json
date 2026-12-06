@@ -3,7 +3,7 @@
   "_key": "!items!84S5jIc1xLJjBict",
   "name": "Candles, 10",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/light.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/light.webp",
   "system": {
     "description": {
       "value": "<p>Bundle of beeswax candles for lighting</p>",

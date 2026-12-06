@@ -3,7 +3,7 @@
   "_key": "!items!ecQoXsf2o3gyrDO1",
   "name": "Knife, small",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/knife-small.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/knife-small.webp",
   "system": {
     "description": {
       "value": "<p>Small utility blade</p><p>Book p. 54: 1D4+DB, 1 hand, Short, parry No (10 HP), 10 sestertii.</p>",

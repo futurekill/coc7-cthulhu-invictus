@@ -3,7 +3,7 @@
   "_key": "!items!lmtFyvAeVvIHdC9F",
   "name": "Commune with the Shapeless One (Contact Deity/Nyogtha)",
   "type": "spell",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.webp",
   "system": {
     "castingTime": "See source",
     "costs": {

@@ -3,7 +3,7 @@
   "_key": "!items!almc9teSasyYqXEC",
   "name": "Laborer",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.webp",
   "system": {
     "description": {
       "value": "<p>Freedman or poorest citizen with strong back, moving from job to job; unload cargo, haul lumber, harvest crops, dig ditches; rely on grain dole.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Publicans, merchants, patrons</p><p><strong>Occupation Skills (book p. 32):</strong> Art/Craft; Charm; Drive/Teamster; Empire; Fast Talk; Stealth; +4 any</p><p><strong>Note:</strong> +10 STR, +20 CON, -20 EDU, no Skill over 75%.</p>",

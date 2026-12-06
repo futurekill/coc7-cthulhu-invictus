@@ -3,7 +3,7 @@
   "_key": "!items!GnlxZlzeAmWRpW1L",
   "name": "The Coin of the Traveler",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/artifact.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/artifact.webp",
   "system": {
     "description": {
       "value": "<p>These magical coins, hailing from Britannia, are of a strange form of white gold (platinum). They are engraved with intricate knotwork patterns and odd, indecipherable writings. One side always has some sort of animal, usually a strange-looking lion, stag, wolf, boar, or dragon. The other side has a slender, beautiful figure wearing a crown. The coins are given as gifts from the Sidhe nobles to humans who’ve done favors for them. The Sidhe are a magical and immortal race from the Dreamlands. They travel to the Waking World through weak points between realities; such points are located throughout Britannia.</p><p>The coins grant holders the ability to understand any language they hear spoken. To make use of this power, holders must keep these coins in contact with their skin. These coins also allow them to understand non-verbal languages, such as the sign language of the deep ones. However, the coins do not grant their holders any ability to speak any languages, verbal or not.</p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Magical Item</td></tr>\n<tr><td><strong>Used By</strong></td><td>Sidhe and humans who have done favors for them</td></tr>\n<tr><td><strong>Effect</strong></td><td>Grants ability to understand any spoken language; can understand non-verbal languages like deep one sign language; does not grant ability to speak learned languages</td></tr>\n</table>",

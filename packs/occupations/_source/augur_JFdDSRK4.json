@@ -3,7 +3,7 @@
   "_key": "!items!REmHSnDZLryh1e2d",
   "name": "Augur",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/religious.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/religious.webp",
   "system": {
     "description": {
       "value": "<p>Interpret omens and divine signs from the gods by reading bird flight patterns, animal entrails, lightning, and other natural phenomena.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Patrons, merchants, business owners, priesthoods</p><p><strong>Occupation Skills (book p. 26):</strong> Art/Craft (Potions); Charm; Fast Talk; Insight; Library Use; Medicine; Natural World; Occult; Science (Augury)</p>",

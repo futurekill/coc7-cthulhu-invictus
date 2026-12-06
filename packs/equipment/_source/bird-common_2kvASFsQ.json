@@ -3,7 +3,7 @@
   "_key": "!items!2kvASFsQ8z0WJcDf",
   "name": "Bird (common)",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/animal.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/animal.webp",
   "system": {
     "description": {
       "value": "<p>Small bird native to the area</p>",

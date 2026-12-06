@@ -3,7 +3,7 @@
   "_key": "!items!Zom1DldQqz2CcZ0P",
   "name": "Create Barrier of Naach-Tith",
   "type": "spell",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.webp",
   "system": {
     "castingTime": "See source",
     "costs": {

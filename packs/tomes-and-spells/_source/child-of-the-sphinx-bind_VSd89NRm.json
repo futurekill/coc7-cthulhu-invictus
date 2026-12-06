@@ -3,7 +3,7 @@
   "_key": "!items!VSd89NRm0fL2tCPa",
   "name": "Child of the Sphinx (Bind)",
   "type": "spell",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.webp",
   "system": {
     "description": {
       "value": "<p><strong>Reference only.</strong> The Invictus guide names this spell (p. 66) and gives its rules in the Grand Grimoire of Cthulhu Mythos Magic, p. 43. Take casting time and costs from there.</p><p><em>Referenced as period-appropriate for use in Cthulhu Invictus setting</em></p>\n<hr/>\n<table>\n<tr><td><strong>Source</strong></td><td>Grand Grimoire of Cthulhu Mythos Magic, p. 43; listed in the Invictus guide p. 66.</td></tr>\n<tr><td><strong>Origin</strong></td><td>Invictus-appropriate spell</td></tr>\n</table>",

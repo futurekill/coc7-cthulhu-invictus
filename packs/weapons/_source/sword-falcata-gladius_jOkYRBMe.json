@@ -3,7 +3,7 @@
   "_key": "!items!jOkYRBMeyyMDHqJ3",
   "name": "Sword (falcata, gladius)",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/sword-falcata-gladius.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/sword-falcata-gladius.webp",
   "system": {
     "description": {
       "value": "<p>Short straight blade with sharp point</p><p>Book p. 54: 1D6+1+DB, 1 hand, Medium, parry Yes (20 HP), 175 sestertii.</p>",

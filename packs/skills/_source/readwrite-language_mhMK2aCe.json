@@ -3,7 +3,7 @@
   "_key": "!items!x8ZS0HQx2UXvCNOS",
   "name": "Read/Write Language",
   "type": "skill",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/skills/readwrite-language.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/skills/readwrite-language.webp",
   "system": {
     "description": {
       "value": "<p>The ability to read, and to write, in all languages one speaks. The starting value of 10% reflects the general literacy of the average Roman citizen (book p. 47; the p. 43 table says 01%, the skill text 10%).</p>",

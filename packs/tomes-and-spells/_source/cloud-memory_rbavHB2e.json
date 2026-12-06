@@ -3,7 +3,7 @@
   "_key": "!items!rbavHB2eFlK5g9rH",
   "name": "Cloud Memory",
   "type": "spell",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.webp",
   "system": {
     "castingTime": "See source",
     "costs": {

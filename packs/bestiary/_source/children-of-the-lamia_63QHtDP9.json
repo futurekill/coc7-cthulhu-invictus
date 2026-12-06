@@ -3,7 +3,7 @@
   "_key": "!actors!63QHtDP9bdE2zBRg",
   "name": "Children of the Lamia",
   "type": "creature",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/children-of-the-lamia.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/art/bestiary/children-of-the-lamia.webp",
   "system": {
     "characteristics": {
       "str": {
@@ -300,7 +300,7 @@
     "displayName": 20,
     "actorLink": false,
     "texture": {
-      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/default.webp"
+      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/children-of-the-lamia.webp"
     },
     "disposition": -1,
     "displayBars": 20,

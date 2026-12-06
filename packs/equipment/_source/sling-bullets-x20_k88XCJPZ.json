@@ -3,7 +3,7 @@
   "_key": "!items!k88XCJPZlgRjvEB8",
   "name": "Sling Bullets (x20)",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/misc.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/misc.webp",
   "system": {
     "description": {
       "value": "<p>Twenty cast lead sling bullets. Book p. 55.</p>",

@@ -3,7 +3,7 @@
   "_key": "!items!O2qGFq562dfOB1rc",
   "name": "Camp Cooking Gear",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/camping.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/camping.webp",
   "system": {
     "description": {
       "value": "<p>Everything a campfire needs to serve as a small kitchen.</p>",

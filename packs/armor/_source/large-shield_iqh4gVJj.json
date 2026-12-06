@@ -3,7 +3,7 @@
   "_key": "!items!iqh4gVJjrsMnTvnR",
   "name": "Large Shield",
   "type": "armor",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/large-shield.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/large-shield.webp",
   "system": {
     "description": {
       "value": "<p><strong>Armour:</strong> 1D6 (shield, while wielded). <strong>Base:</strong> 15%. <strong>Damage:</strong> 1D4+1+DB. <strong>Absorb/HP:</strong> 7/28. <strong>Deflects missiles:</strong> Yes. <strong>STR/DEX:</strong> 40/40. <strong>Cost:</strong> 80 sestertii.</p><p></p><p>Block or attack with Fighting (Shield, Large); attack with the \"Shield, Large\" weapon. Rules: see the journal page Rules Reference: Armour and Shields. Book pp. 52–53.</p>",

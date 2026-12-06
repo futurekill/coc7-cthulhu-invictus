@@ -3,7 +3,7 @@
   "_key": "!items!TSyFzpjPSa5W3X4g",
   "name": "Pouch",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/container.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/container.webp",
   "system": {
     "description": {
       "value": "<p>Leather or cloth pouch</p>",

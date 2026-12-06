@@ -3,7 +3,7 @@
   "_key": "!items!i2UySntkvQXu4xDL",
   "name": "Auxiliary",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/military.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/military.webp",
   "system": {
     "description": {
       "value": "<p>Soldier serving alongside legions but with specialized skills like slinging or mounted archery, often stationed in native province.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Legionaries, centurions, public officials, local suppliers to the military</p><p><strong>Occupation Skills (book p. 27):</strong> Climb; Empire; Intimidate; Jump; Ride; Stealth; Throw; +2 weapon skills</p>",

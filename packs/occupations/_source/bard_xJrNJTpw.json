@@ -3,7 +3,7 @@
   "_key": "!items!wnxfGapDoVVoXuxf",
   "name": "Bard",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/entertainment.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/entertainment.webp",
   "system": {
     "description": {
       "value": "<p>Celtic priesthood member and keeper of your people&#x27;s history and lineage, trained from childhood with perfect memory to preserve oral traditions.</p><p><strong>Skill Points:</strong> EDU x 2 + (APP x 2 or POW x 2)</p><p><strong>Suggested Contacts:</strong> Druids, barbarian, resistance leaders, skops</p><p><strong>Occupation Skills (book p. 27):</strong> Art/Craft (Instrument); Art/Craft (Poetry); Art/Craft (Storytelling); Charm; Fast Talk; Insight; Own Kingdom; Persuade; Status</p><p><strong>Note:</strong> Bards receive +15 Status towards other Celtic peoples, +10 APP, and possess a perfect memory.</p><p>Own Kingdom: knowledge of the investigator's own kingdom, taken as Other Kingdoms (that kingdom).</p>",

@@ -3,7 +3,7 @@
   "_key": "!items!QxeGPva2A0FgB9xO",
   "name": "Water/Wine Skin",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/camping.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/camping.webp",
   "system": {
     "description": {
       "value": "<p>Animal skin container for day's water or wine</p>",

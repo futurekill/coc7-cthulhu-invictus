@@ -3,7 +3,7 @@
   "_key": "!items!Ih7yfJs1ON43xKmT",
   "name": "Club, large",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/club-large.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/club-large.webp",
   "system": {
     "description": {
       "value": "<p>Larger club requiring two hands</p><p>Book p. 54: 1D8+DB, 2 hands, Medium, parry Yes (15 HP), 10 sestertii.</p>",

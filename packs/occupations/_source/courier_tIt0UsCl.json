@@ -3,7 +3,7 @@
   "_key": "!items!eRBPp5jdYajBqqRH",
   "name": "Courier",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/travel.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/travel.webp",
   "system": {
     "description": {
       "value": "<p>Deliver messages across empire on horseback, covering 40-65 miles per day using relay stations, with proper license (diploma) or skilled forgery.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Public officials, patrons, stationes employees</p><p><strong>Occupation Skills (book p. 29):</strong> Art/Craft (Forgery) (if dishonest) OR Status (if legitimate); Charm; Empire; Fast Talk; Natural World; Ride; Sleight of Hand</p><p><strong>Note:</strong> Unlicensed couriers must make a Luck roll when using a stationes. If they fail, they are asked by officials to present their license. If the forgery fails, they may be fined, detained, or even arrested. Investigator begins play with a horse.</p><p>Courier: Art/Craft (Forgery) if dishonest, or Status if legitimate (one of the two).</p>",

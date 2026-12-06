@@ -3,7 +3,7 @@
   "_key": "!actors!wwU90P0jpgjqmlMj",
   "name": "Lemures (Ghost)",
   "type": "creature",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/lemures-ghost.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/art/bestiary/lemures-ghost.webp",
   "system": {
     "characteristics": {
       "str": {
@@ -104,7 +104,7 @@
     "displayName": 20,
     "actorLink": false,
     "texture": {
-      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/default.webp"
+      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/lemures-ghost.webp"
     },
     "disposition": -1,
     "displayBars": 20,

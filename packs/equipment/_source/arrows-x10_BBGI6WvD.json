@@ -3,7 +3,7 @@
   "_key": "!items!BBGI6WvD5TMb4J8s",
   "name": "Arrows (x10)",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/misc.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/misc.webp",
   "system": {
     "description": {
       "value": "<p>Ten arrows for a bow. In combat an arrow usually breaks on use (65%). Book p. 55.</p>",

@@ -3,7 +3,7 @@
   "_key": "!items!GTrA1EEpDJjym6MG",
   "name": "Donkey",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/animal.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/animal.webp",
   "system": {
     "description": {
       "value": "<p>Standard pack animal</p>",

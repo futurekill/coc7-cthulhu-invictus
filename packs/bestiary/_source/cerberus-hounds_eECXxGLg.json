@@ -3,7 +3,7 @@
   "_key": "!actors!eECXxGLgCGo8NcUY",
   "name": "Cerberus Hounds",
   "type": "creature",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/cerberus-hounds.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/art/bestiary/cerberus-hounds.webp",
   "system": {
     "characteristics": {
       "str": {
@@ -661,7 +661,7 @@
     "displayName": 20,
     "actorLink": false,
     "texture": {
-      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/default.webp"
+      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/cerberus-hounds.webp"
     },
     "disposition": -1,
     "displayBars": 20,

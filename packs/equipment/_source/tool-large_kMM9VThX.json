@@ -3,7 +3,7 @@
   "_key": "!items!kMM9VThX0k9tgLb7",
   "name": "Tool, Large",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/tool.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/tool.webp",
   "system": {
     "description": {
       "value": "<p>Any large two-handed tool (shovel, etc.)</p>",

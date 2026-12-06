@@ -3,7 +3,7 @@
   "_key": "!items!fXDldGYGQsdB2hdy",
   "name": "Bodyguard/Lictor",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/military.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/military.webp",
   "system": {
     "description": {
       "value": "<p>Shadow wealthy clients to prevent robbery, kidnapping, and murder, or as lictor, serve as sacred guardian escorting high officials.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Merchants, patricians, bankers, diplomats, anyone with enemies. Lictor only: government employees, senators, prefects</p><p><strong>Occupation Skills (book p. 28):</strong> Dodge; Empire; Fighting (Brawling); Insight; Intimidate; Listen; Stealth; Spot Hidden; Status; +1 weapon skill (Axe if lictor)</p><p>Bodyguard/Lictor: the weapon skill is Fighting (Axe) for a lictor. Status: Bodyguard 20–40, Lictor 60 (the item allows 20–60).</p>",

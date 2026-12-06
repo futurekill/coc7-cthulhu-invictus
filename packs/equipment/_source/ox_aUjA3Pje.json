@@ -3,7 +3,7 @@
   "_key": "!items!aUjA3PjeEYqvNSzP",
   "name": "Ox",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/animal.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/animal.webp",
   "system": {
     "description": {
       "value": "<p>Powerful beast for heaviest loads</p>",

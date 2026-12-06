@@ -3,7 +3,7 @@
   "_key": "!items!IcNepOR6soVfBgWO",
   "name": "Carriage, Small",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/transport.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/transport.webp",
   "system": {
     "description": {
       "value": "<p>Four-wheeled carriage for 1–4 passengers</p>",

@@ -3,7 +3,7 @@
   "_key": "!actors!sMtwgKGnjQEo2gw2",
   "name": "Griffons",
   "type": "creature",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/griffons.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/art/bestiary/griffons.webp",
   "system": {
     "characteristics": {
       "str": {
@@ -249,7 +249,7 @@
     "displayName": 20,
     "actorLink": false,
     "texture": {
-      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/default.webp"
+      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/griffons.webp"
     },
     "disposition": -1,
     "displayBars": 20,

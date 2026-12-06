@@ -3,7 +3,7 @@
   "_key": "!actors!tVvovXkeGOhHGm5X",
   "name": "Striges",
   "type": "creature",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/striges.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/art/bestiary/striges.webp",
   "system": {
     "characteristics": {
       "str": {
@@ -249,7 +249,7 @@
     "displayName": 20,
     "actorLink": false,
     "texture": {
-      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/default.webp"
+      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/striges.webp"
     },
     "disposition": -1,
     "displayBars": 20,

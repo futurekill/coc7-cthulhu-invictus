@@ -3,7 +3,7 @@
   "_key": "!items!Vma6fpWViA8VfgiF",
   "name": "Create Sign of Barzai",
   "type": "spell",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.webp",
   "system": {
     "castingTime": "See source",
     "costs": {

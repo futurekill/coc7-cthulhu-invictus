@@ -3,7 +3,7 @@
   "_key": "!items!pUAFJWpSEPTFCYbf",
   "name": "Wine, Good, 1 Urna (3.5 gal)",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/food.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/food.webp",
   "system": {
     "description": {
       "value": "<p>Quality wine for special occasions</p>",

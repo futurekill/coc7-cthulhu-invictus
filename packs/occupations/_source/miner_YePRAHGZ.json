@@ -3,7 +3,7 @@
   "_key": "!items!OYpYrIIHDI7dafTK",
   "name": "Miner",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.webp",
   "system": {
     "description": {
       "value": "<p>Extract precious metals and gemstones from deep earth; reinforce tunnels, vent foul air, face deadly risks; profession takes physical toll.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Merchants, engineers</p><p><strong>Occupation Skills (book p. 33):</strong> Climb; Art/Craft (Smelting); Listen; Natural World; Repair/Devise; Science (Metallurgy); Spot Hidden; +1 weapon skill from: Maul, Hammer, Pick, Shovel</p><p><strong>Note:</strong> +10 STR.</p><p>Miner: the weapon skill is for a maul, hammer, pick or shovel; these use Fighting (Axe) or Fighting (Brawl).</p>",

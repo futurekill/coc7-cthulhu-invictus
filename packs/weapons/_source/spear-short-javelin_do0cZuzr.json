@@ -3,7 +3,7 @@
   "_key": "!items!do0cZuzren68K4Tu",
   "name": "Spear, short (javelin)",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/spear-short-javelin.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/spear-short-javelin.webp",
   "system": {
     "description": {
       "value": "<p>Well-balanced short spear</p><p>Book p. 54: 1D6+DB, 1 hand, Medium, parry Yes (15 HP), 40 sestertii.</p>",

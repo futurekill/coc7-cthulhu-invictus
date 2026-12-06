@@ -3,7 +3,7 @@
   "_key": "!items!xkxwnQrS7RPeMOkI",
   "name": "Knife, large (pugio, sica, saex)",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/knife-large-pugio-sica-saex.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/knife-large-pugio-sica-saex.webp",
   "system": {
     "description": {
       "value": "<p>Larger combat knife</p><p>Book p. 54: 1D4+2+DB, 1 hand, Short, parry Yes (20 HP), 15 sestertii.</p>",

@@ -3,7 +3,7 @@
   "_key": "!items!N0EExTdQ80fsZff7",
   "name": "Spear, short (thrown)",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/spear-short-javelin.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/spear-short-javelin.webp",
   "system": {
     "description": {
       "value": "<p>Short spear thrown at a target. Uses Throw (book pp. 53, 55).</p><p>Book p. 55: 1D6, 25 yds, 1 per round, 40 sestertii. Half damage bonus (thrown weapons, bows and slings; Keeper Rulebook p. 409).</p>",

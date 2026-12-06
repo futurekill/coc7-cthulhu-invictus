@@ -3,7 +3,7 @@
   "_key": "!items!AQLKHu7qnQTupqzi",
   "name": "Heavy Helmet",
   "type": "armor",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/heavy-helmet.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/heavy-helmet.webp",
   "system": {
     "description": {
       "value": "<p><strong>Armour:</strong> +2 (helmet, added to body armour). <strong>Burden:</strong> Moderate. <strong>Cost:</strong> 200–400 sestertii.</p><p>Completely encloses face, impairs vision and hearing</p><p>A heavy helmet encloses the face: one penalty die on skill rolls that need sight, hearing or speech (Spot Hidden, Listen, Stealth, Fast Talk and the like). Price depends on how elaborate the helmet is; agree it with the Keeper. Moderate armour is comfortable for only a few hours; the wearer can hardly sleep, climb or swim while wearing it (the Keeper may set one or two penalty dice). Book pp. 51–52.</p>",

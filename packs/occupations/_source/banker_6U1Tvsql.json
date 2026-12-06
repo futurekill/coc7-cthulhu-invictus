@@ -3,7 +3,7 @@
   "_key": "!items!gWjgNwfLFNov09v8",
   "name": "Banker",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.webp",
   "system": {
     "description": {
       "value": "<p>Exchange foreign coins for Roman currency, spot forgeries, oversee auctions, issue payments between cities/provinces, and provide loans.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Patrons, patricians, merchants, business owners</p><p><strong>Occupation Skills (book p. 27):</strong> Accounting; Art/Craft (Forgery); Charm; Fast Talk; Fighting (Short Sword); Persuade; Status; +1 any</p>",

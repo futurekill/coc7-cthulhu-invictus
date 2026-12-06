@@ -3,7 +3,7 @@
   "_key": "!items!DY3atre3UWEV9bqP",
   "name": "Nomad",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/travel.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/travel.webp",
   "system": {
     "description": {
       "value": "<p>From wastes or wilds, never stay anywhere long; exploit opportunities like lightly defended caravans; make friends for wise investments.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Barbarians, hunters, merchants</p><p><strong>Occupation Skills (book p. 33-34):</strong> Charm; Fast Talk; Fighting (Large Knife); Natural World; Navigate; Ride; Spot Hidden; Track</p>",

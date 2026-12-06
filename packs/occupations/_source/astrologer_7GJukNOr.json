@@ -3,7 +3,7 @@
   "_key": "!items!Jq6lVIaOfa08UOTf",
   "name": "Astrologer",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.webp",
   "system": {
     "description": {
       "value": "<p>Divine and predict people&#x27;s futures by studying the stars, moon, and planets using charts and maps of the heavens.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Just about anyone and everyone who wants to know their future</p><p><strong>Occupation Skills (book p. 26):</strong> Charm; Fast Talk; Insight; Natural World; Occult; Oratory/Rhetoric; Persuade; Science (Astrology)</p>",

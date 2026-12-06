@@ -3,7 +3,7 @@
   "_key": "!items!8nZ6V5KlgDV2DJ00",
   "name": "Priest/Priestess",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/religious.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/religious.webp",
   "system": {
     "description": {
       "value": "<p>Serve divine powers in grand temples or small shrines; serve Roman pantheon, Emperor worship, or absorbed foreign faiths.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Scholars, the faithful, public officials</p><p><strong>Occupation Skills (book p. 35):</strong> Empire; Fast Talk; Natural World; Occult; Oratory/Rhetoric; Persuade; Read/Write Language; Science (Augury or Astrology); Status</p>",

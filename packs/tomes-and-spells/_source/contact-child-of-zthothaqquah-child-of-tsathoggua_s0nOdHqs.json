@@ -3,7 +3,7 @@
   "_key": "!items!s0nOdHqsVFwCFtir",
   "name": "Contact Child of Zthothaqquah (Child of Tsathoggua)",
   "type": "spell",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.webp",
   "system": {
     "castingTime": "See source",
     "costs": {

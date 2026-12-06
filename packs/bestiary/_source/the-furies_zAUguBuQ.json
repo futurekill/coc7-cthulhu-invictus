@@ -3,7 +3,7 @@
   "_key": "!actors!zAUguBuQqx9jR7Ee",
   "name": "The Furies",
   "type": "creature",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/the-furies.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/art/bestiary/the-furies.webp",
   "system": {
     "characteristics": {
       "str": {
@@ -464,7 +464,7 @@
     "displayName": 20,
     "actorLink": false,
     "texture": {
-      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/default.webp"
+      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/the-furies.webp"
     },
     "disposition": -1,
     "displayBars": 20,

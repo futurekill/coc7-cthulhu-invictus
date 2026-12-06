@@ -3,7 +3,7 @@
   "_key": "!items!ASjyf9sZSQPrmab8",
   "name": "Criminal Collegium Member",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/underworld.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/underworld.webp",
   "system": {
     "description": {
       "value": "<p>Member of criminal club controlling territory or industry, providing loans and solutions authorities won&#x27;t, collecting protection fees.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Vigiles, public officials, advocates, merchants, other collegium members</p><p><strong>Occupation Skills (book p. 29):</strong> Accounting; Appraise; Dodge; Fighting (Brawling); Insight; Intimidate; Sleight of Hand; Stealth; +1 weapon skill</p>",

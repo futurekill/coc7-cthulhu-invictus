@@ -3,7 +3,7 @@
   "_key": "!items!vwSDrtqohUmuhVI8",
   "name": "Loincloth",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/clothing.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/clothing.webp",
   "system": {
     "description": {
       "value": "<p>Simple loincloth</p>",

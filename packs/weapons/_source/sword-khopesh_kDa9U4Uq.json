@@ -3,7 +3,7 @@
   "_key": "!items!kDa9U4UqGWlG6g3O",
   "name": "Sword, khopesh",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/sword-khopesh.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/sword-khopesh.webp",
   "system": {
     "description": {
       "value": "<p>Egyptian blade with sharp curve</p><p>Book p. 54: 1D8+DB, 1 hand, Medium, parry Yes (15 HP), 175 sestertii.</p>",

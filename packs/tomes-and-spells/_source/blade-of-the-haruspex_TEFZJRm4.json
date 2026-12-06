@@ -3,7 +3,7 @@
   "_key": "!items!TEFZJRm4q33cwzfK",
   "name": "Blade of the Haruspex",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/artifact.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/artifact.webp",
   "system": {
     "description": {
       "value": "<p>Only a handful of these broad, triangular, double-edged blades have been found, all forged from silver and carefully incised with Etruscan lettering along both edges. The enchantments on these blades render the normally soft silver as hard as steel. If one of these blades is used to cut out the liver of a still-living human being in conjunction with the casting of a Contact (Deity) spell, the 5 POW required to cast the spell is taken from the sacrifice, not the caster. The use of one of these blades also doubles the duration of the spell, allowing longer communion with the god being contacted. It is rumored that certain dark gods (Pazzuzu and Pharol are frequently named) will answer the call more swiftly in response to such a sacrifice, but such rumors remain unsubstantiated.</p><p>These are enchanted blades and can injure creatures immune to damage from mundane weapons.</p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Enchanted Weapon</td></tr>\n<tr><td><strong>Used By</strong></td><td>Anyone</td></tr>\n<tr><td><strong>Effect</strong></td><td>Can be used to perform sacrifice for Contact (Deity) spells, transferring POW cost to sacrifice; doubles spell duration; enchanted weapon against creatures immune to mundane weapons; silver material hardened to steel through enchantment</td></tr>\n</table>",

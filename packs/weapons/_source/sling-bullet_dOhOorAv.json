@@ -3,7 +3,7 @@
   "_key": "!items!dOhOorAvlWlwW42p",
   "name": "Sling (bullet)",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/sling.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/sling.webp",
   "system": {
     "description": {
       "value": "<p>Sling with cast lead bullets: heavier, harder-hitting and more accurate than stones (book p. 55). Bullets: Sling Bullets (x20), 5 sestertii.</p><p>Book p. 55: 1D4+1, 60 yds, 1 per round, 5 sestertii. Half damage bonus (thrown weapons, bows and slings; Keeper Rulebook p. 409).</p>",

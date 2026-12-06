@@ -3,7 +3,7 @@
   "_key": "!items!SpMImNNlWr3r2Utj",
   "name": "Augury",
   "type": "spell",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.webp",
   "system": {
     "description": {
       "value": "<p><strong>Reference only.</strong> The Invictus guide names this spell (p. 66) and gives its rules in the Grand Grimoire of Cthulhu Mythos Magic, p. 30. Take casting time and costs from there.</p><p><em>Divination spell; referenced in Arcane Cylinders of Ashurbanipal</em></p>\n<hr/>\n<table>\n<tr><td><strong>Source</strong></td><td>Grand Grimoire of Cthulhu Mythos Magic, p. 30; listed in the Invictus guide p. 66.</td></tr>\n<tr><td><strong>Origin</strong></td><td>Invictus-appropriate spell</td></tr>\n</table><p>Found in: Arcane Cylinders of Ashurbanipal (p. 67); The Parchments of Pnom (Hyperborean Version) (p. 69); The Parchment of Pnom (Coptic Version) (p. 70).</p>",

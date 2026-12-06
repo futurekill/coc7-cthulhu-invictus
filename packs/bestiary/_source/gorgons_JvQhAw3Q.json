@@ -3,7 +3,7 @@
   "_key": "!actors!JvQhAw3Q8WB36Ud9",
   "name": "Gorgons",
   "type": "creature",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/gorgons.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/art/bestiary/gorgons.webp",
   "system": {
     "characteristics": {
       "str": {
@@ -549,7 +549,7 @@
     "displayName": 20,
     "actorLink": false,
     "texture": {
-      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/default.webp"
+      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/gorgons.webp"
     },
     "disposition": -1,
     "displayBars": 20,

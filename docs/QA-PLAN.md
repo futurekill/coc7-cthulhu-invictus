@@ -145,8 +145,6 @@ Test each rule on, then off. When off, its UI and commands must do nothing.
 
 ## Known failures (2026-12-05, Foundry 13.351 + CoC7 9.2)
 
-- **S3/S7 fail (art).** Invictus creature tokens point to `assets/tokens/bestiary/default.webp`, which
-  does not exist.
 - **B1 fails (art).** 404s for `coc7-britannia-beyond/assets/icons/{bestiary,adventures}/default-*.webp`.
 - **B2 fails.** Each adventure pack holds 18–21 *empty* Adventure documents (one per NPC/item), not one
   Adventure that contains them.

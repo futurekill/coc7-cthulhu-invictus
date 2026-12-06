@@ -3,7 +3,7 @@
   "_key": "!items!Pz4iW4i2kz8bLrno",
   "name": "Slaver",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/underworld.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/underworld.webp",
   "system": {
     "description": {
       "value": "<p>Capture slaves or purchase prisoners, care for and train them for value, bargain with buyers, broker sales, take wares to auction.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Slaves, overseers, other slavers, legionaries/centurions, gladiators</p><p><strong>Occupation Skills (book p. 36):</strong> Charm; Fast Talk; First Aid; Insight; Intimidate; Medicine; Persuade; Status; +1 any</p>",

@@ -3,7 +3,7 @@
   "_key": "!items!UWSUGShUyS6hynIe",
   "name": "Fighting (Shield, Small)",
   "type": "skill",
-  "img": "icons/svg/shield.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/small-shield.webp",
   "system": {
     "description": {
       "value": "<p>Reaches the end of the forearm; for personal defence. Used by mounted soldiers, slingers, archers and some gladiators.</p><p>Fighting (Shield) blocks attacks instead of Dodge (later attacks that round get one bonus die; not against missiles) and attacks or fights back with the shield. Each shield type is its own skill; an unfamiliar type uses its base score (book pp. 52–53). Base 15%.</p>",

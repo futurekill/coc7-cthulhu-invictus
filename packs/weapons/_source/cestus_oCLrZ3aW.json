@@ -3,7 +3,7 @@
   "_key": "!items!oCLrZ3aWZkSBvrjn",
   "name": "Cestus",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/cestus.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/cestus.webp",
   "system": {
     "description": {
       "value": "<p>Gladiator weapon with knife blades or spikes</p><p>Book p. 54: 1D4+DB, 1 hand, Short, parry No, 50 sestertii.</p>",

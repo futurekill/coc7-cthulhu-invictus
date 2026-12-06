@@ -3,7 +3,7 @@
   "_key": "!actors!FT6Ce5fuMjeirNOL",
   "name": "Chimera",
   "type": "creature",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/chimera.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/art/bestiary/chimera.webp",
   "system": {
     "characteristics": {
       "str": {
@@ -443,7 +443,7 @@
     "displayName": 20,
     "actorLink": false,
     "texture": {
-      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/default.webp"
+      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/chimera.webp"
     },
     "disposition": -1,
     "displayBars": 20,

@@ -3,7 +3,7 @@
   "_key": "!actors!ne1WJnLn03ovXjY5",
   "name": "Basilisk",
   "type": "creature",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/basilisk.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/art/bestiary/basilisk.webp",
   "system": {
     "characteristics": {
       "str": {
@@ -304,7 +304,7 @@
     "displayName": 20,
     "actorLink": false,
     "texture": {
-      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/default.webp"
+      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/basilisk.webp"
     },
     "disposition": -1,
     "displayBars": 20,

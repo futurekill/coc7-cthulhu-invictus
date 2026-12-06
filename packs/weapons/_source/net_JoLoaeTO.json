@@ -3,7 +3,7 @@
   "_key": "!items!JoLoaeTOdoe5c3ve",
   "name": "Net",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/net.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/net.webp",
   "system": {
     "description": {
       "value": "<p>A fisherman's net made for combat and the arena. A hit entangles the target: a round, a DEX check and a bladed weapon to cut free, or a DEX check and three rounds to get free without damaging the net. A Hard or Extreme success may give the victim 1 or 2 penalty dice on that DEX check (book pp. 47, 55). No damage.</p><p>Book p. 55: —, 5 yds, 1 per round, 60 sestertii. No damage bonus.</p>",

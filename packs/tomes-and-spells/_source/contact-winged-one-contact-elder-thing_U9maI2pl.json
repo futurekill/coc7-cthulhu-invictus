@@ -3,7 +3,7 @@
   "_key": "!items!U9maI2plibcziwiY",
   "name": "Contact Winged One (Contact Elder Thing)",
   "type": "spell",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.webp",
   "system": {
     "castingTime": "See source",
     "costs": {

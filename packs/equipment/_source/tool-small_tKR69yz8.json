@@ -3,7 +3,7 @@
   "_key": "!items!tKR69yz8TmeLS1Op",
   "name": "Tool, Small",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/tool.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/tool.webp",
   "system": {
     "description": {
       "value": "<p>Any small one-handed tool (hammer, etc.)</p>",

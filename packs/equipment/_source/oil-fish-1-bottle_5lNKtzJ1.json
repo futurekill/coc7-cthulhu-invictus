@@ -3,7 +3,7 @@
   "_key": "!items!5lNKtzJ1atsnBYLM",
   "name": "Oil, Fish, 1 bottle",
   "type": "item",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/light.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/light.webp",
   "system": {
     "description": {
       "value": "<p>Enough oil to burn 4 hours in lamp/lantern</p>",

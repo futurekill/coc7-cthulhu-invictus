@@ -3,7 +3,7 @@
   "_key": "!items!HAbVOdyJNCW7Vk05",
   "name": "Javelin",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/spear-short-javelin.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/spear-short-javelin.webp",
   "system": {
     "description": {
       "value": "<p>The smallest, lightest spear, weighted for balance and range and used only as a missile weapon. Uses Throw (book pp. 47, 54–55).</p><p>Book p. 55: 1D4+1, 40 yds, 1 per round, 30 sestertii. Half damage bonus (thrown weapons, bows and slings; Keeper Rulebook p. 409).</p>",

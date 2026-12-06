@@ -3,7 +3,7 @@
   "_key": "!items!BcbfnoGMbJmTPSIA",
   "name": "Great Axe",
   "type": "weapon",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/great-axe.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/great-axe.webp",
   "system": {
     "description": {
       "value": "<p>Massive war axe for elite barbarian warriors</p><p>Book p. 54: 1D10+DB, 2 hands, Short, parry Yes (25 HP), 100 sestertii.</p>",

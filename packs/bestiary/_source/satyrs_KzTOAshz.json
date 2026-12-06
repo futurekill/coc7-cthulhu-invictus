@@ -3,7 +3,7 @@
   "_key": "!actors!KzTOAshzb9ukZ8ND",
   "name": "Satyrs",
   "type": "creature",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/satyrs.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/art/bestiary/satyrs.webp",
   "system": {
     "characteristics": {
       "str": {
@@ -244,7 +244,7 @@
     "displayName": 20,
     "actorLink": false,
     "texture": {
-      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/default.webp"
+      "src": "modules/coc7-cthulhu-invictus/assets/tokens/bestiary/satyrs.webp"
     },
     "disposition": -1,
     "displayBars": 20,

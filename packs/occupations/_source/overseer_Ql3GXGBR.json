@@ -3,7 +3,7 @@
   "_key": "!items!fLeYyVK5phlTiKrW",
   "name": "Overseer",
   "type": "occupation",
-  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/civic.svg",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/civic.webp",
   "system": {
     "description": {
       "value": "<p>Manage slave labor to ensure work gets done; read body language, detect lies, motivate through carrot, stick, or fear; prevent insurrections.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Slaves, slavers, patricians</p><p><strong>Occupation Skills (book p. 34):</strong> Art/Craft; Fighting (Brawling); Intimidate; Insight; Listen; Other Language; Persuade; Spot Hidden; Whip</p>",
