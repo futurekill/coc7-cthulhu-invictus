@@ -180,6 +180,7 @@ coc7-cthulhu-invictus/
 │   └── themes.css                       # Interface themes (scoped under body.inv-*)
 ├── lang/
 │   └── en.json                          # English localization (~180 keys)
+├── tools/check-assets.py                # Release check: every referenced asset exists
 ├── packs/
 │   ├── occupations/_source/             # 57 occupation Items
 │   ├── skills/_source/                  # 51 skill Items + the Invictus setup

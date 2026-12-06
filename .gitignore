@@ -22,3 +22,6 @@ packs/*/*.ldb
 packs/*/*.log
 packs/*/LOCK
 packs/*/LOG.old
+
+# The global "Icon?" rule (macOS Icon files) matches assets/icons on a case-insensitive disk.
+!assets/icons/

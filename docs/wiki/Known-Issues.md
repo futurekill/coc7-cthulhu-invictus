@@ -1,6 +1,6 @@
 # Known Issues
 
-Version 0.5.0, Foundry 13.351, CoC7 9.2.
+Version 0.5.1, Foundry 13.351, CoC7 9.2.
 
 ## Content
 - The lore journal pages (setting overview, Roman society, legions and so on) are still placeholders that point to

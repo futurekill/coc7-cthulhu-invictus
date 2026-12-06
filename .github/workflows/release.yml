@@ -33,6 +33,9 @@ jobs:
           # Strip leading 'v' from tag for the version number
           echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
 
+      - name: Check that every referenced asset is in the repo
+        run: python3 tools/check-assets.py
+
       - name: Release notes from CHANGELOG
         run: |
           # The section "## [X.Y.Z] - date" up to the next "## [" heading; stop the release if it is missing

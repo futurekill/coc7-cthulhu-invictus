@@ -4,6 +4,18 @@ All notable changes to the Cthulhu Invictus Foundry VTT module will be documente
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-06
+
+### Fixed
+- 0.5.0 shipped without its 77 item and effect icons (`assets/icons/`): a global git ignore rule for macOS `Icon`
+  files also matched the folder, so weapons, armour, equipment, occupations, skills, tomes and the Ill Omens and
+  Infection effects showed broken images. The icons are now in the release. Update to 0.5.1; no other change is
+  needed (the 0.5.0 art migration already points your world at these files).
+
+### Changed
+- The release workflow now runs `tools/check-assets.py` and stops when a pack, script, style or template points
+  to a module file that is not in the repository.
+
 ## [0.5.0] - 2026-12-06
 
 ### Added
