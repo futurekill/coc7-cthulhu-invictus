@@ -6,23 +6,37 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/book.svg",
   "system": {
     "description": {
-      "value": "<p><em>An unabridged version of Herodotus' famous Histories, including strange text beyond the known version. Written on papyrus scrolls in Greek, it describes lost cities in Arabia, the ancient civilization of the Izdonarii, and beings from the stars wielding unthinkable technologies. Could be a copy with expanded notes from an unnamed author, or research notes Herodotus found unfit to publish. The Izdonarii are actively hunting down and destroying every known copy and any human who might have absorbed its insights.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Greek</td></tr>\n<tr><td><strong>Author</strong></td><td>Herodotus or unknown author</td></tr>\n<tr><td><strong>Date</strong></td><td>440 B.C.</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>1D6/1D10</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+3/+10 percentiles</td></tr>\n<tr><td><strong>Occult</strong></td><td>+1/+4 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>36</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>48</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Mind Transfer</li>\n<li>Cloud Memory</li>\n<li>Appear Human</li>\n<li>Quell Suspicion</li>\n</ul>",
-      "keeper": "<p><strong>Mythos Rating:</strong> 36</p>"
+      "value": "<p>In the 5th century B.C., the Greek historian and philosopher Herodotus wrote a trailblazing account of his travels in Asia, Egypt, and Africa. <em>The Histories</em> is renowned among scholars and learned elite, but many doubt the veracity of his writings because of the many strange and fanciful details. He wrote of fox-sized ants in Persia preying on camels and mining gold, snakes flying with bat wings in India, headless humanoids in Libya, cyclopes filching gold from gryphons in Scythia, and a spectacular exaggeration of the city of Babylon. Unknown to most scholars, there is an unabridged version of <em>The Histories</em> that includes even stranger text. Written on papyrus scrolls in Greek, the text describes lost cities in Arabia, the ancient civilization of the Izdonarii, and beings from the stars that wield unthinkable technologies. The few scholars who know of these rare copies warn that those who possess them will be hunted by the monstrous forms described within. This version could be a copy with expanded notes from an unnamed author, or it could be a cache of research notes Herodotus himself found unfit to publish. The Izdonarii are actively, quietly hunting down and destroying every known copy—and any human they suspect might have absorbed the tomes’ insights.</p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Greek</td></tr>\n<tr><td><strong>Author</strong></td><td>Herodotus or unknown author</td></tr>\n<tr><td><strong>Date</strong></td><td>440 B.C.</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>1D6/1D10</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+3/+10 percentiles</td></tr>\n<tr><td><strong>Occult</strong></td><td>+1/+4 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>36</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>48</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Mind Transfer</li>\n<li>Cloud Memory</li>\n<li>Appear Human</li>\n<li>Quell Suspicion</li>\n</ul>",
+      "keeper": "<p><strong>Mythos Rating:</strong> 36</p><p><strong>Reading gains:</strong> Reading gains (Invictus guide p. 69): Occult: +1/+4 percentiles. CoC7 applies these on the initial reading.</p><p><strong>Reading gains:</strong> On full study the reader gains a further +4 Occult; CoC7 does not apply this: add it by hand.</p>"
     },
     "language": "Greek",
     "author": "Herodotus or unknown author",
     "date": "440 B.C.",
-    "sanpiLoss": "1D6/1D10",
     "mythosRating": 36,
-    "study": 48,
-    "spells": "Mind Transfer, Cloud Memory, Appear Human, Quell Suspicion",
-    "mythosGain": {
-      "initial": "3",
-      "full": "10 percentiles"
+    "study": {
+      "necessary": 48,
+      "units": "CoC7.weeks"
     },
-    "properties": {
-      "mythosTome": true
-    }
+    "sanityLoss": "1D6/1D10",
+    "gains": {
+      "cthulhuMythos": {
+        "initial": 3,
+        "final": 10
+      },
+      "occult": 1,
+      "others": []
+    },
+    "type": {
+      "mythos": true,
+      "occult": true,
+      "other": false
+    },
+    "itemKeys": [
+      "i.spell.mind-transfer",
+      "i.spell.cloud-memory",
+      "i.spell.appear-human",
+      "i.spell.quell-suspicion"
+    ]
   },
   "effects": [],
   "folder": null,
@@ -31,7 +45,27 @@
     "coc7-cthulhu-invictus": {
       "category": "tome",
       "studyWeeks": 48,
-      "mythosRating": 36
+      "mythosRating": 36,
+      "legacy": {
+        "mythosGain": {
+          "initial": "3",
+          "full": "10 percentiles"
+        },
+        "properties": {
+          "mythosTome": true
+        },
+        "spells": "Mind Transfer, Cloud Memory, Appear Human, Quell Suspicion"
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.book.lost-histories-of-herodotus",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

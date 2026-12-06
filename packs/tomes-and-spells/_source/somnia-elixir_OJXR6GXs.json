@@ -6,11 +6,8 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/artifact.svg",
   "system": {
     "description": {
-      "value": "<p><em>Viscid, faintly red liquid with unpleasantly pasty and earthy taste. Powerful hallucinogen and depressant. Five or six drops produces potent effect; dipping forefinger to first knuckle provides helpful field measurement. When imbibed, puts subject into dreamlike state while retaining normal capabilities. Hallucinogenic/depressant powers activate during high stress and potential Sanity loss. Subjects under effect suffer half normal Sanity loss from successful or failed SAN checks. Outright horror is lessened and perceived as dream. Continued exposure to same horrors counteracts effect as mind can no longer rationalize fear away. Overdose requires Extreme CON roll or subject enters catatonia for 1D3 days (double dose) or 1D6 days (triple dose).</em></p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Potion/Drug</td></tr>\n<tr><td><strong>Used By</strong></td><td>Anyone</td></tr>\n<tr><td><strong>Effect</strong></td><td>Halves Sanity loss from SAN checks; subjects perceive horror as dreamlike; counteracted by repeated same horror exposure; overdose causes catatonia</td></tr>\n</table>",
+      "value": "<p>A viscid, faintly red liquid with an unpleasantly pasty and earthy taste, Somnia elixir is a powerful hallucinogen and depressant. Five or six drops are all that is required to produce a potent effect. In the field, dipping a forefinger into the solution up to the first knuckle is a helpful means of determining a suitable dose. Once imbibed, the elixir puts the subject into a dream-like state, although the imbiber retains all normal capabilities. The hallucinogenic and depressant powers of the elixir come into effect when the subject experiences high stress and potential Sanity loss.</p><p>Characters under the effect of the elixir suffer half the normal Sanity loss from successful or failed SAN checks. The outright horror of real experiences is lessened and perceived as dream. However, continued exposure to the same horrors—human or Mythos—counteracts the effect of the elixir as the mind can no longer rationalize the fear away. Also, higher doses come with deleterious effects. Imbibing a double or triple dose of the Somnia elixir requires an Extreme CON roll. If this fails, the victims enter a catatonic state for 1D3 (double dose) or 1D6 days (triple dose).</p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Potion/Drug</td></tr>\n<tr><td><strong>Used By</strong></td><td>Anyone</td></tr>\n<tr><td><strong>Effect</strong></td><td>Halves Sanity loss from SAN checks; subjects perceive horror as dreamlike; counteracted by repeated same horror exposure; overdose causes catatonia</td></tr>\n</table>",
       "keeper": "<p><strong>Effect:</strong> Halves Sanity loss from SAN checks; subjects perceive horror as dreamlike; counteracted by repeated same horror exposure; overdose causes catatonia</p>"
-    },
-    "properties": {
-      "special": true
     }
   },
   "effects": [],
@@ -19,7 +16,22 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "category": "artifact",
-      "artifactType": "Potion/Drug"
+      "artifactType": "Potion/Drug",
+      "legacy": {
+        "properties": {
+          "special": true
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.somnia-elixir",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

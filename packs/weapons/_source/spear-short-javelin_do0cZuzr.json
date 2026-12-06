@@ -6,14 +6,12 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/spear-short-javelin.svg",
   "system": {
     "description": {
-      "value": "<p>Well-balanced short spear</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "value": "<p>Well-balanced short spear</p><p>Book p. 54: 1D6+DB, 1 hand, Medium, parry Yes (15 HP), 40 sestertii.</p>",
+      "keeper": ""
     },
     "skill": {
       "main": {
-        "name": "Fighting: Spear",
+        "name": "i.skill.fighting-spear",
         "id": ""
       },
       "alternativ": {
@@ -23,44 +21,38 @@
     },
     "range": {
       "normal": {
-        "value": 20,
-        "units": "",
-        "damage": "1D8+DB"
+        "value": "0",
+        "damage": "1D6"
       },
       "long": {
-        "value": 40,
-        "units": "",
-        "damage": "1D8+DB"
+        "value": "0",
+        "damage": ""
       },
       "extreme": {
-        "value": 0,
-        "units": "",
+        "value": "0",
         "damage": ""
       }
     },
-    "damage": "1D8+DB",
     "properties": {
-      "melee": true,
       "rngd": false,
-      "thrown": true,
+      "thrown": false,
       "impl": true,
       "rare": false,
       "ahdb": false,
       "addb": true
     },
-    "usesPerRound": 1,
-    "hands": 1,
-    "cost": {
-      "value": 40,
-      "unit": "sestertii"
+    "usesPerRound": {
+      "normal": "1",
+      "max": null,
+      "burst": null
     },
-    "isEquipped": false,
-    "wpnType": "",
     "bullets": null,
     "ammo": 0,
     "malfunction": null,
     "blastRadius": null,
-    "price": {}
+    "price": {
+      "invictus": "40 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
@@ -69,7 +61,25 @@
     "coc7-cthulhu-invictus": {
       "length": "Medium",
       "specialNotes": "Well-balanced short spear",
-      "parry": "Yes (15 HP)"
+      "parry": "Yes (15 HP)",
+      "legacy": {
+        "hands": 1,
+        "cost": {
+          "value": 40,
+          "unit": "sestertii"
+        },
+        "isEquipped": false
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.weapon.spear-short-javelin",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

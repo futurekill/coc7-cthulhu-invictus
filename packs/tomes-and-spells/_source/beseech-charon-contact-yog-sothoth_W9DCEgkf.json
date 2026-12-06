@@ -6,11 +6,17 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
   "system": {
     "description": {
-      "value": "<p><em>Roman-appropriate contact spell; appears in The Book of Thoth tome</em></p>\n<hr/>\n<table>\n<tr><td><strong>Source</strong></td><td>Grand Grimoire of Cthulhu Mythos Magic (page 38)</td></tr>\n<tr><td><strong>Origin</strong></td><td>Invictus-appropriate spell with Roman naming</td></tr>\n<tr><td><strong>Effect</strong></td><td>Contact with Yog-Sothoth through Charon aspect</td></tr>\n</table>",
+      "value": "<p><strong>Reference only.</strong> The Invictus guide names this spell (p. 66) and gives its rules in the Grand Grimoire of Cthulhu Mythos Magic, p. 38. Take casting time and costs from there.</p><p><em>Roman-appropriate contact spell; appears in The Book of Thoth tome</em></p>\n<hr/>\n<table>\n<tr><td><strong>Source</strong></td><td>Grand Grimoire of Cthulhu Mythos Magic, p. 38 (as \"Beseech Charon\"); listed in the Invictus guide p. 66.</td></tr>\n<tr><td><strong>Origin</strong></td><td>Invictus-appropriate spell with Roman naming</td></tr>\n<tr><td><strong>Effect</strong></td><td>Contact with Yog-Sothoth through Charon aspect</td></tr>\n</table><p>Found in: The Book of Thoth (p. 68).</p>",
       "keeper": ""
     },
-    "properties": {
-      "mythosSpell": true
+    "source": "Grand Grimoire of Cthulhu Mythos Magic, p. 38 (as \"Beseech Charon\"); listed in the Invictus guide p. 66.",
+    "castingTime": "See source",
+    "costs": {
+      "hitPoints": "0",
+      "magicPoints": "0",
+      "others": "See source",
+      "sanity": "0",
+      "power": "0"
     }
   },
   "effects": [],
@@ -19,8 +25,23 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "category": "spell",
-      "source": "Grand Grimoire of Cthulhu Mythos Magic (page 38)",
-      "origin": "Invictus-appropriate spell with Roman naming"
+      "source": "Grand Grimoire of Cthulhu Mythos Magic, p. 38 (as \"Beseech Charon\"); listed in the Invictus guide p. 66.",
+      "origin": "Invictus-appropriate spell with Roman naming",
+      "legacy": {
+        "properties": {
+          "mythosSpell": true
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.spell.beseech-charon-contact-yog-sothoth",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

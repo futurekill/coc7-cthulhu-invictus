@@ -6,23 +6,36 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/book.svg",
   "system": {
     "description": {
-      "value": "<p><em>The earlier version of the King in Yellow tale, written by the Syrian poetess Fairuza of Tyre. Takes the form of an epic poem set to music and meant to be sung. Tells of a decadent royal family and the arrival of a god-king in tattered yellow robes with a pallid mask who usurps their throne.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Aramaic</td></tr>\n<tr><td><strong>Author</strong></td><td>Fairuza of Tyre</td></tr>\n<tr><td><strong>Date</strong></td><td>420 B.C.</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>2D6</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+1/+4 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>15</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>2</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Call/Dismiss Hastur</li>\n<li>Song of Hastur</li>\n<li>The Yellow Sign</li>\n</ul>",
+      "value": "<p>These two works, telling a nearly identical story, were created independently by two different authors. Scholars of forbidden lore believe that a higher power revealed this story to these authors through dreams. Presumably, this mysterious power appears as a character in its own tale. Both versions tell of a decadent royal family ruling a city beside a dark lake. As the members of this family try to hold onto power, a god-king, clad in tattered yellow robes and wearing a pallid mask, usurps their throne and hurls their kingdom into darkness and chaos. Both versions contain a strange yellow three-armed symbol representing the King in Yellow. It seems to move when viewed, requiring a Sanity Check for 1/1D6. Performances of both versions are also rumored to cause madness.</p><p>The earlier version of the tale is in Aramaic. It was written by the Syrian poetess Fairuza of Tyre. Her version takes the form of an epic poem set to music and meant to be sung.</p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Aramaic</td></tr>\n<tr><td><strong>Author</strong></td><td>Fairuza of Tyre</td></tr>\n<tr><td><strong>Date</strong></td><td>420 B.C.</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>2D6</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+1/+4 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>15</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>2</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Call/Dismiss Hastur</li>\n<li>Song of Hastur</li>\n<li>The Yellow Sign</li>\n</ul>",
       "keeper": "<p><strong>Mythos Rating:</strong> 15</p>"
     },
     "language": "Aramaic",
     "author": "Fairuza of Tyre",
     "date": "420 B.C.",
-    "sanpiLoss": "2D6",
     "mythosRating": 15,
-    "study": 2,
-    "spells": "Call/Dismiss Hastur, Song of Hastur, The Yellow Sign",
-    "mythosGain": {
-      "initial": "1",
-      "full": "4 percentiles"
+    "study": {
+      "necessary": 2,
+      "units": "CoC7.weeks"
     },
-    "properties": {
-      "mythosTome": true
-    }
+    "sanityLoss": "2D6",
+    "gains": {
+      "cthulhuMythos": {
+        "initial": 1,
+        "final": 4
+      },
+      "occult": 0,
+      "others": []
+    },
+    "type": {
+      "mythos": true,
+      "occult": false,
+      "other": false
+    },
+    "itemKeys": [
+      "i.spell.call-dismiss-hastur",
+      "i.spell.song-of-hastur",
+      "i.spell.the-yellow-sign"
+    ]
   },
   "effects": [],
   "folder": null,
@@ -31,7 +44,27 @@
     "coc7-cthulhu-invictus": {
       "category": "tome",
       "studyWeeks": 2,
-      "mythosRating": 15
+      "mythosRating": 15,
+      "legacy": {
+        "mythosGain": {
+          "initial": "1",
+          "full": "4 percentiles"
+        },
+        "properties": {
+          "mythosTome": true
+        },
+        "spells": "Call/Dismiss Hastur, Song of Hastur, The Yellow Sign"
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.book.a-king-in-yellow-rises",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

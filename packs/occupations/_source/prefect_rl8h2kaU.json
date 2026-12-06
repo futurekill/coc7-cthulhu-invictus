@@ -6,26 +6,56 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/noble.svg",
   "system": {
     "description": {
-      "value": "<p>Government official or magistrate tasked with enforcement duties from supervising grain supply to governing province; ensure civilization continues.</p>",
+      "value": "<p>Government official or magistrate tasked with enforcement duties from supervising grain supply to governing province; ensure civilization continues.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Legionaries/centurions, area officials, prominent merchants, patricians, senators</p><p><strong>Occupation Skills (book p. 35):</strong> Accounting; Charm; Empire; Fast Talk; Insight; Persuade; Oratory/Rhetoric; Status; Read/Write Language</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 50,
       "max": 80
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Legionaries/centurions, area officials, prominent merchants, patricians, senators"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.charm",
+      "i.skill.empire",
+      "i.skill.fast-talk",
+      "i.skill.insight",
+      "i.skill.persuade",
+      "i.skill.oratory-rhetoric",
+      "i.skill.credit-rating",
+      "i.skill.read-write-language"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Legionaries/centurions, area officials, prominent merchants, patricians, senators"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.prefect",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

@@ -6,14 +6,12 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/knife-large-pugio-sica-saex.svg",
   "system": {
     "description": {
-      "value": "<p>Larger combat knife</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "value": "<p>Larger combat knife</p><p>Book p. 54: 1D4+2+DB, 1 hand, Short, parry Yes (20 HP), 15 sestertii.</p>",
+      "keeper": ""
     },
     "skill": {
       "main": {
-        "name": "Fighting: Brawl",
+        "name": "i.skill.fighting-brawl",
         "id": ""
       },
       "alternativ": {
@@ -23,44 +21,38 @@
     },
     "range": {
       "normal": {
-        "value": 10,
-        "units": "",
-        "damage": "1D6+DB"
+        "value": "0",
+        "damage": "1D4+2"
       },
       "long": {
-        "value": 0,
-        "units": "",
+        "value": "0",
         "damage": ""
       },
       "extreme": {
-        "value": 0,
-        "units": "",
+        "value": "0",
         "damage": ""
       }
     },
-    "damage": "1D6+DB",
     "properties": {
-      "melee": true,
       "rngd": false,
-      "thrown": true,
+      "thrown": false,
       "impl": true,
       "rare": false,
       "ahdb": false,
       "addb": true
     },
-    "usesPerRound": 1,
-    "hands": 1,
-    "cost": {
-      "value": 15,
-      "unit": "sestertii"
+    "usesPerRound": {
+      "normal": "1",
+      "max": null,
+      "burst": null
     },
-    "isEquipped": false,
-    "wpnType": "",
     "bullets": null,
     "ammo": 0,
     "malfunction": null,
     "blastRadius": null,
-    "price": {}
+    "price": {
+      "invictus": "15 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
@@ -69,7 +61,25 @@
     "coc7-cthulhu-invictus": {
       "length": "Short",
       "specialNotes": "Larger combat knife",
-      "parry": "Yes (20 HP)"
+      "parry": "Yes (20 HP)",
+      "legacy": {
+        "hands": 1,
+        "cost": {
+          "value": 15,
+          "unit": "sestertii"
+        },
+        "isEquipped": false
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.weapon.knife-large-pugio-sica-saex",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

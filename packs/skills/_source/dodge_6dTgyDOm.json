@@ -1,0 +1,48 @@
+{
+  "_id": "6dTgyDOmtilh1TEv",
+  "_key": "!items!6dTgyDOmtilh1TEv",
+  "name": "Dodge",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+  "system": {
+    "description": {
+      "value": "<p>See the Call of Cthulhu - 7th Ed Core Rulebook</p><p><strong>Cthulhu Invictus:</strong> base DEX/2 (p. 43).</p>",
+      "keeper": ""
+    },
+    "base": "1/2*@DEX",
+    "skillName": "Dodge",
+    "specialization": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "coc7-invictus-era-copy"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.dodge",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

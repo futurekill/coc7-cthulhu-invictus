@@ -6,26 +6,61 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/religious.svg",
   "system": {
     "description": {
-      "value": "<p>Interpret omens and divine signs from the gods by reading bird flight patterns, animal entrails, lightning, and other natural phenomena.</p>",
+      "value": "<p>Interpret omens and divine signs from the gods by reading bird flight patterns, animal entrails, lightning, and other natural phenomena.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Patrons, merchants, business owners, priesthoods</p><p><strong>Occupation Skills (book p. 26):</strong> Art/Craft (Potions); Charm; Fast Talk; Insight; Library Use; Medicine; Natural World; Occult; Science (Augury)</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 10,
       "max": 55
     },
-    "occupationSkillPoints": "EDU x 2 + POW x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Patrons, merchants, business owners, priesthoods"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "pow": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.art-craft-potions",
+      "i.skill.charm",
+      "i.skill.fast-talk",
+      "i.skill.insight",
+      "i.skill.library-use",
+      "i.skill.medicine",
+      "i.skill.natural-world",
+      "i.skill.occult",
+      "i.skill.science-augury"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + POW x 2",
+        "contacts": {
+          "value": "Patrons, merchants, business owners, priesthoods"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.augur",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

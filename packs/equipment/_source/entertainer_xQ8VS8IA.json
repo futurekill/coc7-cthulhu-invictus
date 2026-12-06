@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Performers or musicians for events</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 1,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "1–5 sestertii per hour/per performer"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 8500,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 1,
+          "max": 5,
+          "unit": "sestertii",
+          "per": "hour/per performer"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.entertainer",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

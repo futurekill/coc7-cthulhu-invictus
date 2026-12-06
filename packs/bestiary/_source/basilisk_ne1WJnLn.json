@@ -5,71 +5,298 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/basilisk.svg",
   "system": {
-    "description": {
-      "value": "<p>are successfully treated with a successful Medicine roll and receive constant medical care, which includes force feeding the victims fluids to keep th</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 35
+        "value": 35,
+        "formula": "2D6*5"
       },
       "con": {
-        "value": 50
+        "value": 50,
+        "formula": "3D6*5"
       },
       "siz": {
-        "value": 15
+        "value": 15,
+        "formula": "1D6*5"
       },
       "dex": {
-        "value": 65
-      },
-      "int": {
-        "value": 70
-      },
-      "pow": {
-        "value": 130
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 70,
+        "formula": "4D6*5"
+      },
+      "pow": {
+        "value": 130,
+        "formula": "(4D6+12)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 6,
-        "max": 6
+        "max": 6,
+        "auto": false
       },
       "mp": {
         "value": 26,
-        "max": 26
+        "max": 26,
+        "auto": false
       },
       "mov": {
-        "value": "9"
+        "value": 9,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+0"
+        "value": "-2",
+        "auto": false
       },
       "build": {
-        "value": 0
+        "value": -2,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D6"
+      "armor": {
+        "notes": true,
+        "value": null
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": [
+        {
+          "value": 25,
+          "type": "fly"
+        }
+      ]
+    },
+    "infos": {
+      "type": "Paralytic Brood Parasite",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>A goose-sized reptile from another dimension, first brought to Earth by Hyperborean sorcerers: bat-like wings, a rooster-like head, and a frilled lid on its crest that covers a black hunting orb. It paralyses prey, eats it alive, and lays 3D4 larvae in paralysed hosts, whose skin turns to stone around the growing young. A Hard Medicine success by a surgeon can remove the larvae before the flesh petrifies. Its orb is said to keep some power for weeks after death.</p><p><strong>Paralytic Orb:</strong> Uncovering the orb draws everyone in a 200-degree, 50-foot arc. At most four times a day, then not again for three rounds. Those in range make an opposed POW roll; those who glimpse the orb lose 1D8/1D20 Sanity, or 1D4/1D10 if they knew of it and tried to avoid it (blindfold, looking away). Those driven mad are paralysed for 1D3+2 days, halved with a Medicine success and constant care.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 76.</p><p><strong>Movement:</strong> Flies 25 for 4 rounds only.</p><p><strong>Armour:</strong> Non-magical weapons do half damage (extradimensional biology). Salt is poison to it: a handful does Moderate (1D6) damage on contact.</p><p><strong>Gaze (Paralytic Orb):</strong> Opposed POW to avoid; see Paralytic Orb.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "SbAVhDnOGOGjfJxR",
+      "_key": "!actors.items!ne1WJnLn03ovXjY5.SbAVhDnOGOGjfJxR",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "55",
+        "adjustments": {
+          "base": 55,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "c7bm3fZOn2om7faM",
+      "_key": "!actors.items!ne1WJnLn03ovXjY5.c7bm3fZOn2om7faM",
+      "name": "Fighting (Sharp Talons)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Sharp Talons",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "base": 35,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-sharp-talons",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "WQXIWGwUGvJkNrNJ",
+      "_key": "!actors.items!ne1WJnLn03ovXjY5.WQXIWGwUGvJkNrNJ",
+      "name": "Sharp Talons",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Sharp Talons)",
+            "id": "c7bm3fZOn2om7faM"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D3"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.basilisk-sharp-talons",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "Non-magical weapons do only half damage because",
-      "attacks": [
-        "Fighting, Sharp Talons 35% \u2014 See Full Entry",
-        "Gaze 50% \u2014 Special"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 76
     }
   },
   "prototypeToken": {

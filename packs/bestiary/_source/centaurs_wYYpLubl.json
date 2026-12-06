@@ -5,70 +5,238 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/centaurs.svg",
   "system": {
-    "description": {
-      "value": "<p>wheeled vehicles. The centaurs who remain are descendants of escaped slaves from the Izdonar Empire. Most are unaware of their race\u2019s origins, and eac</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 140
+        "value": 140,
+        "formula": "(3D6+18)*5"
       },
       "con": {
-        "value": 65
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "siz": {
-        "value": 165
+        "value": 165,
+        "formula": "(6D6+12)*5"
       },
       "dex": {
-        "value": 60
-      },
-      "int": {
-        "value": 50
-      },
-      "pow": {
-        "value": 60
+        "value": 60,
+        "formula": "(3D6+2)*5"
       },
       "app": {
-        "value": 50
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "int": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "pow": {
+        "value": 60,
+        "formula": "(3D6+2)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 23,
-        "max": 23
+        "max": 23,
+        "auto": false
       },
       "mp": {
         "value": 12,
-        "max": 12
+        "max": 12,
+        "auto": false
       },
       "mov": {
-        "value": "12"
+        "value": 12,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+3D6"
+        "value": "+3D6",
+        "auto": false
       },
       "build": {
-        "value": 4
+        "value": 4,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D6"
+      "armor": {
+        "notes": true,
+        "value": "1"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "The Wild Horsefolk",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>A horse's body joined to a human torso. Rare, skittish and often hostile; most herds live primitively in remote places with wood and stone weapons, though some that have met humans use steel, bows and light armour. Only about a quarter are female. They speak a debased Izdonarii; one in four also speaks Greek (70%) or Latin (30%). The Izdonarii bred them as thinking beasts of burden; today's herds descend from escaped slaves.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 77.</p><p><strong>Armour:</strong> 1 point of hide; worn armour adds half its protective value.</p><p><strong>Kick or Weapon:</strong> Or by weapon type + DB.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "9lR7wOwImYQMfaNN",
+      "_key": "!actors.items!wYYpLublqdiVAHhV.9lR7wOwImYQMfaNN",
+      "name": "Fighting (Kick or Weapon)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Kick or Weapon",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-kick-or-weapon",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "fGsHtXdFZK8oeKb9",
+      "_key": "!actors.items!wYYpLublqdiVAHhV.fGsHtXdFZK8oeKb9",
+      "name": "Kick or Weapon",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Or by weapon type + DB.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Kick or Weapon)",
+            "id": "9lR7wOwImYQMfaNN"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D8"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.centaurs-kick-or-weapon",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "1 point of hide, but may be enhanced with",
-      "attacks": [
-        "Fighting 40% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 77
     }
   },
   "prototypeToken": {

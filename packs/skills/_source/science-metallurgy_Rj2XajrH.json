@@ -1,0 +1,52 @@
+{
+  "_id": "Rj2XajrHJ6z976aB",
+  "_key": "!items!Rj2XajrHJ6z976aB",
+  "name": "Science (Metallurgy)",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/lorc/materials-science.svg",
+  "system": {
+    "description": {
+      "value": "<p>Mining, extracting and refining ore, casting metals and alloys; judging the quality and purity of metal items and coins (book p. 48).</p><p>Base 01%.</p>",
+      "keeper": ""
+    },
+    "base": "1",
+    "skillName": "Metallurgy",
+    "specialization": "Science",
+    "properties": {
+      "special": true,
+      "push": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.science-metallurgy",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

@@ -6,26 +6,54 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.svg",
   "system": {
     "description": {
-      "value": "<p>Guardian of wisdom in large libraries and centers of learning, preserving humanity&#x27;s greatest achievements; may stumble upon dangerous mystic tomes.</p>",
+      "value": "<p>Guardian of wisdom in large libraries and centers of learning, preserving humanity&#x27;s greatest achievements; may stumble upon dangerous mystic tomes.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Magi, librarians, patricians, patrons</p><p><strong>Occupation Skills (book p. 35-36):</strong> Accounting; Empire; Library Use; Oratory/Rhetoric; Read/Write Language; Science (Any); Status; +2 any</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 20,
       "max": 55
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Magi, librarians, patricians, patrons"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.empire",
+      "i.skill.library-use",
+      "i.skill.oratory-rhetoric",
+      "i.skill.read-write-language",
+      "i.skill.science-any",
+      "i.skill.credit-rating"
+    ],
+    "personal": 2,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": "Likely from Egypt, Arabia, or Greece"
+      "specialNotes": "Likely from Egypt, Arabia, or Greece",
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Magi, librarians, patricians, patrons"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.scholar",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

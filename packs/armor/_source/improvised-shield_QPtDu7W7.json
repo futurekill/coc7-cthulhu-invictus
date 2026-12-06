@@ -6,20 +6,9 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/improvised-shield.svg",
   "system": {
     "description": {
-      "value": "<p></p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
-    },
-    "armor": "1D2 to 1D3",
-    "armorType": "shield",
-    "localization": 0,
-    "properties": {},
-    "cost": {
-      "value": 0,
-      "unit": "sestertii"
-    },
-    "isEquipped": false
+      "value": "<p><strong>Armour:</strong> 1D2 to 1D3 (shield, while wielded). <strong>Base:</strong> 10%. <strong>Damage:</strong> 1D2+DB. <strong>Absorb/HP:</strong> 2/varies. <strong>Deflects missiles:</strong> No. <strong>STR/DEX:</strong> —. <strong>Cost:</strong> —.</p><p></p><p>Block or attack with Fighting (Shield, Improvised); attack with the \"Shield, Improvised\" weapon. Rules: see the journal page Rules Reference: Armour and Shields. Book pp. 52–53.</p>",
+      "keeper": ""
+    }
   },
   "effects": [],
   "folder": null,
@@ -28,7 +17,29 @@
     "coc7-cthulhu-invictus": {
       "subType": "shield",
       "burden": "",
-      "roundsToDon": 0
+      "roundsToDon": 0,
+      "legacy": {
+        "armor": "1D2 to 1D3",
+        "armorType": "shield",
+        "localization": 0,
+        "isEquipped": false,
+        "base": "10%",
+        "damage": "1D2+DB",
+        "absorb": 2,
+        "shieldHp": "varies",
+        "deflectMissiles": false,
+        "strDex": null
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.armor.improvised-shield",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

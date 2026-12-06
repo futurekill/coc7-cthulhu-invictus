@@ -1,0 +1,51 @@
+{
+  "_id": "UtKqN2aDQXv3Tixq",
+  "_key": "!items!UtKqN2aDQXv3Tixq",
+  "name": "Swim",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/delapouite/swimfins.svg",
+  "system": {
+    "description": {
+      "value": "<p>See the Call of Cthulhu - 7th Ed Core Rulebook</p><p><strong>Cthulhu Invictus:</strong> base 25% (p. 43; core 20%).</p>",
+      "keeper": ""
+    },
+    "base": "25",
+    "properties": {
+      "push": true
+    },
+    "skillName": "Swim",
+    "specialization": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "coc7-invictus-era-copy"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.swim",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

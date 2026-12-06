@@ -6,26 +6,54 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/noble.svg",
   "system": {
     "description": {
-      "value": "<p>Member of ruling class enjoying immense wealth, lavish parties, plays, games, and races; concern is status and gossip among noble families.</p>",
+      "value": "<p>Member of ruling class enjoying immense wealth, lavish parties, plays, games, and races; concern is status and gossip among noble families.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Artists/craftsmen, slaves, senators, anyone who might be a client</p><p><strong>Occupation Skills (book p. 34):</strong> Accounting; Charm; Empire; Other Kingdom; Persuade; Read/Write Language; Status; +1 any</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 71,
       "max": 95
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Artists/craftsmen, slaves, senators, anyone who might be a client"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.charm",
+      "i.skill.empire",
+      "i.skill.other-kingdoms-any",
+      "i.skill.persuade",
+      "i.skill.read-write-language",
+      "i.skill.credit-rating"
+    ],
+    "personal": 1,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Artists/craftsmen, slaves, senators, anyone who might be a client"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.patrician",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

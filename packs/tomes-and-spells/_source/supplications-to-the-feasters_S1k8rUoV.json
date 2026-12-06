@@ -6,23 +6,35 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/book.svg",
   "system": {
     "description": {
-      "value": "<p><em>Only a single copy known to exist\u2014a set of fired clay tablets inscribed with Babylonian cuneiform. Legend claims the text, a copy and translation of an older Sumerian text, was found engraved on a large and hideous idol taken as plunder by Sargon of Akkad during the Elamite Conquest. Identified as prayers and supplications to supernatural allies, Sargon ordered it translated and spells cast. Afterward, he ordered the idol smashed and the translating magi executed. How this copy survived is unknown.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Babylonian cuneiform</td></tr>\n<tr><td><strong>Author</strong></td><td>Unknown (possibly translated from older Sumerian text)</td></tr>\n<tr><td><strong>Date</strong></td><td>Ancient origin</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>1D6</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+1/+2 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>9</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>8</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Entreat the Eaters of Carrion (Contact Ghoul)</li>\n<li>Entreat Those Who Hide Within the Storm (Contact Sand-Dweller)</li>\n</ul>",
+      "value": "<p>Only a single copy of this work is known to exist, a set of fired clay tablets inscribed with Babylonian cuneiform. Legend claims the text, believed to be a copy and translation of an older Sumerian text, was found engraved on a large and hideous idol taken as plunder by Sargon of Akkad during the Elamite Conquest. Identified as a series of prayers and supplications to supernatural allies, Sargon ordered the text translated and the spells cast. In the aftermath, it is said, he ordered the idol smashed to powder and the magi who translated the inscriptions executed to ensure that the spells could never be cast again. How this copy survived is unknown.</p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Babylonian cuneiform</td></tr>\n<tr><td><strong>Author</strong></td><td>Unknown (possibly translated from older Sumerian text)</td></tr>\n<tr><td><strong>Date</strong></td><td>Ancient origin</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>1D6</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+1/+2 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>9</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>8</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Entreat the Eaters of Carrion (Contact Ghoul)</li>\n<li>Entreat Those Who Hide Within the Storm (Contact Sand-Dweller)</li>\n</ul>",
       "keeper": "<p><strong>Mythos Rating:</strong> 9</p>"
     },
     "language": "Babylonian cuneiform",
     "author": "Unknown (possibly translated from older Sumerian text)",
     "date": "Ancient origin",
-    "sanpiLoss": "1D6",
     "mythosRating": 9,
-    "study": 8,
-    "spells": "Entreat the Eaters of Carrion (Contact Ghoul), Entreat Those Who Hide Within the Storm (Contact Sand-Dweller)",
-    "mythosGain": {
-      "initial": "1",
-      "full": "2 percentiles"
+    "study": {
+      "necessary": 8,
+      "units": "CoC7.weeks"
     },
-    "properties": {
-      "mythosTome": true
-    }
+    "sanityLoss": "1D6",
+    "gains": {
+      "cthulhuMythos": {
+        "initial": 1,
+        "final": 2
+      },
+      "occult": 0,
+      "others": []
+    },
+    "type": {
+      "mythos": true,
+      "occult": false,
+      "other": false
+    },
+    "itemKeys": [
+      "i.spell.entreat-the-eaters-of-carrion-contact-ghoul",
+      "i.spell.entreat-those-who-hide-within-the-storm-contact-sand-dweller"
+    ]
   },
   "effects": [],
   "folder": null,
@@ -31,7 +43,27 @@
     "coc7-cthulhu-invictus": {
       "category": "tome",
       "studyWeeks": 8,
-      "mythosRating": 9
+      "mythosRating": 9,
+      "legacy": {
+        "mythosGain": {
+          "initial": "1",
+          "full": "2 percentiles"
+        },
+        "properties": {
+          "mythosTome": true
+        },
+        "spells": "Entreat the Eaters of Carrion (Contact Ghoul), Entreat Those Who Hide Within the Storm (Contact Sand-Dweller)"
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.book.supplications-to-the-feasters",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

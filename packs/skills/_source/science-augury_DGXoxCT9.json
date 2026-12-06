@@ -9,14 +9,11 @@
       "value": "<p>Interpreting signs and omens for divination purposes.</p>",
       "keeper": ""
     },
-    "base": 1,
-    "value": null,
-    "skillName": "Science (Augury)",
-    "specialization": "Augury",
+    "base": "1",
+    "skillName": "Augury",
+    "specialization": "Science",
     "properties": {
-      "special": false,
-      "rpilobit": false,
-      "combat": false,
+      "special": true,
       "push": true
     }
   },
@@ -24,7 +21,23 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-new",
-      "replacesCoC7Skill": ""
+      "replacesCoC7Skill": "",
+      "legacy": {
+        "properties": {
+          "rpilobit": false,
+          "combat": false
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.science-augury",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

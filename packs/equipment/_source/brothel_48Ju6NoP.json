@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Recreation and entertainment</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 1,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "1–50 sestertii per visit"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 8300,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 1,
+          "max": 50,
+          "unit": "sestertii",
+          "per": "visit"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.brothel",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

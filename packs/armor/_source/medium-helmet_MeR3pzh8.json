@@ -6,20 +6,9 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/medium-helmet.svg",
   "system": {
     "description": {
-      "value": "<p>Metal construction</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
-    },
-    "armor": "+1D2",
-    "armorType": "helmet",
-    "localization": 0,
-    "properties": {},
-    "cost": {
-      "value": 50,
-      "unit": "sestertii"
-    },
-    "isEquipped": false
+      "value": "<p><strong>Armour:</strong> +1D2 (helmet, added to body armour). <strong>Burden:</strong> Light. <strong>Cost:</strong> 50–250 sestertii.</p><p>Metal construction</p><p>Price depends on how elaborate the helmet is; agree it with the Keeper. Light armour can be worn for long periods; the wearer can sleep, climb and swim in it (with difficulty). Book pp. 51–52.</p>",
+      "keeper": ""
+    }
   },
   "effects": [],
   "folder": null,
@@ -28,7 +17,29 @@
     "coc7-cthulhu-invictus": {
       "subType": "helmet",
       "burden": "Light",
-      "roundsToDon": 0
+      "roundsToDon": 0,
+      "legacy": {
+        "armor": "+1D2",
+        "armorType": "helmet",
+        "localization": 0,
+        "cost": {
+          "value": 50,
+          "max": 250,
+          "unit": "sestertii"
+        },
+        "isEquipped": false,
+        "burden": "Light"
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.armor.medium-helmet",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

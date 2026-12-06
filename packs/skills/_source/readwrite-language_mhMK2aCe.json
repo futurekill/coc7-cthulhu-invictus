@@ -6,17 +6,14 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/skills/readwrite-language.svg",
   "system": {
     "description": {
-      "value": "<p>Ability to read and write in a specific language.</p>",
+      "value": "<p>The ability to read, and to write, in all languages one speaks. The starting value of 10% reflects the general literacy of the average Roman citizen (book p. 47; the p. 43 table says 01%, the skill text 10%).</p>",
       "keeper": ""
     },
-    "base": 1,
-    "value": null,
+    "base": "10",
     "skillName": "Read/Write Language",
-    "specialization": "Language name (Latin, Greek, Egyptian, etc.)",
+    "specialization": "",
     "properties": {
       "special": false,
-      "rpilobit": false,
-      "combat": false,
       "push": true
     }
   },
@@ -24,7 +21,23 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-new",
-      "replacesCoC7Skill": ""
+      "replacesCoC7Skill": "",
+      "legacy": {
+        "properties": {
+          "rpilobit": false,
+          "combat": false
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.read-write-language",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

@@ -6,26 +6,70 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/travel.svg",
   "system": {
     "description": {
-      "value": "<p>Catch animals for market, supply exotic pets, sell to arenas, lead wealthy clients on staged hunts; manage both wilderness and business.</p>",
+      "value": "<p>Catch animals for market, supply exotic pets, sell to arenas, lead wealthy clients on staged hunts; manage both wilderness and business.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Merchants, barbarians, local guides, gladiatorial games promoters</p><p><strong>Occupation Skills (book p. 32):</strong> Accounting; Charm; Other Kingdom; Natural World; Navigate; Ranged Weapon (Bow or Spear or Net); Spot Hidden; Track; Throw</p><p>Hunter: the book lists \"Ranged Weapon (Bow or Spear or Net)\"; a spear uses Fighting (Spear) (p. 53), so the choice is Ranged Weapons (Bow), Fighting (Spear) or Ranged Weapons (Net).</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 1,
       "max": 35
     },
-    "occupationSkillPoints": "EDU x 2 + POW x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Merchants, barbarians, local guides, gladiatorial games promoters"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "pow": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [
+      {
+        "options": 1,
+        "itemDocuments": [],
+        "itemKeys": [
+          "i.skill.ranged-weapons-bow",
+          "i.skill.fighting-spear",
+          "i.skill.ranged-weapons-net"
+        ]
+      }
+    ],
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.charm",
+      "i.skill.other-kingdoms-any",
+      "i.skill.natural-world",
+      "i.skill.navigate",
+      "i.skill.spot-hidden",
+      "i.skill.track",
+      "i.skill.throw"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + POW x 2",
+        "contacts": {
+          "value": "Merchants, barbarians, local guides, gladiatorial games promoters"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.hunter",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

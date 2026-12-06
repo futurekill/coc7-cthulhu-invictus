@@ -1,0 +1,92 @@
+{
+  "_id": "MU8jARrWKKPUVD0l",
+  "_key": "!items!MU8jARrWKKPUVD0l",
+  "name": "Shield, Small",
+  "type": "weapon",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": {
+      "value": "<p>A shield used as a weapon to bash or fight back, with Fighting (Shield, Small). When fighting back with a shield, a draw keeps the shield's armour; an attacker with a higher level of success gets past it.</p><p>Book p. 52: 1D3+DB, base 15%. Buy the shield itself from the armour pack.</p>",
+      "keeper": ""
+    },
+    "skill": {
+      "main": {
+        "name": "i.skill.fighting-shield-small",
+        "id": ""
+      },
+      "alternativ": {
+        "name": "",
+        "id": ""
+      }
+    },
+    "range": {
+      "normal": {
+        "value": "0",
+        "damage": "1D3"
+      },
+      "long": {
+        "value": "0",
+        "damage": ""
+      },
+      "extreme": {
+        "value": "0",
+        "damage": ""
+      }
+    },
+    "properties": {
+      "rngd": false,
+      "thrown": false,
+      "impl": false,
+      "rare": false,
+      "ahdb": false,
+      "addb": true
+    },
+    "usesPerRound": {
+      "normal": "1",
+      "max": null,
+      "burst": null
+    },
+    "bullets": null,
+    "ammo": 0,
+    "malfunction": null,
+    "blastRadius": null,
+    "price": {}
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 900000,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "length": "Short",
+      "parry": "Yes",
+      "specialNotes": "Shield bash",
+      "legacy": {
+        "hands": 1,
+        "isEquipped": false
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.weapon.shield-small",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

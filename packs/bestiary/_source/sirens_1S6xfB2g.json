@@ -5,70 +5,243 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/sirens.svg",
   "system": {
-    "description": {
-      "value": "<p>months to heal) are completely deafened and immune to the effects. Due to a quirk of human physiology, female humans and boys who have yet to undergo </p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 80
+        "value": 80,
+        "formula": "(3D6+6)*5"
       },
       "con": {
-        "value": 70
+        "value": 70,
+        "formula": "4D6*5"
       },
       "siz": {
-        "value": 50
+        "value": 50,
+        "formula": "3D6*5"
       },
       "dex": {
-        "value": 60
-      },
-      "int": {
-        "value": 80
-      },
-      "pow": {
-        "value": 60
+        "value": 60,
+        "formula": "(3D6+2)*5"
       },
       "app": {
-        "value": 75
+        "value": 75,
+        "formula": "(1D6+12)*5"
+      },
+      "int": {
+        "value": 80,
+        "formula": "(3D6+6)*5"
+      },
+      "pow": {
+        "value": 60,
+        "formula": "(3D6+2)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 12,
-        "max": 12
+        "max": 12,
+        "auto": false
       },
       "mp": {
         "value": 12,
-        "max": 12
+        "max": 12,
+        "auto": false
       },
       "mov": {
-        "value": "8"
+        "value": 8,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+1D4"
+        "value": "+1D4",
+        "auto": false
       },
       "build": {
-        "value": 1
+        "value": 1,
+        "auto": false
       },
-      "san": {
-        "loss": "1/1D6"
+      "armor": {
+        "notes": true,
+        "value": "3"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "1",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": [
+        {
+          "value": 12,
+          "type": "fly"
+        }
+      ]
+    },
+    "infos": {
+      "type": "Winged Singers of Doom",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Degenerate descendants of an advanced race from a lost world whose remains form the asteroid belt; they have forgotten space flight and their technology and become cunning killers. Beautiful women above the waist, with predatory bird legs ending in hooked talons and huge feathered wings strong enough to carry twice their weight. Single-gendered and mostly solitary, they mate in threes; each lays 2-4 eggs about once a decade, hatching in 9-14 months, and the young leave after three years. They lair in sea caves and cliffs near reefs and rocks and feed on drowned sailors.</p><p><strong>Siren Song:</strong> Mature human males who hear it must get an Extreme POW success to resist for about five minutes, then roll again while they still hear it; the charmed walk off cliffs, through fire or onto rocks to reach it and fight anyone who stops them. Ears plugged with wax, wet cloth or grease: a standard POW check every five minutes. Ruptured eardrums (about three months to heal) give immunity. Women and boys before puberty are immune.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 95.</p><p><strong>Armour:</strong> 3 points of tough alien hide.</p><p><strong>Claws:</strong> Or a weapon type + DB; most avoid melee when they can.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "LIeWnMlDgAiXtXuG",
+      "_key": "!actors.items!1S6xfB2gpBLzHfz3.LIeWnMlDgAiXtXuG",
+      "name": "Fighting (Claws)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Claws",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-claws",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "fb7FAW5is1M1wAq6",
+      "_key": "!actors.items!1S6xfB2gpBLzHfz3.fb7FAW5is1M1wAq6",
+      "name": "Claws",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Or a weapon type + DB; most avoid melee when they can.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Claws)",
+            "id": "LIeWnMlDgAiXtXuG"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.sirens-claws",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "3 points of tough alien hide.",
-      "attacks": [
-        "Fighting 45% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 95
     }
   },
   "prototypeToken": {

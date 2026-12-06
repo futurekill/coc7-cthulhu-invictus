@@ -1,0 +1,52 @@
+{
+  "_id": "mGDlf2n002B7cJBy",
+  "_key": "!items!mGDlf2n002B7cJBy",
+  "name": "Science (Geography)",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/lorc/materials-science.svg",
+  "system": {
+    "description": {
+      "value": "<p>The layout of the world: countries, peoples, coastlines, mountains, rivers, roads; making and reading maps (book p. 48).</p><p>Base 01%.</p>",
+      "keeper": ""
+    },
+    "base": "1",
+    "skillName": "Geography",
+    "specialization": "Science",
+    "properties": {
+      "special": true,
+      "push": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.science-geography",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

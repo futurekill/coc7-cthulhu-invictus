@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Semicircular cloth 12-20 feet long draped over shoulder</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 15,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "15 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 4600,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 15,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.toga",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

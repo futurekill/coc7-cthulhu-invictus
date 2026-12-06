@@ -6,23 +6,38 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/book.svg",
   "system": {
     "description": {
-      "value": "<p><em>Written by the sorcerer Thoth-Amon of pre-Egyptian Stygia, discussing at length the entity known as The Prolonged of Life, a possible synonym for Charon, the ferryman of the river of Styx. This entity appears as a large, hooded giant draped in cloth and will later be known as Tawil al-'Umr, an avatar of Yog-Sothoth. Includes spells for communing with gods and speaking with animals, as well as more destructive flavors of Mythos magic.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Stygian and ancient Egyptian</td></tr>\n<tr><td><strong>Author</strong></td><td>Thoth-Amon</td></tr>\n<tr><td><strong>Date</strong></td><td>10,000 B.C.</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>1D3/1D8</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+1/+8 percentiles</td></tr>\n<tr><td><strong>Occult</strong></td><td>+5 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>27</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>32</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Apportion Ka</li>\n<li>Beseech Charon (Contact Yog-Sothoth)</li>\n<li>Chant of Thoth</li>\n<li>Command Animal</li>\n<li>Contact Tomb-Herd</li>\n</ul>",
-      "keeper": "<p><strong>Mythos Rating:</strong> 27</p>"
+      "value": "<p>Many tomes of the ancient world have claimed Thoth, the Egyptian god of knowledge, as their author. This book, written by the sorcerer Thoth-Amon of pre-Egyptian Stygia, discusses at length the entity known as The Prolonged of Life, a possible synonym for Charon, the ferryman of the river of Styx. This entity appears as a large, hooded giant draped in cloth, and will later be known as Tawil al-’Umr, an avatar of Yog-Sothoth. This book, like its namesake from Egyptian legend, includes spells used for communing with gods and for speaking with animals, as well as more destructive flavors of Mythos magic.</p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Stygian and ancient Egyptian</td></tr>\n<tr><td><strong>Author</strong></td><td>Thoth-Amon</td></tr>\n<tr><td><strong>Date</strong></td><td>10,000 B.C.</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>1D3/1D8</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+1/+8 percentiles</td></tr>\n<tr><td><strong>Occult</strong></td><td>+5 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>27</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>32</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Apportion Ka</li>\n<li>Beseech Charon (Contact Yog-Sothoth)</li>\n<li>Chant of Thoth</li>\n<li>Command Animal</li>\n<li>Contact Tomb-Herd</li>\n</ul>",
+      "keeper": "<p><strong>Mythos Rating:</strong> 27</p><p><strong>Reading gains:</strong> Reading gains (Invictus guide p. 68): Occult: +5 percentiles. CoC7 applies these on the initial reading.</p>"
     },
     "language": "Stygian and ancient Egyptian",
     "author": "Thoth-Amon",
     "date": "10,000 B.C.",
-    "sanpiLoss": "1D3/1D8",
     "mythosRating": 27,
-    "study": 32,
-    "spells": "Apportion Ka, Beseech Charon (Contact Yog-Sothoth), Chant of Thoth, Command Animal, Contact Tomb-Herd",
-    "mythosGain": {
-      "initial": "1",
-      "full": "8 percentiles"
+    "study": {
+      "necessary": 32,
+      "units": "CoC7.weeks"
     },
-    "properties": {
-      "mythosTome": true
-    }
+    "sanityLoss": "1D3/1D8",
+    "gains": {
+      "cthulhuMythos": {
+        "initial": 1,
+        "final": 8
+      },
+      "occult": 5,
+      "others": []
+    },
+    "type": {
+      "mythos": true,
+      "occult": true,
+      "other": false
+    },
+    "itemKeys": [
+      "i.spell.apportion-ka",
+      "i.spell.beseech-charon-contact-yog-sothoth",
+      "i.spell.chant-of-thoth",
+      "i.spell.command-animal",
+      "i.spell.contact-tomb-herd"
+    ]
   },
   "effects": [],
   "folder": null,
@@ -31,7 +46,27 @@
     "coc7-cthulhu-invictus": {
       "category": "tome",
       "studyWeeks": 32,
-      "mythosRating": 27
+      "mythosRating": 27,
+      "legacy": {
+        "mythosGain": {
+          "initial": "1",
+          "full": "8 percentiles"
+        },
+        "properties": {
+          "mythosTome": true
+        },
+        "spells": "Apportion Ka, Beseech Charon (Contact Yog-Sothoth), Chant of Thoth, Command Animal, Contact Tomb-Herd"
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.book.the-book-of-thoth",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

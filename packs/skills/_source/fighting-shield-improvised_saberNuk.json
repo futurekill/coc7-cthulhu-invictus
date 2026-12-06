@@ -1,0 +1,52 @@
+{
+  "_id": "saberNukI7d0tGo5",
+  "_key": "!items!saberNukI7d0tGo5",
+  "name": "Fighting (Shield, Improvised)",
+  "type": "skill",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": {
+      "value": "<p>Anything not made as a shield but used as one (a chair, a small door, a large branch).</p><p>Fighting (Shield) blocks attacks instead of Dodge (later attacks that round get one bonus die; not against missiles) and attacks or fights back with the shield. Each shield type is its own skill; an unfamiliar type uses its base score (book pp. 52–53). Base 10%.</p>",
+      "keeper": ""
+    },
+    "base": "10",
+    "skillName": "Shield, Improvised",
+    "specialization": "Fighting",
+    "properties": {
+      "special": true,
+      "fighting": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.fighting-shield-improvised",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

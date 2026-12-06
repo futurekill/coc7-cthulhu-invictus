@@ -1,0 +1,55 @@
+{
+  "_id": "51DTjBlUH9PrNZ6I",
+  "_key": "!items!51DTjBlUH9PrNZ6I",
+  "name": "Wax Writing Tablet",
+  "type": "item",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/writing.svg",
+  "system": {
+    "description": {
+      "value": "<p>Tablet with wax layer for messages, erasable</p>",
+      "keeper": ""
+    },
+    "price": {
+      "invictus": "45 sestertii"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3500,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 45,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.wax-writing-tablet",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

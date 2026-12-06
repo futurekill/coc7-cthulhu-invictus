@@ -6,26 +6,60 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.svg",
   "system": {
     "description": {
-      "value": "<p>Oversee public works or military logistics, collect taxes by bidding on contracts; balance collecting taxes without over-taxing people.</p>",
+      "value": "<p>Oversee public works or military logistics, collect taxes by bidding on contracts; balance collecting taxes without over-taxing people.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Prefects, senators, merchants, caravanners, farmers, artists/craftmen</p><p><strong>Occupation Skills (book p. 35):</strong> Accounting; Charm; Empire; Insight; Intimidate; Library Use; Persuade; Status</p><p><strong>Note:</strong> +10% to Accounting.</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 35,
       "max": 60
     },
-    "occupationSkillPoints": "EDU x 2 + POW x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Prefects, senators, merchants, caravanners, farmers, artists/craftmen"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "pow": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.charm",
+      "i.skill.empire",
+      "i.skill.insight",
+      "i.skill.intimidate",
+      "i.skill.library-use",
+      "i.skill.persuade",
+      "i.skill.credit-rating"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": "+10% to Accounting"
+      "specialNotes": "+10% to Accounting",
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + POW x 2",
+        "contacts": {
+          "value": "Prefects, senators, merchants, caravanners, farmers, artists/craftmen"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.publican",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

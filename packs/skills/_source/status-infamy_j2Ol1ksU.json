@@ -6,25 +6,39 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/skills/status-infamy.svg",
   "system": {
     "description": {
-      "value": "<p>Your standing and reputation within Roman society or notoriety for misdeeds.</p>",
+      "value": "<p>Your standing and reputation within Roman society or notoriety for misdeeds.</p><p>This is the <em>Cthulhu Invictus</em> equivalent of Credit Rating (book p. 48): it sets social class, money and assets (pp. 15–17). Status does not advance as other skills do; the Keeper awards or removes points at the end of a scenario. Occupations marked Infamy use this skill as Infamy instead of Status.</p>",
       "keeper": ""
     },
-    "base": 0,
-    "value": null,
+    "base": "0",
     "skillName": "Status / Infamy",
     "specialization": "",
     "properties": {
       "special": false,
-      "rpilobit": false,
-      "combat": false,
-      "push": true
+      "push": true,
+      "noxpgain": true
     }
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-new",
-      "replacesCoC7Skill": ""
+      "replacesCoC7Skill": "",
+      "legacy": {
+        "properties": {
+          "rpilobit": false,
+          "combat": false
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.credit-rating",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

@@ -4,6 +4,9 @@ A comprehensive Foundry VTT module bringing the **Cthulhu Invictus** setting to 
 
 Based on the *7th Edition Guide to Cthulhu Invictus* by Golden Goblin Press.
 
+User guide: the [project wiki](https://github.com/futurekill/coc7-cthulhu-invictus/wiki) (sources in `docs/wiki/`).
+Changes: [CHANGELOG.md](CHANGELOG.md).
+
 ## Requirements
 
 - **Foundry VTT** v13+
@@ -17,22 +20,27 @@ Based on the *7th Edition Guide to Cthulhu Invictus* by Golden Goblin Press.
 The **Cthulhu Invictus Investigator** sheet is CoC7's V3 investigator sheet plus an **Invictus** tab (helmet ribbon), providing:
 
 - **Roman Name** fields (praenomen, nomen, cognomen)
-- **Status** score (0–100) with automatic social class derivation across 7 tiers (Infamy through Imperial)
-- **Wealth** calculations — starting coinage, daily expenses, and assets derived from Status
+- **Status** (0–100) with social class from the book's six tiers, Vagabond to Super Rich (pp. 16–17). Status is the
+  **Status / Infamy** skill (CoC7's credit-rating skill): the tab shows its value; edit it on the Skills tab. Actors
+  without that skill keep a Status field on the tab.
+- **Wealth** — starting coinage, daily expenses and assets from Status, in sestertii (the same values as CoC7's
+  Cash and Assets)
 - **Religion/Philosophy** selection from 17 Roman-era belief systems
 - **Faith Points** tracking (when the optional Faith & Luck rule is enabled)
 
-### Compendium Packs (280 entries)
+### Compendium Packs (394 entries)
 
 | Pack | Count | Contents |
 |------|-------|----------|
-| Occupations | 57 | All Invictus occupations with credit rating, skills, and backstory guidance |
-| Skills | 11 | New and modified skills (Empire, Oratory, Science: Augury, Status, etc.) |
-| Equipment | 122 | 21 weapons, 13 armor types, 88 general items with period-accurate pricing |
-| Bestiary | 30 | Mythological creatures (Centaurs, Gorgons, Hydrae, Minotaurs, etc.) and Mythos entities |
+| Occupations | 57 | All Invictus occupations (book pp. 26–37): skill points, Status range, occupation skills, choices and weapon skill groups for CoC7's character wizard |
+| Skills | 52 | 51 skills for the Invictus era (Insight, Ranged Weapons, Fighting (Shield), Status / Infamy, Empire, Invictus specializations, and CoC7 skills with Invictus bases) and the **Cthulhu Invictus** setup for the character wizard |
+| Weapons | 33 | Melee and ranged weapons of pp. 54–55, thrown versions that use Throw, and shields used as weapons |
+| Armor | 13 | Armour, helmets and shields, with burden, fit and the shield table (pp. 51–52) |
+| Equipment | 91 | General items, services and ammunition with prices in sestertii (ranges and units as in the book) |
+| Bestiary | 30 | Creatures of pp. 75–95 with full stat blocks, attacks linked to skills, and five from other books |
 | Rollable Tables | 5 | Backstory generators (Traits, Ideology, Significant People, Locations, Possessions) |
-| Tomes & Spells | 46 | 21 Mythos tomes, 14 spells, 11 artifacts with full stats and lore |
-| Journal (Lore) | 9 | Setting overview, Roman society, religion, cults, legions, patrons, and more |
+| Tomes & Spells | 103 | 21 Mythos tomes linked to their spells, 14 Invictus spells, 57 reference spells, 11 artifacts |
+| Journal (Lore) | 10 | Setting overview, Roman society, religion, cults, legions, patrons, and a Rules Reference |
 
 ### Optional Rules
 
@@ -73,12 +81,23 @@ replacing CoC7's character data model, which the spec also forbids, and CoC7's m
 `system.invictus` key when this module is disabled (checked live), so a duplicate, export or compendium import would
 lose the data. Flags keep the data safe when the module is off.
 
+Compendium items use CoC7 9.2's own fields (CoC ID, `invictus` era, price, book and occupation fields). Source
+values that CoC7 has no field for (armour value and type, weapon hands, the original occupation formula text and
+similar) are kept verbatim in `flags.coc7-cthulhu-invictus.legacy`; the readable ones are also in the description.
+
 ## Installation
 
-1. Download or clone this repository into your Foundry VTT `Data/modules/` directory
-2. Ensure the folder is named `coc7-cthulhu-invictus`
+1. In Foundry's **Add-on Modules → Install Module**, paste the manifest URL
+   `https://github.com/futurekill/coc7-cthulhu-invictus/releases/latest/download/module.json` and install.
+   (Or unzip a release's `coc7-cthulhu-invictus.zip` into `Data/modules/coc7-cthulhu-invictus`.)
+2. Install the CoC7 system 9.x first; Foundry 13 is required.
 3. Activate the module in your CoC7 world's Module Management settings
-4. Configure optional rules in Module Settings
+4. In CoC7's system settings, set **World Era** to **Invictus**. The module's compendium items carry CoC7's
+   `invictus` era: in other eras CoC7 does not offer them by CoC ID (tome spell links, character creation),
+   and CoC7's own skills (e.g. Ride) are used instead.
+5. Create investigators with CoC7's **Investigator Creation Wizard** and the **Cthulhu Invictus** setup: it offers
+   the Invictus skill list, the 57 occupations and money in sestertii.
+6. Configure optional rules in Module Settings
 
 ## Settings
 
@@ -90,6 +109,32 @@ lose the data. Flags keep the data safe when the module is off.
 | `optionalAugury` | `false` | Enable full augury divination workflow |
 | `optionalExperiencedInvestigators` | `false` | Additional skill points at character creation |
 | `currencyUnit` | `sestertii` | Display label for currency |
+| `theme` (per player) | `default` | Interface theme: Default, Imperial, Scriptorium, Legion, Mosaic, Tenebrae |
+| `themeStyle` (per player) | `colours` | Colours only, or Full skin (also fonts, sidebar and chat cards) |
+
+## Interface themes
+
+Each player picks a theme for their own screen under Configure Settings → Cthulhu Invictus. **Default** is the
+standard Invictus look and is not changed by the themes. The five themes recolour the CoC7 character and item
+sheets, the sidebar and chat cards:
+
+| Theme | Look | Full-skin fonts | Signature |
+|---|---|---|---|
+| Imperial | marble and gold | Cinzel, EB Garamond | laurel sprig on headings |
+| Scriptorium | parchment and ink | IM Fell English, Alegreya | rubricated initials |
+| Legion | bronze and oxblood | Marcellus SC, Source Sans 3 | bronze rivets |
+| Mosaic | tesserae | Marcellus, Alegreya Sans | tessera band |
+| Tenebrae | wax tablet and verdigris | Cormorant Garamond, Spectral | incised lettering |
+
+- Every theme works with Foundry's light and dark modes. Sheets follow the **applications** colour scheme; the
+  sidebar and chat follow the **interface** scheme (Configure Settings → Core → User Interface).
+- **Colours only** changes the palette. **Full skin** also changes fonts, the sidebar and chat cards.
+- All text meets WCAG AA contrast; keyboard focus shows a 2 px ring.
+- The fonts are bundled (SIL Open Font License 1.1, see `assets/fonts/FONTS.md`) and load only in Full skin.
+  The module loads no fonts from the web. (CoC7 itself still requests Google Fonts.)
+- Themes restyle; they do not move or remove anything. Colours only changes colours. Full skin also changes fonts,
+  font sizes, borders and some spacing of chat cards and headers. Known limit: CoC7's own skill icon squares and
+  weapon toggle buttons keep CoC7's colours.
 
 ## Project Structure
 
@@ -99,7 +144,8 @@ coc7-cthulhu-invictus/
 ├── scripts/
 │   ├── main.js                          # Entry point, hooks, public API
 │   ├── constants.js                     # MODULE_ID
-│   ├── settings.js                      # World-scope setting registration
+│   ├── settings.js                      # Setting registration (world rules, per-player theme)
+│   ├── theme.js                         # Interface theme body classes
 │   ├── data/
 │   │   └── StatusModel.js               # Status tiers, wealth derivation, flag helpers
 │   ├── sheets/
@@ -112,18 +158,25 @@ coc7-cthulhu-invictus/
 ├── templates/sheets/
 │   └── invictus-character.hbs           # Handlebars template for Invictus tab
 ├── styles/
-│   └── invictus.css                     # Roman-themed styling
+│   ├── invictus.css                     # Roman-themed styling (Default)
+│   ├── fonts.css                        # Bundled theme fonts (@font-face)
+│   └── themes.css                       # Interface themes (scoped under body.inv-*)
 ├── lang/
 │   └── en.json                          # English localization (~180 keys)
 ├── packs/
 │   ├── occupations/_source/             # 57 occupation Items
-│   ├── skills/_source/                  # 11 skill Items
-│   ├── equipment/_source/               # 122 weapon/armor/item entries
+│   ├── skills/_source/                  # 51 skill Items + the Invictus setup
+│   ├── weapons/_source/                 # 33 weapon Items
+│   ├── armor/_source/                   # 13 armour Items
+│   ├── equipment/_source/               # 91 item Items
 │   ├── bestiary/_source/                # 30 creature Actors
 │   ├── rollable-tables/_source/         # 5 backstory RollTables
-│   ├── tomes-and-spells/_source/        # 46 tomes, spells, artifacts
-│   └── journal/_source/                 # 9 lore JournalEntries
-└── assets/icons/                        # Placeholder icon directories
+│   ├── tomes-and-spells/_source/        # 103 tomes, spells, artifacts
+│   └── journal/_source/                 # 10 lore JournalEntries
+└── assets/
+    ├── icons/                           # Item and actor icons
+    ├── fonts/                           # OFL theme fonts + FONTS.md
+    └── ui/laurel.svg                    # Imperial theme ornament (our own drawing)
 ```
 
 ## Related Modules

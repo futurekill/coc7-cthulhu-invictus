@@ -9,14 +9,11 @@
       "value": "<p>Ride horses and other animals.</p>",
       "keeper": ""
     },
-    "base": 5,
-    "value": null,
+    "base": "5",
     "skillName": "Ride",
     "specialization": "",
     "properties": {
       "special": false,
-      "rpilobit": false,
-      "combat": false,
       "push": true
     }
   },
@@ -24,7 +21,23 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-new",
-      "replacesCoC7Skill": ""
+      "replacesCoC7Skill": "",
+      "legacy": {
+        "properties": {
+          "rpilobit": false,
+          "combat": false
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.ride",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

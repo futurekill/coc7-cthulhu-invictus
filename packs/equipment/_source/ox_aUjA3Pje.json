@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Powerful beast for heaviest loads</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 1000,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "1000 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 6700,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 1000,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.ox",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

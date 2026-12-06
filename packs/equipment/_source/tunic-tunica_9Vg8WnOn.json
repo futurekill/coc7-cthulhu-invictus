@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Simple garment with two sleeves and head opening</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 50,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "50 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 4800,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 50,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.tunic-tunica",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

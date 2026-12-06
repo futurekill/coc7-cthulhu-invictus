@@ -12,6 +12,7 @@ import { MODULE_ID } from './constants.js';
 export { MODULE_ID };
 
 import { registerSettings } from './settings.js';
+import { applyTheme } from './theme.js';
 import { createInvictusSheetClass, TAB_TEMPLATE } from './sheets/InvictusCharacterSheet.js';
 import { initInvictusData, getInvictusData } from './data/StatusModel.js';
 import * as infection from './optional-rules/infection.js';
@@ -38,6 +39,7 @@ Hooks.once('init', () => {
 
   // Register world-scope settings (optional rules, currency display, etc.)
   registerSettings();
+  applyTheme();
 
   foundry.applications.handlebars.loadTemplates([TAB_TEMPLATE]);
 
@@ -47,6 +49,7 @@ Hooks.once('init', () => {
   });
 
   Handlebars.registerHelper('invictusFormatCoin', (amount, unit) => {
+    if (typeof amount === 'string' && amount) return `${amount} ${unit}`; // a roll, e.g. "1D6"
     if (typeof amount !== 'number') return '—';
     const formatted = amount.toLocaleString();
     return `${formatted} ${unit}`;

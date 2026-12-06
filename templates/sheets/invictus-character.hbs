@@ -35,9 +35,14 @@
     <div class="invictus-status-row">
       <div class="invictus-field invictus-status-score">
         <label>{{localize "INVICTUS.Status.Label"}}</label>
+        {{#if statusFromSkill}}
+        <span class="invictus-derived" data-tooltip="{{localize "INVICTUS.Status.FromSkill"}}">{{status}}</span>
+        <small class="invictus-hint">{{localize "INVICTUS.Status.FromSkill"}}</small>
+        {{else}}
         <input type="number" name="{{flagPath}}.status"
                value="{{invictus.status}}" min="0" max="100" step="1"
                {{#unless isEditable}}disabled{{/unless}} />
+        {{/if}}
       </div>
 
       <div class="invictus-field invictus-social-class">
@@ -123,13 +128,12 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td>0</td><td>{{localize "INVICTUS.Status.Tier.Infamy"}}</td><td>0</td></tr>
-          <tr><td>01–19</td><td>{{localize "INVICTUS.Status.Tier.WorkingPoor"}}</td><td>50 ses.</td></tr>
-          <tr><td>20–39</td><td>{{localize "INVICTUS.Status.Tier.WorkingClass"}}</td><td>100 ses.</td></tr>
-          <tr><td>40–59</td><td>{{localize "INVICTUS.Status.Tier.MiddleClass"}}</td><td>500 ses.</td></tr>
-          <tr><td>60–79</td><td>{{localize "INVICTUS.Status.Tier.UpperMiddle"}}</td><td>1,500 ses.</td></tr>
-          <tr><td>80–99</td><td>{{localize "INVICTUS.Status.Tier.Senatorial"}}</td><td>3,500 ses.</td></tr>
-          <tr><td>100</td><td>{{localize "INVICTUS.Status.Tier.Imperial"}}</td><td>1,000,000 ses.</td></tr>
+          <tr><td>00–09</td><td>{{localize "INVICTUS.Status.Tier.Vagabond"}}</td><td>2 ses.</td></tr>
+          <tr><td>10–30</td><td>{{localize "INVICTUS.Status.Tier.Poor"}}</td><td>25 ses.</td></tr>
+          <tr><td>31–50</td><td>{{localize "INVICTUS.Status.Tier.LowerMiddle"}}</td><td>70 ses.</td></tr>
+          <tr><td>51–79</td><td>{{localize "INVICTUS.Status.Tier.UpperMiddle"}}</td><td>700 ses.</td></tr>
+          <tr><td>80–99</td><td>{{localize "INVICTUS.Status.Tier.Rich"}}</td><td>3,500 ses.</td></tr>
+          <tr><td>100</td><td>{{localize "INVICTUS.Status.Tier.SuperRich"}}</td><td>1,000,000 ses.</td></tr>
         </tbody>
       </table>
     </details>

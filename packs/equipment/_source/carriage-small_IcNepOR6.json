@@ -6,22 +6,37 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/transport.svg",
   "system": {
     "description": {
-      "value": "<p>Four-wheeled carriage for 1\u20134 passengers</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "value": "<p>Four-wheeled carriage for 1–4 passengers</p>",
+      "keeper": ""
     },
-    "cost": {
-      "value": 300,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "300 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 6900,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 300,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.carriage-small",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

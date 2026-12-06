@@ -6,20 +6,9 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/hardened-leather.svg",
   "system": {
     "description": {
-      "value": "<p>Thicker hardened-by-boiling leather</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
-    },
-    "armor": "1D4",
-    "armorType": "body",
-    "localization": 0,
-    "properties": {},
-    "cost": {
-      "value": 100,
-      "unit": "sestertii"
-    },
-    "isEquipped": false
+      "value": "<p><strong>Armour:</strong> 1D4 (body). <strong>Burden:</strong> Light. <strong>Fits other SIZ:</strong> No. <strong>Rounds to don:</strong> 2. <strong>Cost:</strong> 100 sestertii.</p><p>Thicker hardened-by-boiling leather</p><p>Light armour can be worn for long periods; the wearer can sleep, climb and swim in it (with difficulty). Book p. 51.</p>",
+      "keeper": ""
+    }
   },
   "effects": [],
   "folder": null,
@@ -28,7 +17,30 @@
     "coc7-cthulhu-invictus": {
       "subType": "body",
       "burden": "Light",
-      "roundsToDon": 2
+      "roundsToDon": 2,
+      "legacy": {
+        "armor": "1D4",
+        "armorType": "body",
+        "localization": 0,
+        "cost": {
+          "value": 100,
+          "unit": "sestertii"
+        },
+        "isEquipped": false,
+        "burden": "Light",
+        "fitsOtherSiz": "No",
+        "roundsToDon": 2
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.armor.hardened-leather",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

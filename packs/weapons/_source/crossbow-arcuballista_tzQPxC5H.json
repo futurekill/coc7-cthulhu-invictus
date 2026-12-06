@@ -6,14 +6,12 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/crossbow-arcuballista.svg",
   "system": {
     "description": {
-      "value": "<p>Mechanical weapon, bolts break/lost 80%</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "value": "<p>Mechanical weapon, bolts break/lost 80%</p><p>Book p. 55: 1D4+1, 40 yds, 1 per round, 100 sestertii. No damage bonus.</p>",
+      "keeper": ""
     },
     "skill": {
       "main": {
-        "name": "Fighting: Crossbow",
+        "name": "i.skill.ranged-weapons-crossbow",
         "id": ""
       },
       "alternativ": {
@@ -23,44 +21,38 @@
     },
     "range": {
       "normal": {
-        "value": 50,
-        "units": "",
-        "damage": "1D10+2"
+        "value": "40",
+        "damage": "1D4+1"
       },
       "long": {
-        "value": 100,
-        "units": "",
-        "damage": "1D10+2"
+        "value": "",
+        "damage": ""
       },
       "extreme": {
-        "value": 200,
-        "units": "",
-        "damage": "1D10+2"
+        "value": "",
+        "damage": ""
       }
     },
-    "damage": "1D10+2",
     "properties": {
-      "melee": false,
       "rngd": true,
       "thrown": false,
       "impl": true,
       "rare": false,
-      "ahdb": true,
+      "ahdb": false,
       "addb": false
     },
-    "usesPerRound": "1/3",
-    "hands": 2,
-    "cost": {
-      "value": 100,
-      "unit": "sestertii"
+    "usesPerRound": {
+      "normal": "1",
+      "max": "1",
+      "burst": null
     },
-    "isEquipped": false,
-    "wpnType": "",
-    "bullets": null,
-    "ammo": 0,
+    "bullets": 1,
+    "ammo": 1,
     "malfunction": null,
     "blastRadius": null,
-    "price": {}
+    "price": {
+      "invictus": "100 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
@@ -69,7 +61,25 @@
     "coc7-cthulhu-invictus": {
       "length": "Medium",
       "specialNotes": "Mechanical weapon, bolts break/lost 80%",
-      "parry": ""
+      "parry": "",
+      "legacy": {
+        "hands": 2,
+        "cost": {
+          "value": 100,
+          "unit": "sestertii"
+        },
+        "isEquipped": false
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.weapon.crossbow-arcuballista",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

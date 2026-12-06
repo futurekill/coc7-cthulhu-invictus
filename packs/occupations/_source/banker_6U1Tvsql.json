@@ -6,26 +6,54 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.svg",
   "system": {
     "description": {
-      "value": "<p>Exchange foreign coins for Roman currency, spot forgeries, oversee auctions, issue payments between cities/provinces, and provide loans.</p>",
+      "value": "<p>Exchange foreign coins for Roman currency, spot forgeries, oversee auctions, issue payments between cities/provinces, and provide loans.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Patrons, patricians, merchants, business owners</p><p><strong>Occupation Skills (book p. 27):</strong> Accounting; Art/Craft (Forgery); Charm; Fast Talk; Fighting (Short Sword); Persuade; Status; +1 any</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 20,
       "max": 60
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Patrons, patricians, merchants, business owners"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.art-craft-forgery",
+      "i.skill.charm",
+      "i.skill.fast-talk",
+      "i.skill.fighting-sword",
+      "i.skill.persuade",
+      "i.skill.credit-rating"
+    ],
+    "personal": 1,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Patrons, patricians, merchants, business owners"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.banker",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

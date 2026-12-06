@@ -6,26 +6,61 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/civic.svg",
   "system": {
     "description": {
-      "value": "<p>Manage slave labor to ensure work gets done; read body language, detect lies, motivate through carrot, stick, or fear; prevent insurrections.</p>",
+      "value": "<p>Manage slave labor to ensure work gets done; read body language, detect lies, motivate through carrot, stick, or fear; prevent insurrections.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Slaves, slavers, patricians</p><p><strong>Occupation Skills (book p. 34):</strong> Art/Craft; Fighting (Brawling); Intimidate; Insight; Listen; Other Language; Persuade; Spot Hidden; Whip</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 15,
       "max": 35
     },
-    "occupationSkillPoints": "EDU x 2 + STR x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Slaves, slavers, patricians"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "str": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.art-craft-any",
+      "i.skill.fighting-brawl",
+      "i.skill.intimidate",
+      "i.skill.insight",
+      "i.skill.listen",
+      "i.skill.language-any",
+      "i.skill.persuade",
+      "i.skill.spot-hidden",
+      "i.skill.fighting-whip"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + STR x 2",
+        "contacts": {
+          "value": "Slaves, slavers, patricians"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.overseer",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

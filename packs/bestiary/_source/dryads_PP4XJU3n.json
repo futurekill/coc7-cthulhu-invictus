@@ -5,70 +5,238 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/dryads.svg",
   "system": {
-    "description": {
-      "value": "<p>and have perfect memories; these can offer secrets to the investi\u0002gators in return for their lives. or be forced to embrace the dryad\u2019s simulacrum. Th</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 50
+        "value": 50,
+        "formula": "3D6*5"
       },
       "con": {
-        "value": 70
+        "value": 70,
+        "formula": "4D6*5"
       },
       "siz": {
-        "value": 55
+        "value": 55,
+        "formula": "(3D6+1)*5"
       },
       "dex": {
-        "value": 70
-      },
-      "int": {
-        "value": 50
-      },
-      "pow": {
-        "value": 60
+        "value": 70,
+        "formula": "4D6*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 50,
+        "formula": "(3D6+2)*5"
+      },
+      "pow": {
+        "value": 60,
+        "formula": "3D6*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 12,
-        "max": 12
+        "max": 12,
+        "auto": false
       },
       "mp": {
         "value": 12,
-        "max": 12
+        "max": 12,
+        "auto": false
       },
       "mov": {
-        "value": "10"
+        "value": 10,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+0"
+        "value": "0",
+        "auto": false
       },
       "build": {
-        "value": 0
+        "value": 0,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D6"
+      "armor": {
+        "notes": true,
+        "value": "0"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "0"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Alien Woodland Seducers",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Sentient alien plants that took root on Earth and mimic oak, ash, willow or birch, always in midsummer leaf. A dryad grows a human simulacrum of sticky fungal tissue that can act within 100 feet of its tree; its pheromones make humans see the most beautiful woman imaginable. The simulacrum embraces victims and drinks their fluids through root-like tendrils while they float in euphoria; victims are left coated in sweet resin with hazy memories. Satyrs hunt simulacra like cats after catnip. To kill a dryad, find its true tree, dispatch the simulacrum, then cut or burn the tree; ancient dryads may bargain with secrets.</p><p><strong>Pheromone Attack:</strong> Within 60 feet of the simulacrum, a CON check each round to resist being compelled to embrace it; covering the nose does not help (the toxin passes through skin). It can feed on several victims at once.</p><p><strong>Feeding:</strong> Usually drains 1D4 x 10% of the victim's CON over 10 minutes per 10%; when desperate (35%) it drains 1D6+4 x 10%, which may kill. Survivors recover 1D10+5 CON a day.</p><p><strong>Simulacrum:</strong> If taken more than 100 feet from the tree it dissolves; a new one forms in about an hour. Its flesh is Deadly poison to humans. A blooming dryad sends a child simulacrum up to 500 feet carrying a seed.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 81.</p><p><strong>Armour:</strong> None.</p><p><strong>Sanity loss:</strong> None, unless one clearly sees a simulacrum's true form while unaffected by the pheromones: 1/1D6.</p><p><strong>Fighting (simulacrum):</strong> Only the simulacrum attacks; the tree itself cannot.</p><p><strong>Printed values:</strong> INT roll is printed \"3D6+2 x 5\"; its average 50 fits 3D6 x 5, not (3D6+2) x 5 (60).</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "bSledii5M4nWjKAJ",
+      "_key": "!actors.items!PP4XJU3nBC4oAv0D.bSledii5M4nWjKAJ",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/mailed-fist.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "25",
+        "adjustments": {
+          "base": 25,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "AbemkPKgaekyq6e8",
+      "_key": "!actors.items!PP4XJU3nBC4oAv0D.AbemkPKgaekyq6e8",
+      "name": "Fighting (simulacrum)",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Only the simulacrum attacks; the tree itself cannot.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "bSledii5M4nWjKAJ"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D3"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": false
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.dryads-fighting-simulacrum",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "None.",
-      "attacks": [
-        "Fighting 25% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 81
     }
   },
   "prototypeToken": {

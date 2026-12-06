@@ -5,70 +5,238 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/minotaurs.svg",
   "system": {
-    "description": {
-      "value": "<p>oddities are usually killed, but if allowed to live, they are often res\u0002cued by their father, a wild minotaur, once he hears them bleating for help. Y</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 110
+        "value": 110,
+        "formula": "(3D6+12)*5"
       },
       "con": {
-        "value": 130
+        "value": 130,
+        "formula": "(4D6+12)*5"
       },
       "siz": {
-        "value": 100
+        "value": 100,
+        "formula": "(4D6+6)*5"
       },
       "dex": {
-        "value": 70
-      },
-      "int": {
-        "value": 50
-      },
-      "pow": {
-        "value": 60
+        "value": 70,
+        "formula": "4D6*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "pow": {
+        "value": 60,
+        "formula": "(3D6+2)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 23,
-        "max": 23
+        "max": 23,
+        "auto": false
       },
       "mp": {
         "value": 12,
-        "max": 12
+        "max": 12,
+        "auto": false
       },
       "mov": {
-        "value": "10"
+        "value": 10,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+2D6"
+        "value": "+2D6",
+        "auto": false
       },
       "build": {
-        "value": 3
+        "value": 3,
+        "auto": false
       },
-      "san": {
-        "loss": "1/1D6"
+      "armor": {
+        "notes": true,
+        "value": "6"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "1",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Bull-Headed Masters of the Maze",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Huge bull-headed men bred by the Izdonarii as shock troops against K'n-yan, bodyguards and gladiators; always male, some (20%) with tails, with an uncanny gift for mazes and a hunger for human flesh. Few survive: some roam remote ruins, islands and wilds, others are kept by cults, mad rulers and sorcerers. They understand most languages but only bleat, huff, growl and roar. Some cults breed them with human women (the mother always dies); wild ones may sire bull-headed calves on cows, which they will rescue if they hear them bleat.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 91.</p><p><strong>Armour:</strong> 6 points of thick hide and muscle. About half use shields; only those kept by powerful patrons wear armour, never heavier than leather and rings.</p><p><strong>Gore or Unarmed:</strong> Gores with the horns, or the usual unarmed attacks. About half wield weapons and shields: by weapon type + DB.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "f6KEgdDewOFHmCxs",
+      "_key": "!actors.items!tcozMdant8nXiWqs.f6KEgdDewOFHmCxs",
+      "name": "Fighting (Gore or Unarmed)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Gore or Unarmed",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-gore-or-unarmed",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "63w6KHrD2yGPQNk1",
+      "_key": "!actors.items!tcozMdant8nXiWqs.63w6KHrD2yGPQNk1",
+      "name": "Gore or Unarmed",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Gores with the horns, or the usual unarmed attacks. About half wield weapons and shields: by weapon type + DB.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Gore or Unarmed)",
+            "id": "f6KEgdDewOFHmCxs"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.minotaurs-gore-or-unarmed",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "6 points of thick hide and muscle. In addition, about",
-      "attacks": [
-        "Fighting 50% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 91
     }
   },
   "prototypeToken": {

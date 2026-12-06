@@ -6,11 +6,8 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/artifact.svg",
   "system": {
     "description": {
-      "value": "<p><em>Luxurious silk-like cloth woven from dark goddess' webs by cults of Atlach-Nacha. Technique began in Hyperborea, now practiced by cult of Arachne who secretly worship Atlach-Nacha. Fabric is incredibly durable, tough as hardened leather (difficult to tailor). A tunic, toga, or stolae/palla (women's dress and shawl) offers 3 points of protection. 85% of garments are women's clothing as cult is mostly matriarchal. When fabric is cut, nearly impossible to repair. After 20 points of cumulative cuts, loses all protective benefit. However, it can repair itself if soaked in freshly spilled blood and stored in complete darkness overnight. Creation is extremely difficult, requiring years of training, ritual summoning of Atlach-Nacha, and human sacrifice. Made only for senior cultists and passed as heirlooms. Non-worshippers gaining such garments bring immense shame and will be actively pursued and sacrificed by the cultist who lost it.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Protective Garment</td></tr>\n<tr><td><strong>Used By</strong></td><td>Human cultists of Atlach-Nacha</td></tr>\n<tr><td><strong>Effect</strong></td><td>3 points of protection; incredibly durable; repairs in freshly spilled blood stored in complete darkness; loses protective value after 20 points of cumulative cutting damage</td></tr>\n</table>",
+      "value": "<p>Cults in the service of Atlach-Nacha have long known the secrets of weaving the dark goddess’ webs into a luxurious silk-like cloth. This technique began in Hyperborea, but has been passed down through the ages and is now widely practiced by those in the cult of Arachne who secretly worship Atlach-Nacha. The fabric made from the silks of Arachne is incredibly durable, as tough to cut through as hardened leather. This makes tailoring it into garments incredibly difficult, but well worth the effort. A long silken tunic, toga, or stolae and palla (dress and shawl) offer 3 points of protection. As the cult of Arachne is mostly matriarchal, 85% of such garments are women’s clothing.</p><p>Unfortunately, when the fabric is cut, it is nearly impossible to repair. Once it takes more than 20 points worth of cuts, it loses all protective benefit. E.g., an investigator hurls a spear at a cultist wearing silks of Arachne, doing five points of damage. Three points of damage are absorbed, and both cultist and clothing take two points of damage. Once the fabric takes 20 points worth of damage, its protective value drops to 0. However, it can repair itself, but to do so it must be soaked in freshly spilled blood and stored in complete darkness overnight.</p><p>The creation of these garments is extremely difficult, requiring years of training in weaving and sewing, a ritual to summon the Great Old One Atlach-Nacha, and a human sacrifice to the entity in order to be allowed to harvest her silk. They are made for the most senior cultists and passed down as heirlooms. Should one who is not a worshipper of Atlach-Nacha ever gain possession of such garments, it would bring immense shame to the cultist who lost it. That cultist would make a concerted effort not only to recover the garment, but also to sacrifice the offender to Atlach-Nacha to show penance for failing to prevent the non-believer from touching it.</p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Protective Garment</td></tr>\n<tr><td><strong>Used By</strong></td><td>Human cultists of Atlach-Nacha</td></tr>\n<tr><td><strong>Effect</strong></td><td>3 points of protection; incredibly durable; repairs in freshly spilled blood stored in complete darkness; loses protective value after 20 points of cumulative cutting damage</td></tr>\n</table>",
       "keeper": "<p><strong>Effect:</strong> 3 points of protection; incredibly durable; repairs in freshly spilled blood stored in complete darkness; loses protective value after 20 points of cumulative cutting damage</p>"
-    },
-    "properties": {
-      "special": true
     }
   },
   "effects": [],
@@ -19,7 +16,22 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "category": "artifact",
-      "artifactType": "Protective Garment"
+      "artifactType": "Protective Garment",
+      "legacy": {
+        "properties": {
+          "special": true
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.the-silks-of-arachne",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

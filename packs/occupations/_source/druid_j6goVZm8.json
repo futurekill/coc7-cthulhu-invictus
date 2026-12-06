@@ -6,26 +6,60 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/religious.svg",
   "system": {
     "description": {
-      "value": "<p>Member of religious order of Celtic peoples; symbol of culture and identity; hunted by Romans; keep faith and people&#x27;s allegiance secret.</p>",
+      "value": "<p>Member of religious order of Celtic peoples; symbol of culture and identity; hunted by Romans; keep faith and people&#x27;s allegiance secret.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Bards, barbarians, skops, soothsayers</p><p><strong>Occupation Skills (book p. 30):</strong> Insight; Natural World; Occult; Persuade; Science (Astrology); Science (Augury); Status; Stealth</p><p><strong>Note:</strong> +20 to Status with Celtic peoples.</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 1,
       "max": 30
     },
-    "occupationSkillPoints": "EDU x 2 + POW x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Bards, barbarians, skops, soothsayers"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "pow": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.insight",
+      "i.skill.natural-world",
+      "i.skill.occult",
+      "i.skill.persuade",
+      "i.skill.science-astrology",
+      "i.skill.science-augury",
+      "i.skill.credit-rating",
+      "i.skill.stealth"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": true,
-      "specialNotes": "+20 to Status with Celtic peoples"
+      "specialNotes": "+20 to Status with Celtic peoples",
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + POW x 2",
+        "contacts": {
+          "value": "Bards, barbarians, skops, soothsayers"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.druid",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

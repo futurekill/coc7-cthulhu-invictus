@@ -6,26 +6,63 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.svg",
   "system": {
     "description": {
-      "value": "<p>Highly trained creator of in-demand items including sculpture, pottery, clothing, metalwork, or other crafts, possibly a recently freed slave.</p>",
+      "value": "<p>Highly trained creator of in-demand items including sculpture, pottery, clothing, metalwork, or other crafts, possibly a recently freed slave.</p><p><strong>Skill Points:</strong> EDU x 2 + (DEX x 2 or POW x 2)</p><p><strong>Suggested Contacts:</strong> Patrons of the arts, merchants, caravanners</p><p><strong>Occupation Skills (book p. 26):</strong> Art/Craft; Charm; Empire; Fast Talk; Persuade; Read/Write Language</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 25,
       "max": 40
     },
-    "occupationSkillPoints": "EDU x 2 + (DEX x 2 or POW x 2)",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Patrons of the arts, merchants, caravanners"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "dex": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": true
+      },
+      "pow": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": true
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.art-craft-any",
+      "i.skill.charm",
+      "i.skill.empire",
+      "i.skill.fast-talk",
+      "i.skill.persuade",
+      "i.skill.read-write-language"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + (DEX x 2 or POW x 2)",
+        "contacts": {
+          "value": "Patrons of the arts, merchants, caravanners"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.artisan-craftsman",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

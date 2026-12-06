@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Luxurious covered box with couch for 1 passenger</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 950,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "950 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 7400,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 950,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.litter",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

@@ -6,26 +6,56 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/civic.svg",
   "system": {
     "description": {
-      "value": "<p>Interpret laws, advise people on legal matters, and defend or prosecute cases before judges in service to senators and other wealthy clients.</p>",
+      "value": "<p>Interpret laws, advise people on legal matters, and defend or prosecute cases before judges in service to senators and other wealthy clients.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Vigiles, patricians, court clerks, senators</p><p><strong>Occupation Skills (book p. 26):</strong> Accounting; Charm; Empire; Fast Talk; Insight; Library Use; Oratory/Rhetoric; Persuade; Status</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 30,
       "max": 60
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Vigiles, patricians, court clerks, senators"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.charm",
+      "i.skill.empire",
+      "i.skill.fast-talk",
+      "i.skill.insight",
+      "i.skill.library-use",
+      "i.skill.oratory-rhetoric",
+      "i.skill.persuade",
+      "i.skill.credit-rating"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Vigiles, patricians, court clerks, senators"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.advocate-jurisconsults",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

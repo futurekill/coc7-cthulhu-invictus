@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Daily shave and trim</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 1,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "1–4 sestertii per visit"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 8100,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 1,
+          "max": 4,
+          "unit": "sestertii",
+          "per": "visit"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.barber",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

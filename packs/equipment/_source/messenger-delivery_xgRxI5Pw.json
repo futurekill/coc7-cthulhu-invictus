@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Message delivery service</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 1,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "1–4 sestertii per mile"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 8700,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 1,
+          "max": 4,
+          "unit": "sestertii",
+          "per": "mile"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.messenger-delivery",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

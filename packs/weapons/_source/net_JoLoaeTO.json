@@ -6,14 +6,12 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/net.svg",
   "system": {
     "description": {
-      "value": "<p>Fisherman's tool for entangling opponents</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "value": "<p>A fisherman's net made for combat and the arena. A hit entangles the target: a round, a DEX check and a bladed weapon to cut free, or a DEX check and three rounds to get free without damaging the net. A Hard or Extreme success may give the victim 1 or 2 penalty dice on that DEX check (book pp. 47, 55). No damage.</p><p>Book p. 55: —, 5 yds, 1 per round, 60 sestertii. No damage bonus.</p>",
+      "keeper": ""
     },
     "skill": {
       "main": {
-        "name": "Fighting: Brawl",
+        "name": "i.skill.ranged-weapons-net",
         "id": ""
       },
       "alternativ": {
@@ -23,44 +21,38 @@
     },
     "range": {
       "normal": {
-        "value": 5,
-        "units": "",
+        "value": "5",
         "damage": "0"
       },
       "long": {
-        "value": 0,
-        "units": "",
+        "value": "",
         "damage": ""
       },
       "extreme": {
-        "value": 0,
-        "units": "",
+        "value": "",
         "damage": ""
       }
     },
-    "damage": "0",
     "properties": {
-      "melee": true,
-      "rngd": false,
-      "thrown": true,
+      "rngd": true,
+      "thrown": false,
       "impl": false,
       "rare": false,
       "ahdb": false,
       "addb": false
     },
-    "usesPerRound": 1,
-    "hands": 2,
-    "cost": {
-      "value": 60,
-      "unit": "sestertii"
+    "usesPerRound": {
+      "normal": "1",
+      "max": "1",
+      "burst": null
     },
-    "isEquipped": false,
-    "wpnType": "",
-    "bullets": null,
-    "ammo": 0,
+    "bullets": 1,
+    "ammo": 1,
     "malfunction": null,
     "blastRadius": null,
-    "price": {}
+    "price": {
+      "invictus": "60 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
@@ -69,7 +61,25 @@
     "coc7-cthulhu-invictus": {
       "length": "Medium",
       "specialNotes": "Fisherman's tool for entangling opponents",
-      "parry": ""
+      "parry": "",
+      "legacy": {
+        "hands": 2,
+        "cost": {
+          "value": 60,
+          "unit": "sestertii"
+        },
+        "isEquipped": false
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.weapon.net",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

@@ -6,23 +6,51 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/book.svg",
   "system": {
     "description": {
-      "value": "<p><em>Compiled over many years by Arax (d. circa 42 A.D.), court sorcerer for Emperor Gaius Caligula. Comprises memorized extracts from and summaries of virtually all known Mythos tomes of antiquity, in Latin, with additional commentary from Arax. Arax vanished without trace on the day of Caligula's assassination, but was generally a good person. Guarded by the Christian Bishop of Rome since the days of Emperor Claudius, handed down from one Pope to the next.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Latin</td></tr>\n<tr><td><strong>Author</strong></td><td>Arax the Scythian</td></tr>\n<tr><td><strong>Date</strong></td><td>42 A.D.</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>3D4</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+3/+7 percentiles</td></tr>\n<tr><td><strong>Dream Lore</strong></td><td>+10 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>30</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>36</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Call/Dismiss The Bringer of Winter (Rlim Shaikorth)</li>\n<li>Bring Forth the Taker of Sacrifices (Contact Formless Spawn of Tsathoggua)</li>\n<li>Implore the Black Toad for Favor (Contact Tsathoggua)</li>\n<li>Make Way to Distant Place (Create Gate)</li>\n<li>Create Mist of Releh</li>\n<li>Deflect Harm</li>\n<li>Eibon's Wheel of Mist</li>\n<li>Enchant Brazier</li>\n<li>Enchant Knife</li>\n<li>Levitate</li>\n<li>Shrivelling</li>\n<li>Voorish Sign</li>\n<li>Wither Limb</li>\n</ul>",
-      "keeper": "<p><strong>Mythos Rating:</strong> 30</p>"
+      "value": "<p>This tome is made up of two parts, each kept separately by guardians who are aware of each other and of their duty to guard mankind from things beyond its ken. Each knows that there are things from long ago, forgotten by all but a few, that lurk at the edges of civilization, and that would destroy it if they could. These include things from nightmares given life, ancient gods of evil that still live, and madmen that use sorcery for their own ends.</p><p>Since the days of the scholarly Emperor Claudius, who found Arax’s diary and grimoire after Arax’s strange disappearance, <em>The First Scroll of Arax</em> is kept in the possession of the current Christian Bishop of Rome, handed down from one to the next. Somehow, Claudius knew that the upstart Popes should be the guardians of this scroll. In our period, these are St. Pius I until 155 A.D. and St. Anicetus until 166 A.D.</p><p><em>The Second Scroll of Arax</em> is kept in the possession of one of the Vestal Virgins at the Temple of Vesta, and handed down within the temple. The Vestal Virgins’ sacred flame plays a greater role in safeguarding humanity than most know.</p><p>At times of peril, Pope and Vestal Virgin may reach out to a trustworthy soul, and share some of the knowledge from one or both tomes as needed to combat an unusual threat. This is always done with great secrecy and by circuitous means. Usually, those so privileged will be allowed to view an excerpt from the far less dangerous Second Scroll. Those permitted to view any portion of either scroll are first required to swear many sacred oaths to maintain secrecy. Then, they are shown a certain prisoner, kept eternally in a vault beneath the Temple of Vesta, who has no need for food or water. Viewing this prisoner inflicts a 1D3/1D8 SAN loss, and has never failed to impress upon visitors the seriousness of their oaths to keep the scrolls’ secrets.</p><p>Arax (d. circa 42 A.D.) was the court sorcerer for Emperor Gaius the Younger (“Caligula”), several generations prior to the Antonine period. The rumors in occult circles are that Arax vanished without a trace on the day of Caligula’s assassination, and, despite his employer’s identity, he was generally a good person and a friend to cats. This scroll, written over the course of many years, is comprised of memorized extracts from and summaries of several different Mythos tomes of antiquity, in Latin, with additional commentary from Arax. Which tomes? Pretty much all of them.</p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Latin</td></tr>\n<tr><td><strong>Author</strong></td><td>Arax the Scythian</td></tr>\n<tr><td><strong>Date</strong></td><td>42 A.D.</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>3D4</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+3/+7 percentiles</td></tr>\n<tr><td><strong>Dream Lore</strong></td><td>+10 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>30</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>36</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Call/Dismiss The Bringer of Winter (Rlim Shaikorth)</li>\n<li>Bring Forth the Taker of Sacrifices (Contact Formless Spawn of Tsathoggua)</li>\n<li>Implore the Black Toad for Favor (Contact Tsathoggua)</li>\n<li>Make Way to Distant Place (Create Gate)</li>\n<li>Create Mist of Releh</li>\n<li>Deflect Harm</li>\n<li>Eibon's Wheel of Mist</li>\n<li>Enchant Brazier</li>\n<li>Enchant Knife</li>\n<li>Levitate</li>\n<li>Shrivelling</li>\n<li>Voorish Sign</li>\n<li>Wither Limb</li>\n</ul>",
+      "keeper": "<p><strong>Mythos Rating:</strong> 30</p><p><strong>Reading gains:</strong> Reading gains (Invictus guide p. 69): Dream Lore: +10 percentiles. CoC7 applies these on the initial reading.</p>"
     },
     "language": "Latin",
     "author": "Arax the Scythian",
     "date": "42 A.D.",
-    "sanpiLoss": "3D4",
     "mythosRating": 30,
-    "study": 36,
-    "spells": "Call/Dismiss The Bringer of Winter (Rlim Shaikorth), Bring Forth the Taker of Sacrifices (Contact Formless Spawn of Tsathoggua), Implore the Black Toad for Favor (Contact Tsathoggua), Make Way to Distant Place (Create Gate), Create Mist of Releh, Deflect Harm, Eibon's Wheel of Mist, Enchant Brazier, Enchant Knife, Levitate, Shrivelling, Voorish Sign, Wither Limb",
-    "mythosGain": {
-      "initial": "3",
-      "full": "7 percentiles"
+    "study": {
+      "necessary": 36,
+      "units": "CoC7.weeks"
     },
-    "properties": {
-      "mythosTome": true
-    }
+    "sanityLoss": "3D4",
+    "gains": {
+      "cthulhuMythos": {
+        "initial": 3,
+        "final": 7
+      },
+      "occult": 0,
+      "others": [
+        {
+          "name": "Dream Lore",
+          "value": "10"
+        }
+      ]
+    },
+    "type": {
+      "mythos": true,
+      "occult": false,
+      "other": true
+    },
+    "itemKeys": [
+      "i.spell.call-dismiss-rlim-shaikorth",
+      "i.spell.contact-formless-spawn-of-zthothaqquah-formless-spawn",
+      "i.spell.implore-the-black-toad-for-favor-contact-tsathoggua",
+      "i.spell.create-gate",
+      "i.spell.create-mist-of-r-lyeh",
+      "i.spell.deflect-harm",
+      "i.spell.eibon-s-wheel-of-mist",
+      "i.spell.enchant-brazier",
+      "i.spell.enchant-knife",
+      "i.spell.levitate",
+      "i.spell.shrivelling",
+      "i.spell.voorish-sign",
+      "i.spell.wither-limb"
+    ]
   },
   "effects": [],
   "folder": null,
@@ -31,7 +59,27 @@
     "coc7-cthulhu-invictus": {
       "category": "tome",
       "studyWeeks": 36,
-      "mythosRating": 30
+      "mythosRating": 30,
+      "legacy": {
+        "mythosGain": {
+          "initial": "3",
+          "full": "7 percentiles"
+        },
+        "properties": {
+          "mythosTome": true
+        },
+        "spells": "Call/Dismiss The Bringer of Winter (Rlim Shaikorth), Bring Forth the Taker of Sacrifices (Contact Formless Spawn of Tsathoggua), Implore the Black Toad for Favor (Contact Tsathoggua), Make Way to Distant Place (Create Gate), Create Mist of Releh, Deflect Harm, Eibon's Wheel of Mist, Enchant Brazier, Enchant Knife, Levitate, Shrivelling, Voorish Sign, Wither Limb"
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.book.the-first-scroll-of-arax",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

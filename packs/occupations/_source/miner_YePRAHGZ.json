@@ -6,26 +6,63 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.svg",
   "system": {
     "description": {
-      "value": "<p>Extract precious metals and gemstones from deep earth; reinforce tunnels, vent foul air, face deadly risks; profession takes physical toll.</p>",
+      "value": "<p>Extract precious metals and gemstones from deep earth; reinforce tunnels, vent foul air, face deadly risks; profession takes physical toll.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Merchants, engineers</p><p><strong>Occupation Skills (book p. 33):</strong> Climb; Art/Craft (Smelting); Listen; Natural World; Repair/Devise; Science (Metallurgy); Spot Hidden; +1 weapon skill from: Maul, Hammer, Pick, Shovel</p><p><strong>Note:</strong> +10 STR.</p><p>Miner: the weapon skill is for a maul, hammer, pick or shovel; these use Fighting (Axe) or Fighting (Brawl).</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 10,
       "max": 40
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Merchants, engineers"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [
+      {
+        "options": 1,
+        "itemDocuments": [],
+        "itemKeys": [
+          "i.skill.fighting-axe",
+          "i.skill.fighting-brawl"
+        ]
+      }
+    ],
+    "itemKeys": [
+      "i.skill.climb",
+      "i.skill.art-craft-smelting",
+      "i.skill.listen",
+      "i.skill.natural-world",
+      "i.skill.repair-devise",
+      "i.skill.science-metallurgy",
+      "i.skill.spot-hidden"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": "+10 STR"
+      "specialNotes": "+10 STR",
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Merchants, engineers"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.miner",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

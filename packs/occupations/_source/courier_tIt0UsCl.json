@@ -6,26 +6,62 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/travel.svg",
   "system": {
     "description": {
-      "value": "<p>Deliver messages across empire on horseback, covering 40-65 miles per day using relay stations, with proper license (diploma) or skilled forgery.</p>",
+      "value": "<p>Deliver messages across empire on horseback, covering 40-65 miles per day using relay stations, with proper license (diploma) or skilled forgery.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Public officials, patrons, stationes employees</p><p><strong>Occupation Skills (book p. 29):</strong> Art/Craft (Forgery) (if dishonest) OR Status (if legitimate); Charm; Empire; Fast Talk; Natural World; Ride; Sleight of Hand</p><p><strong>Note:</strong> Unlicensed couriers must make a Luck roll when using a stationes. If they fail, they are asked by officials to present their license. If the forgery fails, they may be fined, detained, or even arrested. Investigator begins play with a horse.</p><p>Courier: Art/Craft (Forgery) if dishonest, or Status if legitimate (one of the two).</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 20,
       "max": 40
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Public officials, patrons, stationes employees"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [
+      {
+        "options": 1,
+        "itemDocuments": [],
+        "itemKeys": [
+          "i.skill.art-craft-forgery",
+          "i.skill.credit-rating"
+        ]
+      }
+    ],
+    "itemKeys": [
+      "i.skill.charm",
+      "i.skill.empire",
+      "i.skill.fast-talk",
+      "i.skill.natural-world",
+      "i.skill.ride",
+      "i.skill.sleight-of-hand"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": "Unlicensed couriers must make Luck roll when using stationes. Investigator begins play with a horse."
+      "specialNotes": "Unlicensed couriers must make Luck roll when using stationes. Investigator begins play with a horse.",
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Public officials, patrons, stationes employees"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.courier",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

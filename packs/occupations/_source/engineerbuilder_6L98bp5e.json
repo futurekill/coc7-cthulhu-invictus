@@ -6,26 +6,55 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.svg",
   "system": {
     "description": {
-      "value": "<p>Design and construct Roman infrastructure including roads, aqueducts, sewers, temples, baths, arenas, bridges, fortifications, and siege weapons.</p>",
+      "value": "<p>Design and construct Roman infrastructure including roads, aqueducts, sewers, temples, baths, arenas, bridges, fortifications, and siege weapons.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Publicans, prefects, centurions/legionaries, patricians, patrons</p><p><strong>Occupation Skills (book p. 30):</strong> Accounting; Art/Craft; Charm; Empire; Natural World; Repair/Devise; Science (Architecture); Science (Engineering)</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 20,
       "max": 55
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Publicans, prefects, centurions/legionaries, patricians, patrons"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.art-craft-any",
+      "i.skill.charm",
+      "i.skill.empire",
+      "i.skill.natural-world",
+      "i.skill.repair-devise",
+      "i.skill.science-architecture",
+      "i.skill.science-engineering"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Publicans, prefects, centurions/legionaries, patricians, patrons"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.engineer-builder",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

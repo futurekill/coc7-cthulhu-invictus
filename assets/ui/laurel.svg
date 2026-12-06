@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 32">
+  <!-- Laurel sprig: one curved stem, five leaf pairs, a terminal leaf. Used as a CSS mask. -->
+  <path d="M3 27 C 14 23, 26 17, 40 6" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round"/>
+  <g fill="#000">
+    <ellipse cx="8"  cy="21" rx="4.2" ry="1.7" transform="rotate(-62 8 21)"/>
+    <ellipse cx="11" cy="28" rx="4.2" ry="1.7" transform="rotate(8 11 28)"/>
+    <ellipse cx="15" cy="17" rx="4.4" ry="1.8" transform="rotate(-70 15 17)"/>
+    <ellipse cx="19" cy="24.5" rx="4.4" ry="1.8" transform="rotate(0 19 24.5)"/>
+    <ellipse cx="22.5" cy="12.5" rx="4.4" ry="1.8" transform="rotate(-76 22.5 12.5)"/>
+    <ellipse cx="27" cy="19.5" rx="4.4" ry="1.8" transform="rotate(-8 27 19.5)"/>
+    <ellipse cx="30" cy="7.5" rx="4" ry="1.7" transform="rotate(-82 30 7.5)"/>
+    <ellipse cx="34" cy="14" rx="4" ry="1.7" transform="rotate(-16 34 14)"/>
+    <ellipse cx="40.5" cy="4.5" rx="3.6" ry="1.6" transform="rotate(-40 40.5 4.5)"/>
+  </g>
+</svg>

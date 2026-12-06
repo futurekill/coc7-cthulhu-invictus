@@ -6,26 +6,55 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.svg",
   "system": {
     "description": {
-      "value": "<p>Buy goods where cheap, sell where expensive while managing transport costs; move merchandise across roads or seas to far markets.</p>",
+      "value": "<p>Buy goods where cheap, sell where expensive while managing transport costs; move merchandise across roads or seas to far markets.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Farmers, publicans, caravanners, guides, customers</p><p><strong>Occupation Skills (book p. 33):</strong> Accounting; Charm; Drive/Teamster; Empire; Fast Talk; Other Kingdom; Other Language; Read/Write Language</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 10,
       "max": 75
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Farmers, publicans, caravanners, guides, customers"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.charm",
+      "i.skill.drive-teamster",
+      "i.skill.empire",
+      "i.skill.fast-talk",
+      "i.skill.other-kingdoms-any",
+      "i.skill.language-any",
+      "i.skill.read-write-language"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Farmers, publicans, caravanners, guides, customers"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.merchant",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

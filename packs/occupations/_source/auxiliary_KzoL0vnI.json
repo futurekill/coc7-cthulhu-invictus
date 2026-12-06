@@ -6,26 +6,80 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/military.svg",
   "system": {
     "description": {
-      "value": "<p>Soldier serving alongside legions but with specialized skills like slinging or mounted archery, often stationed in native province.</p>",
+      "value": "<p>Soldier serving alongside legions but with specialized skills like slinging or mounted archery, often stationed in native province.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Legionaries, centurions, public officials, local suppliers to the military</p><p><strong>Occupation Skills (book p. 27):</strong> Climb; Empire; Intimidate; Jump; Ride; Stealth; Throw; +2 weapon skills</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 1,
       "max": 40
     },
-    "occupationSkillPoints": "EDU x 2 + STR x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Legionaries, centurions, public officials, local suppliers to the military"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "str": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [
+      {
+        "options": 2,
+        "itemDocuments": [],
+        "itemKeys": [
+          "i.skill.fighting-axe",
+          "i.skill.fighting-brawl",
+          "i.skill.fighting-spear",
+          "i.skill.fighting-staff",
+          "i.skill.fighting-sword",
+          "i.skill.fighting-whip",
+          "i.skill.ranged-weapons-bow",
+          "i.skill.ranged-weapons-crossbow",
+          "i.skill.ranged-weapons-net",
+          "i.skill.ranged-weapons-sling",
+          "i.skill.fighting-shield-improvised",
+          "i.skill.fighting-shield-small",
+          "i.skill.fighting-shield-medium",
+          "i.skill.fighting-shield-large"
+        ]
+      }
+    ],
+    "itemKeys": [
+      "i.skill.climb",
+      "i.skill.empire",
+      "i.skill.intimidate",
+      "i.skill.jump",
+      "i.skill.ride",
+      "i.skill.stealth",
+      "i.skill.throw"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + STR x 2",
+        "contacts": {
+          "value": "Legionaries, centurions, public officials, local suppliers to the military"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.auxiliary",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

@@ -5,74 +5,298 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/mi-go.svg",
   "system": {
-    "description": {
-      "value": "<p>Fungoid crustacean beings from Yuggoth that mine rare minerals and use brain cylinders.</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 55
+        "value": 50,
+        "formula": "3D6*5"
       },
       "con": {
-        "value": 65
+        "value": 50,
+        "formula": "3D6*5"
       },
       "siz": {
-        "value": 50
+        "value": 50,
+        "formula": "3D6*5"
       },
       "dex": {
-        "value": 80
-      },
-      "int": {
-        "value": 85
-      },
-      "pow": {
-        "value": 65
+        "value": 70,
+        "formula": "4D6*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "pow": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
-        "value": 12,
-        "max": 12
+        "value": 10,
+        "max": 10,
+        "auto": false
       },
       "mp": {
         "value": 13,
-        "max": 13
+        "max": 13,
+        "auto": false
       },
       "mov": {
-        "value": "8/9 fly"
+        "value": 7,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "0"
+        "value": "0",
+        "auto": false
       },
       "build": {
-        "value": 0
+        "value": 0,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D6"
+      "armor": {
+        "notes": true,
+        "value": "0"
       }
     },
     "special": {
-      "value": "<p>Flight</p><p>Brain cylinders</p><p>Advanced technology</p>"
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "2",
+      "movement": [
+        {
+          "value": 13,
+          "type": "fly"
+        }
+      ]
+    },
+    "infos": {
+      "type": "Enigmatic scientists from Yuggoth",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Pinkish, five-foot fungoid crustaceans with membranous wings, many jointed limbs and a convoluted head of short antennae, flying clumsily in Earth's air. They mine rare ores in Earth's mountains from their base on Yuggoth, cannot eat Earth food, signal by changing head colour, and buzz human speech. Brilliant surgeons, they can keep living brains in metal cylinders. They regrow or graft limbs; dead, they dissolve to goo within hours. They serve Nyarlathotep and Shub-Niggurath and use human agents and cults; in the Empire, their cells are among those who make black steel (Invictus guide p. 71).</p><p><strong>Seize (Maneuver):</strong> Grabs a victim of its Build or smaller and flies off to drop it from a height or carry it high enough for its lungs to burst.</p><p><strong>Hypnosis:</strong> Buzzing tones entrance humans within 40 feet who fail an opposed POW roll.</p><p><strong>Telepathy:</strong> Speaks mind to mind for 1 MP per 5 rounds; resisted with an opposed POW roll.</p><p><strong>Void Light:</strong> For 1 MP per cubic yard it makes a patch of blackness, a sheet or a sphere, that no light can leave: a screen that hides the mi-go from sight.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Call of Cthulhu 7th Edition Keeper Rulebook, p. 301.</p><p><strong>Armour:</strong> None, but piercing weapons do minimum damage (resonating extra-terrene body).</p><p><strong>Spells:</strong> 25% know 1D3 spells.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "NGXXCnAcSmSWItri",
+      "_key": "!actors.items!WWPel8XOFDWKWLCR.NGXXCnAcSmSWItri",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "base": 35,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "fKSM8KVJbkXhN5ri",
+      "_key": "!actors.items!WWPel8XOFDWKWLCR.fKSM8KVJbkXhN5ri",
+      "name": "Fighting (Crab-like Claws)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Crab-like Claws",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-crab-like-claws",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "C76XgiRGpZ1RrgQ5",
+      "_key": "!actors.items!WWPel8XOFDWKWLCR.C76XgiRGpZ1RrgQ5",
+      "name": "Crab-like Claws",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Crab-like Claws)",
+            "id": "fKSM8KVJbkXhN5ri"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.mi-go-crab-like-claws",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
-      "source": "invictus-bestiary",
-      "armorValue": "None",
-      "attacks": [
-        "Nippers 40% \u2014 1D6"
-      ],
-      "specialAbilities": [
-        "Flight",
-        "Brain cylinders",
-        "Advanced technology"
-      ],
-      "skills": []
+      "source": "other-book",
+      "bookPage": 301
     }
   },
   "prototypeToken": {

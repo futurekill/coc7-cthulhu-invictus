@@ -6,14 +6,12 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/sword-long-spatha-long-saex-great-falx.svg",
   "system": {
     "description": {
-      "value": "<p>Long straight sword for slashing and hacking</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "value": "<p>Long straight sword for slashing and hacking</p><p>Book p. 54: 1D8+DB, 2 hands, Medium, parry Yes (20 HP), 200 sestertii.</p>",
+      "keeper": ""
     },
     "skill": {
       "main": {
-        "name": "Fighting: Sword",
+        "name": "i.skill.fighting-sword",
         "id": ""
       },
       "alternativ": {
@@ -23,24 +21,19 @@
     },
     "range": {
       "normal": {
-        "value": 0,
-        "units": "",
-        "damage": "1D8+1+DB"
+        "value": "0",
+        "damage": "1D8"
       },
       "long": {
-        "value": 0,
-        "units": "",
+        "value": "0",
         "damage": ""
       },
       "extreme": {
-        "value": 0,
-        "units": "",
+        "value": "0",
         "damage": ""
       }
     },
-    "damage": "1D8+1+DB",
     "properties": {
-      "melee": true,
       "rngd": false,
       "thrown": false,
       "impl": true,
@@ -48,19 +41,18 @@
       "ahdb": false,
       "addb": true
     },
-    "usesPerRound": 1,
-    "hands": 1,
-    "cost": {
-      "value": 200,
-      "unit": "sestertii"
+    "usesPerRound": {
+      "normal": "1",
+      "max": null,
+      "burst": null
     },
-    "isEquipped": false,
-    "wpnType": "",
     "bullets": null,
     "ammo": 0,
     "malfunction": null,
     "blastRadius": null,
-    "price": {}
+    "price": {
+      "invictus": "200 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
@@ -69,7 +61,25 @@
     "coc7-cthulhu-invictus": {
       "length": "Medium",
       "specialNotes": "Long straight sword for slashing and hacking",
-      "parry": "Yes (20 HP)"
+      "parry": "Yes (20 HP)",
+      "legacy": {
+        "hands": 2,
+        "cost": {
+          "value": 200,
+          "unit": "sestertii"
+        },
+        "isEquipped": false
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.weapon.sword-long-spatha-long-saex-great-falx",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

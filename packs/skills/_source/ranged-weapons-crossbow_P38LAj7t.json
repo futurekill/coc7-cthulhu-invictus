@@ -1,0 +1,52 @@
+{
+  "_id": "P38LAj7tIyrEJk4E",
+  "_key": "!items!P38LAj7tIyrEJk4E",
+  "name": "Ranged Weapons (Crossbow)",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/lorc/pocket-bow.svg",
+  "system": {
+    "description": {
+      "value": "<p>Crossbows (arcuballista).</p><p>Ranged Weapons covers bows, crossbows, nets and slings; hurled weapons (pila, javelins, spears) use Throw. Points go to a specialization; the generic Ranged Weapons skill cannot be bought (book p. 47). Base 20%.</p>",
+      "keeper": ""
+    },
+    "base": "20",
+    "skillName": "Crossbow",
+    "specialization": "Ranged Weapons",
+    "properties": {
+      "special": true,
+      "ranged": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.ranged-weapons-crossbow",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

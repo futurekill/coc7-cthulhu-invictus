@@ -5,74 +5,568 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/sidhe.svg",
   "system": {
-    "description": {
-      "value": "<p>Fey beings from the Dreamlands, beautiful and dangerous, with glamour that enchants mortals.</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 60
+        "value": 60,
+        "formula": "(2D6+5)*5"
       },
       "con": {
-        "value": 65
+        "value": 70,
+        "formula": "4D6*5"
       },
       "siz": {
-        "value": 55
+        "value": 60,
+        "formula": "(2D6+5)*5"
       },
       "dex": {
-        "value": 90
-      },
-      "int": {
-        "value": 80
-      },
-      "pow": {
-        "value": 85
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "app": {
-        "value": 95
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 80,
+        "formula": "(3D6+6)*5"
+      },
+      "pow": {
+        "value": 120,
+        "formula": "7D6*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
-        "value": 16,
-        "max": 16
+        "value": 13,
+        "max": 13,
+        "auto": false
       },
       "mp": {
-        "value": 17,
-        "max": 17
+        "value": 24,
+        "max": 24,
+        "auto": false
       },
       "mov": {
-        "value": "10/14 fly"
+        "value": 10,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "0"
+        "value": "0",
+        "auto": false
       },
       "build": {
-        "value": 0
+        "value": 0,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D8"
+      "armor": {
+        "notes": true,
+        "value": "0"
       }
     },
     "special": {
-      "value": "<p>Glamour</p><p>Iron vulnerability</p><p>Flight</p>"
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D4"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "The Fair Folk of Tír na nÓg",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>An immortal, nearly infertile race of uncertain origin (perhaps Hyperborean), whose bodies are fused with their dreamlike realm; they cast no shadow and usually look like young, beautiful, slender humans. They live on an island mirroring Britannia in the Cerenarian Sea of the Dreamlands and pass freely between the worlds through sealed gates under earthen mounds or chance fairy rings. Cunning and self-serving, most patronise or despise humans, avoid danger and act through others; some steal human children to make into sídhe, leaving changelings. Some sídhe give coins of the traveler to humans who serve them (Invictus guide p. 71).</p><p><strong>Fairy Magic:</strong> A Dreaming-like ability to reshape matter and reality with POW (vanish, change appearance, open locks); its score is 50% of current POW.</p><p><strong>Immortality:</strong> They do not age, sleep, fall ill or need food and drink, though they enjoy it; they can die by violence.</p><p><strong>Immunity and Susceptibility:</strong> Immune to poison and non-magical weapons, but harmed by magical weapons and fire. Iron burns them: iron weapons do an extra 1D4 damage.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Britannia and Beyond, p. 96.</p><p><strong>Armour:</strong> None; heals 1 HP per MP spent. Immune to mundane weapons; iron weapons, enchanted weapons, fire and spells affect them fully.</p><p><strong>Spells:</strong> 65% have 2D3 (2-6) spells chosen by the Keeper.</p><p><strong>Sanity loss:</strong> For seeing one of the sídhe and realising their true nature.</p><p><strong>Fighting (Brawl):</strong> Any weapon, usually with a 50% chance to hit.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "694KPYDRNty4fW7g",
+      "_key": "!actors.items!tYrLdwGetDCcdx1s.694KPYDRNty4fW7g",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "q1bo1xJm8PYPYdxj",
+      "_key": "!actors.items!tYrLdwGetDCcdx1s.q1bo1xJm8PYPYdxj",
+      "name": "Charm",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/charm.svg",
+      "system": {
+        "skillName": "Charm",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "55",
+        "adjustments": {
+          "base": 55,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.charm",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "aSeNVk4bnkE5Bikl",
+      "_key": "!actors.items!tYrLdwGetDCcdx1s.aSeNVk4bnkE5Bikl",
+      "name": "Fast Talk",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/back-forth.svg",
+      "system": {
+        "skillName": "Fast Talk",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fast-talk",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "8U76M3XmwKFmu8Eu",
+      "_key": "!actors.items!tYrLdwGetDCcdx1s.8U76M3XmwKFmu8Eu",
+      "name": "Persuade",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/conversation.svg",
+      "system": {
+        "skillName": "Persuade",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.persuade",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "aCxJWQFuwSSaY7VE",
+      "_key": "!actors.items!tYrLdwGetDCcdx1s.aCxJWQFuwSSaY7VE",
+      "name": "Spot Hidden",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/magnifying-glass.svg",
+      "system": {
+        "skillName": "Spot Hidden",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.spot-hidden",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "VkusHJ7JS0zUxGzL",
+      "_key": "!actors.items!tYrLdwGetDCcdx1s.VkusHJ7JS0zUxGzL",
+      "name": "Stealth",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/hidden.svg",
+      "system": {
+        "skillName": "Stealth",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "55",
+        "adjustments": {
+          "base": 55,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.stealth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "TD0qvknU2wh5rRgw",
+      "_key": "!actors.items!tYrLdwGetDCcdx1s.TD0qvknU2wh5rRgw",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/mailed-fist.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 106000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "9NWdksauzCqdiCwR",
+      "_key": "!actors.items!tYrLdwGetDCcdx1s.9NWdksauzCqdiCwR",
+      "name": "Fighting (Brawl)",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Any weapon, usually with a 50% chance to hit.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "TD0qvknU2wh5rRgw"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D3"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 107000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.sidhe-fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
-      "source": "invictus-bestiary",
-      "armorValue": "None (iron vulnerability)",
-      "attacks": [
-        "Sidhe Blade 60% \u2014 1D8+1"
-      ],
-      "specialAbilities": [
-        "Glamour",
-        "Iron vulnerability",
-        "Flight"
-      ],
-      "skills": []
+      "source": "other-book",
+      "bookPage": 96
     }
   },
   "prototypeToken": {

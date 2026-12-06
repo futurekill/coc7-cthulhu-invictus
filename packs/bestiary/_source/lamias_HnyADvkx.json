@@ -5,70 +5,377 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/lamias.svg",
   "system": {
-    "description": {
-      "value": "<p>for examples.) Lamias who know 5 or fewer spells always have weapons and often (50%) wear some form of armor. (Typically, the fewer spells a lamia kno</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 70
+        "value": 70,
+        "formula": "4D6*5"
       },
       "con": {
-        "value": 90
+        "value": 90,
+        "formula": "(3D6+8)*5"
       },
       "siz": {
-        "value": 100
+        "value": 100,
+        "formula": "(4D6+6)*5"
       },
       "dex": {
-        "value": 70
-      },
-      "int": {
-        "value": 120
-      },
-      "pow": {
-        "value": 70
+        "value": 70,
+        "formula": "4D6*5"
       },
       "app": {
-        "value": 90
+        "value": 90,
+        "formula": "(3D6+8)*5"
+      },
+      "int": {
+        "value": 120,
+        "formula": "7D6*5"
+      },
+      "pow": {
+        "value": 70,
+        "formula": "4D6*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 19,
-        "max": 19
+        "max": 19,
+        "auto": false
       },
       "mp": {
         "value": 14,
-        "max": 14
+        "max": 14,
+        "auto": false
       },
       "mov": {
-        "value": "9"
+        "value": 9,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+1D6"
+        "value": "+1D6",
+        "auto": false
       },
       "build": {
-        "value": 2
+        "value": 2,
+        "auto": false
       },
-      "san": {
-        "loss": "1/1D8"
+      "armor": {
+        "notes": true,
+        "value": "2"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "1",
+        "checkFailled": "1D8"
+      },
+      "attacksPerRound": "2",
+      "movement": []
+    },
+    "infos": {
+      "type": "Immortal Serpent Women",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Descended from the Daughters of the Serpent, a Hyperborean cabal of Yig-worshipping sorceresses who bred with sacred snakes; the cult was purged as heretical, but lamias survive in ruins, caves, deep forests and Yig temples, or as hidden prophets of snake cults. They have the upper bodies of beautiful women and the lower bodies of huge serpents. They mate with human men (and kill them); of about twenty eggs, some five hatch, one a lamia and the rest human-seeming Children of the Lamia.</p><p><strong>Immortal:</strong> Immortal while it devours a human baby once a year; otherwise it loses 1D10 CON a year until it dies or eats an infant (which restores all lost CON).</p><p><strong>Affinity for Serpents:</strong> Snakes are affectionate to them; 75% keep 1D4 serpents as pets.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 88.</p><p><strong>Armour:</strong> 2 points of scaly hide; immune to non-magical attacks. Shields, helmets and upper-body armour give 50% of their usual protection.</p><p><strong>Spells:</strong> All know 1D6+2 spells, at least one a powerful charm (see Influencing Others, Grand Grimoire of Cthulhu Mythos Magic p. 24). Those with 5 or fewer spells always carry weapons and often (50%) wear armour.</p><p><strong>Bite:</strong> 1 HP of damage with Deadly poison (2D10). Or a weapon + DB.</p><p><strong>Constriction (Maneuver):</strong> Wraps a single victim: after a successful attack the victim has a penalty die and takes this damage automatically each round until the lamia dies or the victim wins an opposed STR roll.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "B5F7fh4YIbrtbAVS",
+      "_key": "!actors.items!HnyADvkxtUuX8KMf.B5F7fh4YIbrtbAVS",
+      "name": "Fighting (Bite)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Bite",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "6Jvhou19yIZX4PcT",
+      "_key": "!actors.items!HnyADvkxtUuX8KMf.6Jvhou19yIZX4PcT",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>1 HP of damage with Deadly poison (2D10). Or a weapon + DB.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Bite)",
+            "id": "B5F7fh4YIbrtbAVS"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1+2D10"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": false
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.lamias-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "Ynf1u8C8uWA516bj",
+      "_key": "!actors.items!HnyADvkxtUuX8KMf.Ynf1u8C8uWA516bj",
+      "name": "Fighting (Constriction (Maneuver))",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Constriction (Maneuver)",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-constriction-maneuver",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "aXlzhzA011wscNbA",
+      "_key": "!actors.items!HnyADvkxtUuX8KMf.aXlzhzA011wscNbA",
+      "name": "Constriction (Maneuver)",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Wraps a single victim: after a successful attack the victim has a penalty die and takes this damage automatically each round until the lamia dies or the victim wins an opposed STR roll.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Constriction (Maneuver))",
+            "id": "Ynf1u8C8uWA516bj"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D10"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.lamias-constriction-maneuver",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "2 points of scaly hide and immune to",
-      "attacks": [
-        "Fighting 60% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 88
     }
   },
   "prototypeToken": {

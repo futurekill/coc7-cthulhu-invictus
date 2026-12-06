@@ -5,75 +5,403 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/werewolf-lycanthrope.svg",
   "system": {
-    "description": {
-      "value": "<p>Humans cursed to transform into wolf-beasts. Immune to mundane weapons.</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 100
+        "value": 105,
+        "formula": "6D6*5"
       },
       "con": {
-        "value": 80
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "siz": {
-        "value": 85
+        "value": 55,
+        "formula": "3D6*5"
       },
       "dex": {
-        "value": 75
-      },
-      "int": {
-        "value": 40
-      },
-      "pow": {
-        "value": 60
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "app": {
-        "value": 10
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 20,
+        "formula": "(1D4+2)*5"
+      },
+      "pow": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
-        "value": 16,
-        "max": 16
+        "value": 12,
+        "max": 12,
+        "auto": false
       },
       "mp": {
-        "value": 12,
-        "max": 12
+        "value": 13,
+        "max": 13,
+        "auto": false
       },
       "mov": {
-        "value": "11"
+        "value": 12,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+1D6"
+        "value": "+1D4",
+        "auto": false
       },
       "build": {
-        "value": 2
+        "value": 1,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D6"
+      "armor": {
+        "notes": true,
+        "value": "1"
       }
     },
     "special": {
-      "value": "<p>Immune to non-silver/magical</p><p>Bite transmission</p><p>Regeneration</p>"
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D8"
+      },
+      "attacksPerRound": "2",
+      "movement": []
+    },
+    "infos": {
+      "type": "Humanoid form",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>A cursed human who turns, classically at the full moon, into a half-human beast; another kind changes fully into a wolf at will and revels in it. Both spread the curse through saliva when they bite; witchcraft, plants or innocent blood may also cause it. In human form they have normal human characteristics. In Roman lands the versipellis (skin-changer) is an old fear (Keeper's colour).</p><p><strong>Regeneration:</strong> In beast form regains 1 HP a round; scars may remain, and the healing weakens the human, often bedridden for days.</p><p><strong>Immunity:</strong> Immune to most weapons; only fire and silver harm it. Burning, it loses HP faster than it heals. A major wound from silver kills it; lesser silver wounds do not regenerate.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Call of Cthulhu 7th Edition Keeper Rulebook, p. 335.</p><p><strong>Characteristics:</strong> Giant wolf form: SIZ 65 (3D6+1D3) x 5.</p><p><strong>Armour:</strong> In wolf or man-beast form: 1-point hide and regenerates 1 HP a round.</p><p><strong>Sanity loss:</strong> 0/1D3 to see one change shape. The Keeper may charge no loss for the plain wolf form.</p><p><strong>Skills:</strong> Track by smell.</p><p><strong>Bite, Claw and Maul:</strong> If a bite breaks the skin, the victim becomes a werewolf at the next full moon.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "z6ArhLeUzRqG9lHi",
+      "_key": "!actors.items!eP32fNMGyDLJ9YV5.z6ArhLeUzRqG9lHi",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "32",
+        "adjustments": {
+          "base": 32,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "8bEVBgPDCsb4PcTr",
+      "_key": "!actors.items!eP32fNMGyDLJ9YV5.8bEVBgPDCsb4PcTr",
+      "name": "Track",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/deer-track.svg",
+      "system": {
+        "skillName": "Track",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "90",
+        "adjustments": {
+          "base": 90,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.track",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "4S0epaZhEp7SErzH",
+      "_key": "!actors.items!eP32fNMGyDLJ9YV5.4S0epaZhEp7SErzH",
+      "name": "Stealth",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/hidden.svg",
+      "system": {
+        "skillName": "Stealth",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.stealth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "cqwO958MSW3VoaGx",
+      "_key": "!actors.items!eP32fNMGyDLJ9YV5.cqwO958MSW3VoaGx",
+      "name": "Fighting (Bite, Claw and Maul)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Bite, Claw and Maul",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-bite-claw-and-maul",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "7qcEwZDQViKVShaC",
+      "_key": "!actors.items!eP32fNMGyDLJ9YV5.7qcEwZDQViKVShaC",
+      "name": "Bite, Claw and Maul",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>If a bite breaks the skin, the victim becomes a werewolf at the next full moon.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Bite, Claw and Maul)",
+            "id": "cqwO958MSW3VoaGx"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D8"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.werewolf-lycanthrope-bite-claw-and-maul",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
-      "source": "invictus-bestiary",
-      "armorValue": "3 (immune to non-silver)",
-      "attacks": [
-        "Bite 55% \u2014 1D8+DB",
-        "Claws 50% \u2014 1D6+DB"
-      ],
-      "specialAbilities": [
-        "Immune to non-silver/magical",
-        "Bite transmission",
-        "Regeneration"
-      ],
-      "skills": []
+      "source": "other-book",
+      "bookPage": 335
     }
   },
   "prototypeToken": {

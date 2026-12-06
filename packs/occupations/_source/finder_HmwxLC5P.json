@@ -6,26 +6,61 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/underworld.svg",
   "system": {
     "description": {
-      "value": "<p>Street smart investigator uncover secrets people pay to learn, find runaways, dig dirt on senators, recover valuables; walk thin line of justice.</p>",
+      "value": "<p>Street smart investigator uncover secrets people pay to learn, find runaways, dig dirt on senators, recover valuables; walk thin line of justice.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Vigiles, patricians, thieves, criminal collegium members</p><p><strong>Occupation Skills (book p. 31):</strong> Charm; Empire; Insight; Intimidate; Library Use; Persuade; Sleight of Hand; Stealth; Track</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 15,
       "max": 60
     },
-    "occupationSkillPoints": "EDU x 2 + POW x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Vigiles, patricians, thieves, criminal collegium members"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "pow": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.charm",
+      "i.skill.empire",
+      "i.skill.insight",
+      "i.skill.intimidate",
+      "i.skill.library-use",
+      "i.skill.persuade",
+      "i.skill.sleight-of-hand",
+      "i.skill.stealth",
+      "i.skill.track"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + POW x 2",
+        "contacts": {
+          "value": "Vigiles, patricians, thieves, criminal collegium members"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.finder",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

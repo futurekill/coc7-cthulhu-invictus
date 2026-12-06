@@ -14,14 +14,15 @@
 const MODULE_ID = 'coc7-cthulhu-invictus';
 
 // ── Status Tier Definitions ─────────────────────────────────────────────────
+// 7th Edition Guide to Cthulhu Invictus pp. 16–17 (Social Class table). The book starts at 01; Status 0 uses
+// the lowest row. Vagabond starting coinage is a roll ("1D6"), not a multiple of Status.
 export const STATUS_TIERS = [
-  { min: 0,   max: 0,   label: 'INVICTUS.Status.Tier.Infamy',         socialClass: 'Slave / Criminal',               startingCoinMult: 10,    dailyExpense: 0,         assetsMult: 10 },
-  { min: 1,   max: 19,  label: 'INVICTUS.Status.Tier.WorkingPoor',    socialClass: 'Working Poor / Slave',           startingCoinMult: 10,    dailyExpense: 50,        assetsMult: 100 },
-  { min: 20,  max: 39,  label: 'INVICTUS.Status.Tier.WorkingClass',   socialClass: 'Working Class / Plebeian',       startingCoinMult: 20,    dailyExpense: 100,       assetsMult: 200 },
-  { min: 40,  max: 59,  label: 'INVICTUS.Status.Tier.MiddleClass',    socialClass: 'Middle Class',                   startingCoinMult: 50,    dailyExpense: 500,       assetsMult: 500 },
-  { min: 60,  max: 79,  label: 'INVICTUS.Status.Tier.UpperMiddle',    socialClass: 'Upper Middle / Equestrian',      startingCoinMult: 100,   dailyExpense: 1500,      assetsMult: 500 },
-  { min: 80,  max: 99,  label: 'INVICTUS.Status.Tier.Senatorial',     socialClass: 'Rich / Senatorial',              startingCoinMult: 100,   dailyExpense: 3500,      assetsMult: 50000 },
-  { min: 100, max: 100, label: 'INVICTUS.Status.Tier.Imperial',       socialClass: 'Imperial Domus (NPC only)',      startingCoinMult: 10000, dailyExpense: 1000000,   assetsMult: 50000000 }
+  { min: 0,   max: 9,   label: 'INVICTUS.Status.Tier.Vagabond',    socialClass: 'Slave, destitute freedman or unfortunate plebeian', startingCoin: '1D6', dailyExpense: 2,       assetsMult: 0 },
+  { min: 10,  max: 30,  label: 'INVICTUS.Status.Tier.Poor',        socialClass: 'Plebeian, Freedman',    startingCoinMult: 1,     dailyExpense: 25,      assetsMult: 10 },
+  { min: 31,  max: 50,  label: 'INVICTUS.Status.Tier.LowerMiddle', socialClass: 'Plebeian, Freedman',    startingCoinMult: 2,     dailyExpense: 70,      assetsMult: 30 },
+  { min: 51,  max: 79,  label: 'INVICTUS.Status.Tier.UpperMiddle', socialClass: 'Equestrian',            startingCoinMult: 10,    dailyExpense: 700,     assetsMult: 500 },
+  { min: 80,  max: 99,  label: 'INVICTUS.Status.Tier.Rich',        socialClass: 'Patrician, Senatorial', startingCoinMult: 100,   dailyExpense: 3500,    assetsMult: 50000 },
+  { min: 100, max: 100, label: 'INVICTUS.Status.Tier.SuperRich',   socialClass: 'Imperial Domus',        startingCoinMult: 10000, dailyExpense: 1000000, assetsMult: 50000000 }
 ];
 
 /**
@@ -135,7 +136,7 @@ export function deriveWealth(status) {
     tier,
     socialClassLabel: tier.label,
     socialClass: tier.socialClass,
-    startingCoin: clamped * tier.startingCoinMult,
+    startingCoin: tier.startingCoin ?? clamped * tier.startingCoinMult,
     dailyExpense: tier.dailyExpense,
     assets: clamped * tier.assetsMult
   };

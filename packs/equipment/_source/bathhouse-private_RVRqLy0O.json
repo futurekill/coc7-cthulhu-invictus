@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Visit to private bathhouse</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 1,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "1–10 sestertii per visit"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 8200,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 1,
+          "max": 10,
+          "unit": "sestertii",
+          "per": "visit"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.bathhouse-private",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

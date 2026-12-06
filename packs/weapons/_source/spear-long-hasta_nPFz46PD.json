@@ -6,14 +6,12 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/spear-long-hasta.svg",
   "system": {
     "description": {
-      "value": "<p>Longer heavier spear for two hands</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "value": "<p>Longer heavier spear for two hands</p><p>Book p. 54: 1D10+DB, 2 hands, Long, parry No (15 HP), 50 sestertii.</p>",
+      "keeper": ""
     },
     "skill": {
       "main": {
-        "name": "Fighting: Spear",
+        "name": "i.skill.fighting-spear",
         "id": ""
       },
       "alternativ": {
@@ -23,24 +21,19 @@
     },
     "range": {
       "normal": {
-        "value": 0,
-        "units": "",
-        "damage": "1D10+1+DB"
+        "value": "0",
+        "damage": "1D10"
       },
       "long": {
-        "value": 0,
-        "units": "",
+        "value": "0",
         "damage": ""
       },
       "extreme": {
-        "value": 0,
-        "units": "",
+        "value": "0",
         "damage": ""
       }
     },
-    "damage": "1D10+1+DB",
     "properties": {
-      "melee": true,
       "rngd": false,
       "thrown": false,
       "impl": true,
@@ -48,19 +41,18 @@
       "ahdb": false,
       "addb": true
     },
-    "usesPerRound": 1,
-    "hands": 2,
-    "cost": {
-      "value": 50,
-      "unit": "sestertii"
+    "usesPerRound": {
+      "normal": "1",
+      "max": null,
+      "burst": null
     },
-    "isEquipped": false,
-    "wpnType": "",
     "bullets": null,
     "ammo": 0,
     "malfunction": null,
     "blastRadius": null,
-    "price": {}
+    "price": {
+      "invictus": "50 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
@@ -69,7 +61,25 @@
     "coc7-cthulhu-invictus": {
       "length": "Long",
       "specialNotes": "Longer heavier spear for two hands",
-      "parry": "No (15 HP)"
+      "parry": "No (15 HP)",
+      "legacy": {
+        "hands": 2,
+        "cost": {
+          "value": 50,
+          "unit": "sestertii"
+        },
+        "isEquipped": false
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.weapon.spear-long-hasta",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

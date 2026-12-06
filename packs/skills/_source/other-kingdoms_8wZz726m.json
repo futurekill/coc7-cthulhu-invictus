@@ -1,30 +1,45 @@
 {
   "_id": "e0BXAMpvqbHMxQXR",
   "_key": "!items!e0BXAMpvqbHMxQXR",
-  "name": "Other Kingdoms",
+  "name": "Other Kingdoms (Any)",
   "type": "skill",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/skills/other-kingdoms.svg",
   "system": {
     "description": {
-      "value": "<p>Knowledge of kingdoms and nations beyond Rome&#x27;s borders.</p>",
+      "value": "<p>Knowledge of kingdoms and nations beyond Rome&#x27;s borders.</p><p><em>Specialization required (kingdom/region name)</em></p>",
       "keeper": ""
     },
-    "base": 1,
-    "value": null,
-    "skillName": "Other Kingdoms",
-    "specialization": "Specialization required (kingdom/region name)",
+    "base": "1",
+    "skillName": "Any",
+    "specialization": "Other Kingdoms",
     "properties": {
-      "special": false,
-      "rpilobit": false,
-      "combat": false,
-      "push": true
+      "special": true,
+      "push": true,
+      "requiresname": true
     }
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-new",
-      "replacesCoC7Skill": ""
+      "replacesCoC7Skill": "",
+      "legacy": {
+        "name": "Other Kingdoms",
+        "properties": {
+          "rpilobit": false,
+          "combat": false
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.other-kingdoms-any",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

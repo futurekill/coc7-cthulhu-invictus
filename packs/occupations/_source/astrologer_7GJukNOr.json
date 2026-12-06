@@ -6,26 +6,60 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.svg",
   "system": {
     "description": {
-      "value": "<p>Divine and predict people&#x27;s futures by studying the stars, moon, and planets using charts and maps of the heavens.</p>",
+      "value": "<p>Divine and predict people&#x27;s futures by studying the stars, moon, and planets using charts and maps of the heavens.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Just about anyone and everyone who wants to know their future</p><p><strong>Occupation Skills (book p. 26):</strong> Charm; Fast Talk; Insight; Natural World; Occult; Oratory/Rhetoric; Persuade; Science (Astrology)</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 10,
       "max": 50
     },
-    "occupationSkillPoints": "EDU x 2 + POW x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Just about anyone and everyone who wants to know their future"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "pow": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.charm",
+      "i.skill.fast-talk",
+      "i.skill.insight",
+      "i.skill.natural-world",
+      "i.skill.occult",
+      "i.skill.oratory-rhetoric",
+      "i.skill.persuade",
+      "i.skill.science-astrology"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + POW x 2",
+        "contacts": {
+          "value": "Just about anyone and everyone who wants to know their future"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.astrologer",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

@@ -6,26 +6,60 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.svg",
   "system": {
     "description": {
-      "value": "<p>Embrace new methods cutting into body to repair damage; most call you butcher; develop new methods while saving lives.</p>",
+      "value": "<p>Embrace new methods cutting into body to repair damage; most call you butcher; develop new methods while saving lives.</p><p><strong>Skill Points:</strong> EDU x 2 + DEX x 2</p><p><strong>Suggested Contacts:</strong> Anyone who needs proper medical attention (which is everyone), apothecaries</p><p><strong>Occupation Skills (book p. 37):</strong> Accounting; Art/Craft (Potions); Charm; First Aid; Insight; Library Use; Medicine; Read/Write Language</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 35,
       "max": 70
     },
-    "occupationSkillPoints": "EDU x 2 + DEX x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Anyone who needs proper medical attention (which is everyone), apothecaries"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "dex": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.art-craft-potions",
+      "i.skill.charm",
+      "i.skill.first-aid",
+      "i.skill.insight",
+      "i.skill.library-use",
+      "i.skill.medicine",
+      "i.skill.read-write-language"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": true,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + DEX x 2",
+        "contacts": {
+          "value": "Anyone who needs proper medical attention (which is everyone), apothecaries"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.surgeon",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

@@ -6,26 +6,59 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/civic.svg",
   "system": {
     "description": {
-      "value": "<p>From lands beyond the empire, learning Roman culture and military tactics while harboring resentment for Roman oppression of your people.</p>",
+      "value": "<p>From lands beyond the empire, learning Roman culture and military tactics while harboring resentment for Roman oppression of your people.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Nomads, bards, skops, druids, caravanners, hunters</p><p><strong>Occupation Skills (book p. 27):</strong> Climb; Intimidate; Jump; Other Kingdoms; Ride; Stealth; Track; +2 any</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 1,
       "max": 35
     },
-    "occupationSkillPoints": "EDU x 2 + STR x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Nomads, bards, skops, druids, caravanners, hunters"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "str": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.climb",
+      "i.skill.intimidate",
+      "i.skill.jump",
+      "i.skill.other-kingdoms-any",
+      "i.skill.ride",
+      "i.skill.stealth",
+      "i.skill.track"
+    ],
+    "personal": 2,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": true,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + STR x 2",
+        "contacts": {
+          "value": "Nomads, bards, skops, druids, caravanners, hunters"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.barbarian",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

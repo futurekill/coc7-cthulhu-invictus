@@ -6,23 +6,35 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/book.svg",
   "system": {
     "description": {
-      "value": "<p><em>A Coptic translation of the Parchments of Pnom with unknown date of creation. Less detailed than the Hyperborean original.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Coptic</td></tr>\n<tr><td><strong>Author</strong></td><td>Unknown</td></tr>\n<tr><td><strong>Date</strong></td><td>Unknown</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>1D10</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+2/+6 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>24</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>29</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Animate Mummy</li>\n<li>Augury</li>\n</ul>",
+      "value": "<p>Rumors swirl around this enigmatic set of scrolls, its runes scribed in blood-red ink. Some claim that the Parchments were preserved by the same cult that saved the Accounts of Eibon the Unfathomable from destruction when the great ice sheet ground Hyperborea beneath it; others suggest that the Parchments are a fragment of Eibon’s great work, and should not be considered a separate text at all. Regardless of their provenance, the Parchments form an elaborate genealogy of the “Great Old Ones”, gods or titans that predated the creation of the Earth. The text details their origins in the vast emptiness of space or on distant worlds, their interactions with each other, and their eventual arrival on Earth. Emphasis is given to the lineage that gave rise to, and then descended from, the toad-like Tsathoggua, lending credence to the notion that this text is connected to the wizard Eibon. A Coptic translation is known to exist.</p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Coptic</td></tr>\n<tr><td><strong>Author</strong></td><td>Unknown</td></tr>\n<tr><td><strong>Date</strong></td><td>Unknown</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>1D10</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+2/+6 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>24</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>29</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Animate Mummy</li>\n<li>Augury</li>\n</ul>",
       "keeper": "<p><strong>Mythos Rating:</strong> 24</p>"
     },
     "language": "Coptic",
     "author": "Unknown",
     "date": "Unknown",
-    "sanpiLoss": "1D10",
     "mythosRating": 24,
-    "study": 29,
-    "spells": "Animate Mummy, Augury",
-    "mythosGain": {
-      "initial": "2",
-      "full": "6 percentiles"
+    "study": {
+      "necessary": 29,
+      "units": "CoC7.weeks"
     },
-    "properties": {
-      "mythosTome": true
-    }
+    "sanityLoss": "1D10",
+    "gains": {
+      "cthulhuMythos": {
+        "initial": 2,
+        "final": 6
+      },
+      "occult": 0,
+      "others": []
+    },
+    "type": {
+      "mythos": true,
+      "occult": false,
+      "other": false
+    },
+    "itemKeys": [
+      "i.spell.animate-mummy",
+      "i.spell.augury"
+    ]
   },
   "effects": [],
   "folder": null,
@@ -31,7 +43,27 @@
     "coc7-cthulhu-invictus": {
       "category": "tome",
       "studyWeeks": 29,
-      "mythosRating": 24
+      "mythosRating": 24,
+      "legacy": {
+        "mythosGain": {
+          "initial": "2",
+          "full": "6 percentiles"
+        },
+        "properties": {
+          "mythosTome": true
+        },
+        "spells": "Animate Mummy, Augury"
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.book.the-parchment-of-pnom-coptic-version",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

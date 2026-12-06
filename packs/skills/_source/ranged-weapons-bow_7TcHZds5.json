@@ -1,0 +1,52 @@
+{
+  "_id": "7TcHZds5Kkt6mxnv",
+  "_key": "!items!7TcHZds5Kkt6mxnv",
+  "name": "Ranged Weapons (Bow)",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/lorc/pocket-bow.svg",
+  "system": {
+    "description": {
+      "value": "<p>Bows, including the eastern recurve bow and the common short bow.</p><p>Ranged Weapons covers bows, crossbows, nets and slings; hurled weapons (pila, javelins, spears) use Throw. Points go to a specialization; the generic Ranged Weapons skill cannot be bought (book p. 47). Base 10%.</p>",
+      "keeper": ""
+    },
+    "base": "10",
+    "skillName": "Bow",
+    "specialization": "Ranged Weapons",
+    "properties": {
+      "special": true,
+      "ranged": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.ranged-weapons-bow",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

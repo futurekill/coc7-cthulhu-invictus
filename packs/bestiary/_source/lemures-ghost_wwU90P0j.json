@@ -5,75 +5,98 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/lemures-ghost.svg",
   "system": {
-    "description": {
-      "value": "<p>Incorporeal spirits of the restless dead that haunt the living with an aura of dread.</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 0
+        "value": null,
+        "formula": ""
       },
       "con": {
-        "value": 0
+        "value": null,
+        "formula": ""
       },
       "siz": {
-        "value": 0
+        "value": null,
+        "formula": ""
       },
       "dex": {
-        "value": 65
-      },
-      "int": {
-        "value": 50
-      },
-      "pow": {
-        "value": 70
+        "value": null,
+        "formula": ""
       },
       "app": {
-        "value": 10
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": null,
+        "formula": ""
+      },
+      "pow": {
+        "value": null,
+        "formula": ""
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
-        "value": 0,
-        "max": 0
+        "value": null,
+        "max": null,
+        "auto": false
       },
       "mp": {
-        "value": 14,
-        "max": 14
+        "value": null,
+        "max": null,
+        "auto": false
       },
       "mov": {
-        "value": "9"
+        "value": null,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "N/A"
+        "value": null,
+        "auto": false
       },
       "build": {
-        "value": 0
+        "value": null,
+        "auto": false
       },
-      "san": {
-        "loss": "1/1D6"
+      "armor": {
+        "notes": true,
+        "value": null
       }
     },
     "special": {
-      "value": "<p>Incorporeal</p><p>Fear aura</p><p>Haunt</p>"
+      "sanLoss": {
+        "checkPassed": null,
+        "checkFailled": "1D8"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Restless Dead",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>In Roman belief, lemures and larvae are malevolent spirits: the restless dead, the murdered, and the spirits of unwholesome or defiled places, who haunt dark and lonely spots and sometimes houses; Romans take haunted houses very seriously (Invictus guide p. 57). Each May the Lemuralia (p. 12) drives them from homes with offerings of beans and mola salsa. This entry uses the Keeper Rulebook ghost (p. 333): a dim, misty form tied to a place or object, crafted by the Keeper for the scenario.</p><p><strong>Ghostly Attack:</strong> Opposed POW roll; it may be glimpsed clawing at or enveloping the target. If the target fails, the target loses 2D10 POW; if the target wins, the ghost loses 2D10 POW. Lost POW is permanent. Stronger ghosts may drain 3D10 or more in a round, but still lose only 2D10 when overcome.</p><p><strong>Poltergeist:</strong> Some move objects (things fly off shelves, doors open); stronger ones throw items to harm, which can be dodged.</p><p><strong>Laying to Rest:</strong> Destroy what anchors it, salt and burn its remains, exorcise it (perhaps opposed POW rolls), or fulfil its mission.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Call of Cthulhu 7th Edition Keeper Rulebook (Ghost), p. 333.</p><p><strong>Characteristics:</strong> A ghost has only INT and POW, set by the Keeper to fit the haunting.</p><p><strong>Armour:</strong> Physical attacks do not apply; magic or exorcism may affect it (Keeper).</p><p><strong>Sanity loss:</strong> Keeper's choice; 1D8 is the maximum for seeing a ghost.</p>"
     }
   },
   "items": [],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
-      "source": "invictus-bestiary",
-      "armorValue": "Immune to physical weapons",
-      "attacks": [
-        "Fear Aura 0% \u2014 POW vs POW or flee",
-        "Haunt 0% \u2014 1D3 SAN/round"
-      ],
-      "specialAbilities": [
-        "Incorporeal",
-        "Fear aura",
-        "Haunt"
-      ],
-      "skills": []
+      "source": "other-book",
+      "bookPage": 333
     }
   },
   "prototypeToken": {

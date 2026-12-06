@@ -6,23 +6,34 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/book.svg",
   "system": {
     "description": {
-      "value": "<p><em>A Greek version of the Pnakotic Fragments, said to have originated in the lost civilization of Lomar. Records mythic history detailing rise and fall of forgotten civilizations, with emphasis on northern lands\u2014Hyperborea and Lomar\u2014and prehuman legends.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Greek</td></tr>\n<tr><td><strong>Author</strong></td><td>Unknown</td></tr>\n<tr><td><strong>Date</strong></td><td>Unknown</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>2D8</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+5/+10 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>45</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>52</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Contact Winged One (Contact Elder Thing)</li>\n</ul>",
+      "value": "<p>Two versions of this text, said to have originated in the lost civilization of Lomar, are known to exist—a Greek version entitled The Pnakotica, and a fragmentary older translation in the runic script of Hyperborea. Rumor has it that older editions, penned by prehuman races, still exist.</p><p>Both versions record a cycle of mythic history, detailing the rise and fall of forgotten human civilizations and of civilizations that predate humanity’s origin. While such civilizations as Atlantis and Real-Yea are discussed, the texts’ focus is on the lands of the north—Hyperborea and fabled Lomar, as well as legends relating to the prehuman Voormis, the cannibal Gnoph-keh, and the six-legged totem beasts worshiped by the latter. The scrolls also detail the Great Old Ones Rhan-Tegoth and Aphoom-Zhah, as well as the star-headed “Winged Ones.”</p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Greek</td></tr>\n<tr><td><strong>Author</strong></td><td>Unknown</td></tr>\n<tr><td><strong>Date</strong></td><td>Unknown</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>2D8</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+5/+10 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>45</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>52</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Contact Winged One (Contact Elder Thing)</li>\n</ul>",
       "keeper": "<p><strong>Mythos Rating:</strong> 45</p>"
     },
     "language": "Greek",
     "author": "Unknown",
     "date": "Unknown",
-    "sanpiLoss": "2D8",
     "mythosRating": 45,
-    "study": 52,
-    "spells": "Contact Winged One (Contact Elder Thing)",
-    "mythosGain": {
-      "initial": "5",
-      "full": "10 percentiles"
+    "study": {
+      "necessary": 52,
+      "units": "CoC7.weeks"
     },
-    "properties": {
-      "mythosTome": true
-    }
+    "sanityLoss": "2D8",
+    "gains": {
+      "cthulhuMythos": {
+        "initial": 5,
+        "final": 10
+      },
+      "occult": 0,
+      "others": []
+    },
+    "type": {
+      "mythos": true,
+      "occult": false,
+      "other": false
+    },
+    "itemKeys": [
+      "i.spell.contact-winged-one-contact-elder-thing"
+    ]
   },
   "effects": [],
   "folder": null,
@@ -31,7 +42,27 @@
     "coc7-cthulhu-invictus": {
       "category": "tome",
       "studyWeeks": 52,
-      "mythosRating": 45
+      "mythosRating": 45,
+      "legacy": {
+        "mythosGain": {
+          "initial": "5",
+          "full": "10 percentiles"
+        },
+        "properties": {
+          "mythosTome": true
+        },
+        "spells": "Contact Winged One (Contact Elder Thing)"
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.book.the-pnakotica-greek-version",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

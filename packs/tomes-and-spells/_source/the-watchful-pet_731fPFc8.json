@@ -6,11 +6,8 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/artifact.svg",
   "system": {
     "description": {
-      "value": "<p><em>Appears as ordinary mummified cat common in Egypt but is actually a simple form of undead. Examination reveals irregularities: ligature marks showing hanged (not strangled) cat; Aklo symbols tattooed on skin; amulets bearing Black Pharaoh's name bound in wrappings. Fed mixture of blood and incense, pet awakens to basic level of existence\u2014aware of surroundings but unable to move. Creator places pet in desired observation location (e.g., cult meeting place entrance if suspecting being followed). Can be keyed to certain individuals by including their blood in mixture. Keyed individuals can move through pet's space without issue; intruders trigger pet causing it to scream like injured child until destroyed (10 points damage) or until keyed individual enters its field of vision. Pet becomes inert if all keyed masters slain. Can be reactivated with fresh blood/incense feeding, rekeying to new masters. Many inert pets may lie buried in Egyptian tombs, true nature forgotten.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Undead Guardian</td></tr>\n<tr><td><strong>Used By</strong></td><td>Anyone</td></tr>\n<tr><td><strong>Effect</strong></td><td>Observes designated area; alerts if non-keyed individuals intrude; screams like injured child; can be keyed to specific individuals</td></tr>\n</table>",
+      "value": "<p>Appearing at first glance to be an ordinary mummified cat of the sort common in Egypt, a watchful pet is a simple form of undead. Close examination reveals certain irregularities—ligature marks where the cat was not simply strangled, but hanged; Aklo symbols tattooed onto the cat’s skin; and amulets bearing the name of the Black Pharaoh bound among the wrappings. Fed a mixture of blood and incense, the watchful pet awakens to a very basic level of existence, aware of its surroundings but unable to move. Once that happens, the pet’s creator places it in a location they want observed; for example, a pet may be placed near the entrance to a cult’s meeting place if the cult suspects they are being followed. A pet can be keyed to certain individuals by including their blood in the mixture fed to it. Keyed individuals can move through a space watched by a pet without issue; intruders entering the same space trigger the pet, causing it to scream like an injured child. It will scream until destroyed (requiring ten points of damage) or until a keyed individual enters its field of vision.</p><p>A pet becomes inert and lifeless if all its keyed “masters” are slain. It can be reactivated via a fresh feeding of blood and incense, resulting in it becoming keyed to its new masters. There may be many inert pets buried in Egyptian tombs, their true nature forgotten.</p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Undead Guardian</td></tr>\n<tr><td><strong>Used By</strong></td><td>Anyone</td></tr>\n<tr><td><strong>Effect</strong></td><td>Observes designated area; alerts if non-keyed individuals intrude; screams like injured child; can be keyed to specific individuals</td></tr>\n</table>",
       "keeper": "<p><strong>Effect:</strong> Observes designated area; alerts if non-keyed individuals intrude; screams like injured child; can be keyed to specific individuals</p>"
-    },
-    "properties": {
-      "special": true
     }
   },
   "effects": [],
@@ -19,7 +16,22 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "category": "artifact",
-      "artifactType": "Undead Guardian"
+      "artifactType": "Undead Guardian",
+      "legacy": {
+        "properties": {
+          "special": true
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.the-watchful-pet",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

@@ -6,11 +6,17 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
   "system": {
     "description": {
-      "value": "<p><em>Referenced as period-appropriate for use in Cthulhu Invictus setting</em></p>\n<hr/>\n<table>\n<tr><td><strong>Source</strong></td><td>Grand Grimoire of Cthulhu Mythos Magic (page 96)</td></tr>\n<tr><td><strong>Origin</strong></td><td>Invictus-appropriate spell</td></tr>\n</table>",
+      "value": "<p><strong>Reference only.</strong> The Invictus guide names this spell (p. 66) and gives its rules in the Grand Grimoire of Cthulhu Mythos Magic, p. 96. Take casting time and costs from there.</p><p><em>Referenced as period-appropriate for use in Cthulhu Invictus setting</em></p>\n<hr/>\n<table>\n<tr><td><strong>Source</strong></td><td>Grand Grimoire of Cthulhu Mythos Magic, p. 96; listed in the Invictus guide p. 66.</td></tr>\n<tr><td><strong>Origin</strong></td><td>Invictus-appropriate spell</td></tr>\n</table>",
       "keeper": ""
     },
-    "properties": {
-      "mythosSpell": true
+    "source": "Grand Grimoire of Cthulhu Mythos Magic, p. 96; listed in the Invictus guide p. 66.",
+    "castingTime": "See source",
+    "costs": {
+      "hitPoints": "0",
+      "magicPoints": "0",
+      "others": "See source",
+      "sanity": "0",
+      "power": "0"
     }
   },
   "effects": [],
@@ -19,8 +25,23 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "category": "spell",
-      "source": "Grand Grimoire of Cthulhu Mythos Magic (page 96)",
-      "origin": "Invictus-appropriate spell"
+      "source": "Grand Grimoire of Cthulhu Mythos Magic, p. 96; listed in the Invictus guide p. 66.",
+      "origin": "Invictus-appropriate spell",
+      "legacy": {
+        "properties": {
+          "mythosSpell": true
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.spell.dionysian-revels",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

@@ -6,26 +6,59 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/underworld.svg",
   "system": {
     "description": {
-      "value": "<p>Steal from others using pickpocketing, purse-cutting, sneaking, or direct methods; get arrested if caught; more honest than many.</p>",
+      "value": "<p>Steal from others using pickpocketing, purse-cutting, sneaking, or direct methods; get arrested if caught; more honest than many.</p><p><strong>Skill Points:</strong> EDU x 2 + DEX x 2</p><p><strong>Suggested Contacts:</strong> Vigiles, criminal collegium members, advocates</p><p><strong>Occupation Skills (book p. 37):</strong> Climb; Fast Talk; Jump; Sleight of Hand; Stealth; Throw; Track; +1 any</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 1,
       "max": 40
     },
-    "occupationSkillPoints": "EDU x 2 + DEX x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Vigiles, criminal collegium members, advocates"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "dex": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.climb",
+      "i.skill.fast-talk",
+      "i.skill.jump",
+      "i.skill.sleight-of-hand",
+      "i.skill.stealth",
+      "i.skill.throw",
+      "i.skill.track"
+    ],
+    "personal": 1,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": true,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + DEX x 2",
+        "contacts": {
+          "value": "Vigiles, criminal collegium members, advocates"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.thief",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

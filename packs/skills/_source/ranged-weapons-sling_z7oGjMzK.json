@@ -1,0 +1,52 @@
+{
+  "_id": "z7oGjMzKBKm52cEK",
+  "_key": "!items!z7oGjMzKBKm52cEK",
+  "name": "Ranged Weapons (Sling)",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/delapouite/throwing-ball.svg",
+  "system": {
+    "description": {
+      "value": "<p>Slings for stones, lead shot or other small projectiles.</p><p>Ranged Weapons covers bows, crossbows, nets and slings; hurled weapons (pila, javelins, spears) use Throw. Points go to a specialization; the generic Ranged Weapons skill cannot be bought (book p. 47). Base 15%.</p>",
+      "keeper": ""
+    },
+    "base": "15",
+    "skillName": "Sling",
+    "specialization": "Ranged Weapons",
+    "properties": {
+      "special": true,
+      "ranged": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.ranged-weapons-sling",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

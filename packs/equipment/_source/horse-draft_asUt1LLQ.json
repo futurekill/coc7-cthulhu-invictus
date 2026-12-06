@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Large powerful work horse for heavy pulling</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 1600,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "1600 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 6300,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 1600,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.horse-draft",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

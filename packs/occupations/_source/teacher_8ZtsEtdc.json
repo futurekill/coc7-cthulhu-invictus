@@ -6,26 +6,56 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.svg",
   "system": {
     "description": {
-      "value": "<p>Teach children fundamentals of reading, writing, and math in public place, or privately instruct wealthy household in basics and fine arts.</p>",
+      "value": "<p>Teach children fundamentals of reading, writing, and math in public place, or privately instruct wealthy household in basics and fine arts.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Patricians, patrons, students, scholars, writers</p><p><strong>Occupation Skills (book p. 37):</strong> Empire; Intimidate; Library Use; Natural World; Oratory/Rhetoric; Other Language; Other Kingdoms; Read/Write Language; Science (Any); +1 any</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 10,
       "max": 40
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Patricians, patrons, students, scholars, writers"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.empire",
+      "i.skill.intimidate",
+      "i.skill.library-use",
+      "i.skill.natural-world",
+      "i.skill.oratory-rhetoric",
+      "i.skill.language-any",
+      "i.skill.other-kingdoms-any",
+      "i.skill.read-write-language",
+      "i.skill.science-any"
+    ],
+    "personal": 1,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Patricians, patrons, students, scholars, writers"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.teacher",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

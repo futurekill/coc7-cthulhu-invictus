@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Longer, thicker cloak worn doubled over</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 60,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "60 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 4400,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 60,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.sagum",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

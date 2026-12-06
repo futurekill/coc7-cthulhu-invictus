@@ -6,26 +6,55 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/entertainment.svg",
   "system": {
     "description": {
-      "value": "<p>Germanic tribe&#x27;s keeper of lore and legends, remembering every ancestor&#x27;s achievement, defeat, victory; wisdom keeps people safe.</p>",
+      "value": "<p>Germanic tribe&#x27;s keeper of lore and legends, remembering every ancestor&#x27;s achievement, defeat, victory; wisdom keeps people safe.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Barbarians, resistance leaders, bards, druids</p><p><strong>Occupation Skills (book p. 36):</strong> Charm; Fast Talk; Insight; Occult; Oratory/Rhetoric; Own Kingdom; Persuade; Status</p><p>Own Kingdom: knowledge of the investigator's own kingdom, taken as Other Kingdoms (that kingdom).</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 10,
       "max": 20
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Barbarians, resistance leaders, bards, druids"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.charm",
+      "i.skill.fast-talk",
+      "i.skill.insight",
+      "i.skill.occult",
+      "i.skill.oratory-rhetoric",
+      "i.skill.other-kingdoms-any",
+      "i.skill.persuade",
+      "i.skill.credit-rating"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": true,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Barbarians, resistance leaders, bards, druids"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.skop",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

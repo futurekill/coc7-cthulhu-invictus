@@ -5,76 +5,543 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/gorgons.svg",
   "system": {
-    "description": {
-      "value": "<p>from the gorgon\u2019s gaze attack. As little as a few drops of a gorgon\u2019s sticky black drool is enough to permit a First Aid or Medicine check on a calcif</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 70
+        "value": 70,
+        "formula": "4D6*5"
       },
       "con": {
-        "value": 90
+        "value": 90,
+        "formula": "5D6*5"
       },
       "siz": {
-        "value": 110
+        "value": 110,
+        "formula": "(3D6+6)*5"
       },
       "dex": {
-        "value": 60
-      },
-      "int": {
-        "value": 50
-      },
-      "pow": {
-        "value": 90
+        "value": 60,
+        "formula": "(2D6+6)*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "pow": {
+        "value": 90,
+        "formula": "5D6*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 20,
-        "max": 20
+        "max": 20,
+        "auto": false
       },
       "mp": {
         "value": 19,
-        "max": 19
+        "max": 19,
+        "auto": false
       },
       "mov": {
-        "value": "7"
+        "value": 7,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+1D6"
+        "value": "+1D6",
+        "auto": false
       },
       "build": {
-        "value": 2
+        "value": 2,
+        "auto": false
       },
-      "san": {
-        "loss": "1D3/1D10"
+      "armor": {
+        "notes": true,
+        "value": "4"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "1D3",
+        "checkFailled": "1D10"
+      },
+      "attacksPerRound": "2",
+      "movement": []
+    },
+    "infos": {
+      "type": "Legendary Horrors From Beyond Our Dimension",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Solitary, single-sexed beings that came through dimensional weak points opened by Hyperborean experiments, now lurking in lonely places such as Hyperborean ruins. A long serpentine body with a shifting-hued hide ends in a tail (rattle, whip, spikes or bone blade) and rises to a humanoid torso with an oblong, toothless head, two large black orbs for eyes and one to two dozen writhing tendrils, each with tiny eyes and a mouth, through which they sense and signal. They smell human flesh within 10 yards and breed once every four or five decades.</p><p><strong>Gaze Attack:</strong> Range 30 feet, a 180-degree arc. Opposed POW with a penalty die; those avoiding its eyes, blindfolded or blind still roll, with a bonus die. The gaze calcifies flesh each round in range: under 10 feet Terminal (4D10), 11-20 feet Deadly (2D10), 21-30 feet Severe (1D10). An Extreme CON success halves it. The damage cannot be treated and heals 1 point a week; at 0 HP the victim is petrified.</p><p><strong>Black Drool:</strong> Its saliva turns stone back to flesh (it eats petrified victims this way). A few drops let a First Aid or Medicine check treat a calcification wound.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 83.</p><p><strong>Attacks per round:</strong> Gaze attack + fighting attack.</p><p><strong>Armour:</strong> 4 points of thick rubbery hide; some carry looted shields.</p><p><strong>Skills:</strong> Track: human flesh by scent within 10 yards.</p><p><strong>Tail:</strong> Tail tip: rattle, whip, spikes or bone blade (1D4).</p><p><strong>Weapon:</strong> 40% of gorgons use looted weapons and shields: damage as weapon + DB.</p><p><strong>Gaze Attack:</strong> See Gaze Attack.</p><p><strong>Printed values:</strong> SIZ average is printed 110, but the roll (3D6+6) x 5 averages 82.5. Both are kept as printed.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "JX3SsmgzOIHkPBcB",
+      "_key": "!actors.items!JvQhAw3Q8WB36Ud9.JX3SsmgzOIHkPBcB",
+      "name": "Track",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/deer-track.svg",
+      "system": {
+        "skillName": "Track",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.track",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "XsQsQHAVWOAA4vJv",
+      "_key": "!actors.items!JvQhAw3Q8WB36Ud9.XsQsQHAVWOAA4vJv",
+      "name": "Stealth",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/hidden.svg",
+      "system": {
+        "skillName": "Stealth",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.stealth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "IGWqytdMFcGsOuyT",
+      "_key": "!actors.items!JvQhAw3Q8WB36Ud9.IGWqytdMFcGsOuyT",
+      "name": "Fighting (Claws)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Claws",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "base": 35,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-claws",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "iyGyEBoZM0xaAt4o",
+      "_key": "!actors.items!JvQhAw3Q8WB36Ud9.iyGyEBoZM0xaAt4o",
+      "name": "Claws",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Claws)",
+            "id": "IGWqytdMFcGsOuyT"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.gorgons-claws",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "nLajypi6RD6XrExp",
+      "_key": "!actors.items!JvQhAw3Q8WB36Ud9.nLajypi6RD6XrExp",
+      "name": "Fighting (Tail)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Tail",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "base": 35,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-tail",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "jjS144WrZNc84e2a",
+      "_key": "!actors.items!JvQhAw3Q8WB36Ud9.jjS144WrZNc84e2a",
+      "name": "Tail",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Tail tip: rattle, whip, spikes or bone blade (1D4).</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Tail)",
+            "id": "nLajypi6RD6XrExp"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.gorgons-tail",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "CM7fKYheHXnacAnv",
+      "_key": "!actors.items!JvQhAw3Q8WB36Ud9.CM7fKYheHXnacAnv",
+      "name": "Fighting (Weapon)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Weapon",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 106000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-weapon",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "4 points of thick rubbery hide. In addition, some",
-      "attacks": [
-        "Fighting, Claws 35% \u2014 See Full Entry",
-        "DB\nFighting, Tail 35% \u2014 See Full Entry",
-        "DB\nWeapon Attacks 50% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": [
-        "Track (50%",
-        "human flesh by scent",
-        ""
-      ]
+      "bookPage": 83
     }
   },
   "prototypeToken": {

@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Medical treatment</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 5,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "5–20 sestertii per HP healed"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 8400,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 5,
+          "max": 20,
+          "unit": "sestertii",
+          "per": "HP healed"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.doctor-surgeon-healer",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

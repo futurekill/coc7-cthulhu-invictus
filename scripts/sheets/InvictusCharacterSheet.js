@@ -92,9 +92,14 @@ export function createInvictusSheetClass(Base) {
  */
 function buildTabContext(actor, isEditable) {
   const invictus = normalizeInvictusData({}, getInvictusData(actor));
-  const wealth = deriveWealth(invictus.status);
+  // Status / Infamy is CoC7's credit-rating skill (book p. 48); the flag is only a fallback for actors without it.
+  const statusSkill = actor.creditRatingSkill;
+  const status = statusSkill ? Math.clamp(Math.round(Number(statusSkill.system.value) || 0), 0, 100) : invictus.status;
+  const wealth = deriveWealth(status);
   return {
     invictus,
+    status,
+    statusFromSkill: !!statusSkill,
     wealth,
     flagPath: `flags.${MODULE_ID}.invictus`,
     currencyUnit: getSetting('currencyUnit') ?? 'sestertii',

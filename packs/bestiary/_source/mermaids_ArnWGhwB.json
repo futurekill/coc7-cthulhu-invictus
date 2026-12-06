@@ -5,70 +5,243 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/mermaids.svg",
   "system": {
-    "description": {
-      "value": "<p>Breathe Underwater: Mermaids can breathe perfectly well underwater, and can breathe on dry land for up for three hours before needing to return to the</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 80
+        "value": 80,
+        "formula": "(4D6+6)*5"
       },
       "con": {
-        "value": 55
+        "value": 55,
+        "formula": "3D6*5"
       },
       "siz": {
-        "value": 90
+        "value": 90,
+        "formula": "5D6*5"
       },
       "dex": {
-        "value": 60
-      },
-      "int": {
-        "value": 65
-      },
-      "pow": {
-        "value": 60
+        "value": 60,
+        "formula": "(3D6+6)*5"
       },
       "app": {
-        "value": 80
+        "value": 80,
+        "formula": "(3D6+6)*5"
+      },
+      "int": {
+        "value": 65,
+        "formula": "(2D6+5)*5"
+      },
+      "pow": {
+        "value": 60,
+        "formula": "(3D6+6)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 14,
-        "max": 14
+        "max": 14,
+        "auto": false
       },
       "mp": {
         "value": 12,
-        "max": 12
+        "max": 12,
+        "auto": false
       },
       "mov": {
-        "value": "3"
+        "value": 3,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "1D6"
+        "value": "+1D6",
+        "auto": false
       },
       "build": {
-        "value": 2
+        "value": 2,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D6"
+      "armor": {
+        "notes": true,
+        "value": "2"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": [
+        {
+          "value": 14,
+          "type": "swim"
+        }
+      ]
+    },
+    "infos": {
+      "type": "Deadly Temptress of the Sea",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Kin and bitter rivals of the deep ones: all female, nomadic along vast migration routes, and devoted to the Floating Horror (an avatar of Nyarlathotep) rather than Dagon or Cthulhu. Normally scaled and finned, with webbed hands, neck gills and huge unblinking eyes over a maw of needle teeth. To breed, a mermaid returns near where she hatched, close to a coastal town, and over a week grows an almost human upper body and an alluring voice; helped by 1D4 others (sometimes schools of up to 25), she lays about 100 eggs, lures an unrelated man with beauty and song, drowns him, and fertilises the eggs with his blood. The young hatch a year later and are abandoned; 90% die. She spares her own male kin and greets female kin with gifts. Some fishing communities leave bound offerings in exchange for pearls and salvage, unaware they are spared because they are related.</p><p><strong>Drag and Drown (Maneuver):</strong> Drags a victim underwater to drown (Keeper Rulebook p. 124).</p><p><strong>Breathe Underwater:</strong> Breathes freely underwater and up to three hours on land before returning to the water.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 91.</p><p><strong>Armour:</strong> 2 points of leathery hide.</p><p><strong>Spells:</strong> 50% know 1-3 spells (1D3), such as Bait Humans, Come and See Me or Siren's Song, to lure men within reach.</p><p><strong>Claws and Teeth:</strong> Sharp webbed claws and teeth.</p><p><strong>Printed values:</strong> Damage bonus printed \"1D6\" (no sign); STR 80 + SIZ 90 = 170 gives +1D6. STR average is printed 80, but the roll (4D6+6) x 5 averages 100. Both are kept as printed. DEX average is printed 60, but the roll (3D6+6) x 5 averages 82.5. Both are kept as printed. POW average is printed 60, but the roll (3D6+6) x 5 averages 82.5. Both are kept as printed.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "kTlUU50Up36nzvXR",
+      "_key": "!actors.items!ArnWGhwBhsRRLFHQ.kTlUU50Up36nzvXR",
+      "name": "Fighting (Claws and Teeth)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Claws and Teeth",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-claws-and-teeth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "ZTdaAXQ7RwLFgUEc",
+      "_key": "!actors.items!ArnWGhwBhsRRLFHQ.ZTdaAXQ7RwLFgUEc",
+      "name": "Claws and Teeth",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Sharp webbed claws and teeth.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Claws and Teeth)",
+            "id": "kTlUU50Up36nzvXR"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.mermaids-claws-and-teeth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "2 points of leathery hide",
-      "attacks": [
-        "Fighting 45% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 91
     }
   },
   "prototypeToken": {

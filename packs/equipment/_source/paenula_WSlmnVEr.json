@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Simple hooded cloak</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 35,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "35 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 4200,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 35,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.paenula",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

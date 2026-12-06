@@ -6,26 +6,55 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/civic.svg",
   "system": {
     "description": {
-      "value": "<p>Shout latest news to gathered citizens several times daily; announce military victories, elections, and merchant advertisements; develop reflexes.</p>",
+      "value": "<p>Shout latest news to gathered citizens several times daily; announce military victories, elections, and merchant advertisements; develop reflexes.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Publicans, public officials, area merchants</p><p><strong>Occupation Skills (book p. 33):</strong> Charm; Dodge; Empire; Fast Talk; Insight; Oratory/Rhetoric; Persuade; Status</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 10,
       "max": 40
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Publicans, public officials, area merchants"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.charm",
+      "i.skill.dodge",
+      "i.skill.empire",
+      "i.skill.fast-talk",
+      "i.skill.insight",
+      "i.skill.oratory-rhetoric",
+      "i.skill.persuade",
+      "i.skill.credit-rating"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Publicans, public officials, area merchants"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.newsreader",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

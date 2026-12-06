@@ -1,0 +1,52 @@
+{
+  "_id": "1FnzOtO3wbRaqaut",
+  "_key": "!items!1FnzOtO3wbRaqaut",
+  "name": "Science (Architecture)",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/lorc/materials-science.svg",
+  "system": {
+    "description": {
+      "value": "<p>Design and supervise the construction of buildings and monuments; judge whether a structure is sound and how best to tear it down (book p. 47).</p><p>Base 01%.</p>",
+      "keeper": ""
+    },
+    "base": "1",
+    "skillName": "Architecture",
+    "specialization": "Science",
+    "properties": {
+      "special": true,
+      "push": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.science-architecture",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

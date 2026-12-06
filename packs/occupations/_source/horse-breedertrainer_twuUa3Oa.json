@@ -6,26 +6,53 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/civic.svg",
   "system": {
     "description": {
-      "value": "<p>Care for, breed, and train magnificent horses for racing, military, or labor; sell to customers based on matching person to perfect mount.</p>",
+      "value": "<p>Care for, breed, and train magnificent horses for racing, military, or labor; sell to customers based on matching person to perfect mount.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Nomads, merchants, cavalry, couriers</p><p><strong>Occupation Skills (book p. 32):</strong> Accounting; Animal Handling; Charm; Empire; Natural World; Ride; +2 any</p><p><strong>Note:</strong> +20 to Ride or Animal Handling</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 20,
       "max": 60
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Nomads, merchants, cavalry, couriers"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.animal-handling",
+      "i.skill.charm",
+      "i.skill.empire",
+      "i.skill.natural-world",
+      "i.skill.ride"
+    ],
+    "personal": 2,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": "+20 to Ride or Animal Handling"
+      "specialNotes": "+20 to Ride or Animal Handling",
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Nomads, merchants, cavalry, couriers"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.horse-breeder-trainer",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

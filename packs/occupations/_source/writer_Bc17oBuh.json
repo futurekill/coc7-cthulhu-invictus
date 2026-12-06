@@ -6,26 +6,55 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.svg",
   "system": {
     "description": {
-      "value": "<p>Write poetry, politics, histories, fiction sold throughout empire; read publicly to generate interest; attract wealthy patrons for support.</p>",
+      "value": "<p>Write poetry, politics, histories, fiction sold throughout empire; read publicly to generate interest; attract wealthy patrons for support.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Patrons, patricians, teachers, scholars, magi/sagae</p><p><strong>Occupation Skills (book p. 37):</strong> Art/Craft (Poetry); Art/Craft (Writing); Charm; Empire; Library Use; Persuade; Status; Read/Write Language</p><p><strong>Note:</strong> +10 Art/Craft (Writing) or Art/Craft (Poetry), +20 EDU, -10 STR, -10 CON</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 10,
       "max": 55
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Patrons, patricians, teachers, scholars, magi/sagae"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.art-craft-poetry",
+      "i.skill.art-craft-writing",
+      "i.skill.charm",
+      "i.skill.empire",
+      "i.skill.library-use",
+      "i.skill.persuade",
+      "i.skill.credit-rating",
+      "i.skill.read-write-language"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": "+10 Art/Craft (Writing) or Art/Craft (Poetry), +20 EDU, -10 STR, -10 CON"
+      "specialNotes": "+10 Art/Craft (Writing) or Art/Craft (Poetry), +20 EDU, -10 STR, -10 CON",
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Patrons, patricians, teachers, scholars, magi/sagae"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.writer",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

@@ -6,11 +6,8 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/artifact.svg",
   "system": {
     "description": {
-      "value": "<p><em>Appears as a simple spear with unusual pointed head forged from strange reddish ore of a meteorite that landed just outside Rome on June 13, 28 A.D. The forging was so difficult it broke the will of Rome's best smiths. True value known only to few generals who wielded it and guarded its secret. While the oak shaft has been replaced many times, the pointed head never breaks or dulls. Remarkably effective against armored enemies\u2014deduct half the armor points (rounded down) from physical attacks. Considered enchanted weapon versus creatures immune to non-magical attacks. Many former owners died mysteriously in accidents, sudden illnesses, or foul play. Thieves always fail to steal it permanently. Mi-go have been sending thieves and assassins after it for over a century, desperately coveting the strange metal. They suspect the spear has a will of its own and doesn't want to fall into their claws.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Enchanted Weapon</td></tr>\n<tr><td><strong>Used By</strong></td><td>Anyone</td></tr>\n<tr><td><strong>Effect</strong></td><td>Cuts through armor (reduces armor protection by half); enchanted weapon against creatures immune to mundane attacks; never breaks or dulls; meteorite-forged head blessed by Vulcan</td></tr>\n</table>",
+      "value": "<p>The Hastam Deorum appears to be a simple spear, unremarkable apart from its unusual pointed head. The head was forged from the strange reddish ore of a meteorite that landed just outside Rome on 13 Iunius in 28 A.D. The forging of the head was so difficult that it was said to have broken the will of a handful of Rome’s best smiths. The true value of the finished product is known only to the few generals who have wielded the spear and guarded its secret carefully.</p><p>While its oak shaft has been broken and replaced many times over the decades, the pointed head of the Hastam Deorum has never broken, never dulled. More significantly, the spear has proven remarkably effective against armored enemies. Said to be blessed by Vulcan, the spear’s reddish head cuts through opponents’ armor. Keepers should deduct half the number of armor points (rounding down) from physical attacks. It is also considered an enchanted weapon with regards to creatures who are immune to non-magical attacks. E.g., a cultist wearing scale mail armor has just been hit by the Hastam Deorum. The Keeper rolls a 5 on his armor, but because of the spear’s special powers, the cultist is only protected from 2 points of damage that round.</p><p>Many former owners of the Hastam Deorum have died mysteriously in accidents, from sudden illnesses, and occasionally due to foul play by unknown forces. While many thieves have attempted to steal the strange spear, it always seems to be recovered by its current owner. The strange events surrounding the Hastam Deorum have spawned rumors that the spear is cursed. In truth, the mi-go have been sending thieves and assassins after the spear for over a century, desperately coveting the strange metal of the spear head for reasons known only to themselves. They are beginning to suspect that the Hastam Deorum has a will of its own, and that it does not want to fall into their claws.</p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Enchanted Weapon</td></tr>\n<tr><td><strong>Used By</strong></td><td>Anyone</td></tr>\n<tr><td><strong>Effect</strong></td><td>Cuts through armor (reduces armor protection by half); enchanted weapon against creatures immune to mundane attacks; never breaks or dulls; meteorite-forged head blessed by Vulcan</td></tr>\n</table>",
       "keeper": "<p><strong>Effect:</strong> Cuts through armor (reduces armor protection by half); enchanted weapon against creatures immune to mundane attacks; never breaks or dulls; meteorite-forged head blessed by Vulcan</p>"
-    },
-    "properties": {
-      "special": true
     }
   },
   "effects": [],
@@ -19,7 +16,22 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "category": "artifact",
-      "artifactType": "Enchanted Weapon"
+      "artifactType": "Enchanted Weapon",
+      "legacy": {
+        "properties": {
+          "special": true
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.hastam-deorum",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

@@ -5,71 +5,542 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/bouda.svg",
   "system": {
-    "description": {
-      "value": "<p>(Woodcarving), Craft (Carpentry), Craft (Charcoal) (i.e., making charcoal out of wood)), again with some individual of family variation Spells: 50% ch</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 80
+        "value": 80,
+        "formula": "(3D6+6)*5"
       },
       "con": {
-        "value": 65
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "siz": {
-        "value": 60
+        "value": 60,
+        "formula": "(3D6+2)*5"
       },
       "dex": {
-        "value": 65
-      },
-      "int": {
-        "value": 70
-      },
-      "pow": {
-        "value": 70
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "app": {
-        "value": 50
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "int": {
+        "value": 70,
+        "formula": "4D6*5"
+      },
+      "pow": {
+        "value": 70,
+        "formula": "4D6*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 12,
-        "max": 12
+        "max": 12,
+        "auto": false
       },
       "mp": {
         "value": 14,
-        "max": 14
+        "max": 14,
+        "auto": false
       },
       "mov": {
-        "value": "9"
+        "value": 9,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+1D4"
+        "value": "+1D4",
+        "auto": false
       },
       "build": {
-        "value": 1
+        "value": 1,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D4"
+      "armor": {
+        "notes": true,
+        "value": null
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D4"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "The Hidden Hunters",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Shapechangers who live as ordinary human families of three to eight, mostly in the North African provinces, usually as smiths, woodcutters or healers of uncanny skill. They change freely into very large hyenas, hunt together, and devour every part of their prey. Communities that learn their secret sometimes tolerate them for their skills.</p><p><strong>Gifted:</strong> Every bouda has 85% in one craft group: metalworking (armoursmith, blacksmith, weaponsmith, jeweller), the healing arts (Craft (Potions), First Aid, Medicine) or woodcrafting (woodcarving, carpentry, charcoal).</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 76.</p><p><strong>Movement:</strong> Move 20 in hyena form.</p><p><strong>Armour:</strong> Any armour in human form (often chainmail); 3 points of muscular hide in hyena form.</p><p><strong>Spells:</strong> 50% know 1D3 spells, usually tied to wood or metal craft or healing.</p><p><strong>Sanity loss:</strong> For seeing a bouda change into or out of hyena form.</p><p><strong>Skills:</strong> This actor has the healing-arts gift; for a family of smiths or woodcutters, swap in that group's skills at 85%.</p><p><strong>Fighting (as Human):</strong> Or by weapon type + DB.</p><p><strong>Bite (as Hyena):</strong> Hyena form only.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "dQkKdEIdHtzz1Tgx",
+      "_key": "!actors.items!Mar2jiIqZlhQ3bia.dQkKdEIdHtzz1Tgx",
+      "name": "Art/Craft (Potions)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/paint-brush.svg",
+      "system": {
+        "skillName": "Potions",
+        "specialization": "Art/Craft",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "85",
+        "adjustments": {
+          "base": 85,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.art-craft-potions",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "ZBNCK2gm98Tmo9iI",
+      "_key": "!actors.items!Mar2jiIqZlhQ3bia.ZBNCK2gm98Tmo9iI",
+      "name": "First Aid",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/first-aid-kit.svg",
+      "system": {
+        "skillName": "First Aid",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "85",
+        "adjustments": {
+          "base": 85,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.first-aid",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "GrqS6S4L7A1n4OP5",
+      "_key": "!actors.items!Mar2jiIqZlhQ3bia.GrqS6S4L7A1n4OP5",
+      "name": "Medicine",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/plague-doctor-profile.svg",
+      "system": {
+        "skillName": "Medicine",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "85",
+        "adjustments": {
+          "base": 85,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.medicine",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "YMBPBpP5AVcUFNyK",
+      "_key": "!actors.items!Mar2jiIqZlhQ3bia.YMBPBpP5AVcUFNyK",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/mailed-fist.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "qvA84kh7ereKUvG9",
+      "_key": "!actors.items!Mar2jiIqZlhQ3bia.qvA84kh7ereKUvG9",
+      "name": "Fighting (as Human)",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Or by weapon type + DB.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "YMBPBpP5AVcUFNyK"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D3"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.bouda-fighting-as-human",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "iFl1QDjHlzcl5DOm",
+      "_key": "!actors.items!Mar2jiIqZlhQ3bia.iFl1QDjHlzcl5DOm",
+      "name": "Fighting (Bite (as Hyena))",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Bite (as Hyena)",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-bite-as-hyena",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "WlK9ihOs8ZNDI0OZ",
+      "_key": "!actors.items!Mar2jiIqZlhQ3bia.WlK9ihOs8ZNDI0OZ",
+      "name": "Bite (as Hyena)",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Hyena form only.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Bite (as Hyena))",
+            "id": "iFl1QDjHlzcl5DOm"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 106000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.bouda-bite-as-hyena",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "May wear any armor in human form (often chain",
-      "attacks": [
-        "Bouda have the usual range of unarmed \nattacks open to humanoids and may use any weapon \nin human form, and bite when in hyena form\nFighting (as Human) 50% \u2014 See Full Entry",
-        "Fighting (as Hyena) 50% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 76
     }
   },
   "prototypeToken": {

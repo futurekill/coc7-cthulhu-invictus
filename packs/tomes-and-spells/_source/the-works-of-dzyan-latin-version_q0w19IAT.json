@@ -6,23 +6,37 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/book.svg",
   "system": {
     "description": {
-      "value": "<p><em>A weaker Latin translation of Dzyan's work, created approximately 250 years after the Greek version. The translation mistakenly seeks to introduce a narrative element to Dzyan's work and thereby dilutes it. A few copies of this version are known to exist.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Latin</td></tr>\n<tr><td><strong>Author</strong></td><td>Aemilianus Cethegus</td></tr>\n<tr><td><strong>Date</strong></td><td>23 B.C.</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>1D6</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+3/+6 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>27</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>14</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Rouse The Forest Shepherd (Summon/Bind Dark Young)</li>\n<li>Breath Of The Black Wind (Summon/Bind Byakhee)</li>\n<li>Call The Hidden Horror (Summon/Bind Dimensional Shambler)</li>\n<li>The Dreaming (Contact Deity/Cthulhu)</li>\n</ul>",
+      "value": "<p>A span of nearly 250 years separates these two translations. Both claim to detail the “lost” scriptures of an Atlantean sorcerer, the eponymous Dzyan. The veracity of this attribution is questioned by Pasicles himself, who—in his vastly superior Greek translation—suggests that the scriptures themselves predate Dzyan and Atlantis itself, being instead from an earlier “χαμένου χρόνου” (“lost time”). The content of both tomes focuses on means of communing with and even summoning otherworldly powers; however, the Latin translation mistakenly seeks to introduce a narrative element to Dzyan’s work and, thereby, dilutes it. The original Greek translation is, unfortunately, all but lost to history, whereas a few copies of the weaker Latin translation are known to exist.</p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Latin</td></tr>\n<tr><td><strong>Author</strong></td><td>Aemilianus Cethegus</td></tr>\n<tr><td><strong>Date</strong></td><td>23 B.C.</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>1D6</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+3/+6 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>27</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>14</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Rouse The Forest Shepherd (Summon/Bind Dark Young)</li>\n<li>Breath Of The Black Wind (Summon/Bind Byakhee)</li>\n<li>Call The Hidden Horror (Summon/Bind Dimensional Shambler)</li>\n<li>The Dreaming (Contact Deity/Cthulhu)</li>\n</ul>",
       "keeper": "<p><strong>Mythos Rating:</strong> 27</p>"
     },
     "language": "Latin",
     "author": "Aemilianus Cethegus",
     "date": "23 B.C.",
-    "sanpiLoss": "1D6",
     "mythosRating": 27,
-    "study": 14,
-    "spells": "Rouse The Forest Shepherd (Summon/Bind Dark Young), Breath Of The Black Wind (Summon/Bind Byakhee), Call The Hidden Horror (Summon/Bind Dimensional Shambler), The Dreaming (Contact Deity/Cthulhu)",
-    "mythosGain": {
-      "initial": "3",
-      "full": "6 percentiles"
+    "study": {
+      "necessary": 14,
+      "units": "CoC7.weeks"
     },
-    "properties": {
-      "mythosTome": true
-    }
+    "sanityLoss": "1D6",
+    "gains": {
+      "cthulhuMythos": {
+        "initial": 3,
+        "final": 6
+      },
+      "occult": 0,
+      "others": []
+    },
+    "type": {
+      "mythos": true,
+      "occult": false,
+      "other": false
+    },
+    "itemKeys": [
+      "i.spell.rouse-the-forest-shepherd-summon-bind-dark-young",
+      "i.spell.breath-of-the-black-wind-summon-bind-byakhee",
+      "i.spell.call-the-hidden-horror-summon-bind-dimensional-shambler",
+      "i.spell.contact-deity-kthulhut-cthulhu"
+    ]
   },
   "effects": [],
   "folder": null,
@@ -31,7 +45,27 @@
     "coc7-cthulhu-invictus": {
       "category": "tome",
       "studyWeeks": 14,
-      "mythosRating": 27
+      "mythosRating": 27,
+      "legacy": {
+        "mythosGain": {
+          "initial": "3",
+          "full": "6 percentiles"
+        },
+        "properties": {
+          "mythosTome": true
+        },
+        "spells": "Rouse The Forest Shepherd (Summon/Bind Dark Young), Breath Of The Black Wind (Summon/Bind Byakhee), Call The Hidden Horror (Summon/Bind Dimensional Shambler), The Dreaming (Contact Deity/Cthulhu)"
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.book.the-works-of-dzyan-latin-version",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

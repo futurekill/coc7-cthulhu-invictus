@@ -1,0 +1,97 @@
+{
+  "_id": "HAbVOdyJNCW7Vk05",
+  "_key": "!items!HAbVOdyJNCW7Vk05",
+  "name": "Javelin",
+  "type": "weapon",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/spear-short-javelin.svg",
+  "system": {
+    "description": {
+      "value": "<p>The smallest, lightest spear, weighted for balance and range and used only as a missile weapon. Uses Throw (book pp. 47, 54–55).</p><p>Book p. 55: 1D4+1, 40 yds, 1 per round, 30 sestertii. Half damage bonus (thrown weapons, bows and slings; Keeper Rulebook p. 409).</p>",
+      "keeper": ""
+    },
+    "skill": {
+      "main": {
+        "name": "i.skill.throw",
+        "id": ""
+      },
+      "alternativ": {
+        "name": "",
+        "id": ""
+      }
+    },
+    "properties": {
+      "rngd": true,
+      "thrown": false,
+      "impl": true,
+      "rare": false,
+      "ahdb": true,
+      "addb": false
+    },
+    "bullets": 1,
+    "ammo": 1,
+    "malfunction": null,
+    "blastRadius": null,
+    "range": {
+      "normal": {
+        "value": "40",
+        "damage": "1D4+1"
+      },
+      "long": {
+        "value": "",
+        "damage": ""
+      },
+      "extreme": {
+        "value": "",
+        "damage": ""
+      }
+    },
+    "usesPerRound": {
+      "normal": "1",
+      "max": "1",
+      "burst": null
+    },
+    "price": {
+      "invictus": "30 sestertii"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "length": "",
+      "parry": "",
+      "legacy": {
+        "hands": 1,
+        "cost": {
+          "value": 30,
+          "unit": "sestertii"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.weapon.javelin",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

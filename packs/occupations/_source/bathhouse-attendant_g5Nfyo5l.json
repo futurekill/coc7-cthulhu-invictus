@@ -6,26 +6,59 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/entertainment.svg",
   "system": {
     "description": {
-      "value": "<p>Employee of bathhouse handling towels, massages, oils, perfumes, and overhearing conversations from relaxing patrons.</p>",
+      "value": "<p>Employee of bathhouse handling towels, massages, oils, perfumes, and overhearing conversations from relaxing patrons.</p><p><strong>Skill Points:</strong> EDU x 2 + APP x 2</p><p><strong>Suggested Contacts:</strong> Customers to the bathhouse (which could well be anyone in a given area)</p><p><strong>Occupation Skills (book p. 27):</strong> Art/Craft (Masseuse); Charm; Fast Talk; Insight; Listen; Persuade; Swim; +1 any</p><p><strong>Note:</strong> Bathhouse Attendants receive +15 to Swim, +15 APP, -20 to their EDU.</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 1,
       "max": 20
     },
-    "occupationSkillPoints": "EDU x 2 + APP x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Customers to the bathhouse (which could well be anyone in a given area)"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "app": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.art-craft-masseuse",
+      "i.skill.charm",
+      "i.skill.fast-talk",
+      "i.skill.insight",
+      "i.skill.listen",
+      "i.skill.persuade",
+      "i.skill.swim"
+    ],
+    "personal": 1,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": true,
-      "specialNotes": "+15 to Swim, +15 APP, \u201320 to their EDU"
+      "specialNotes": "+15 to Swim, +15 APP, –20 to their EDU",
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + APP x 2",
+        "contacts": {
+          "value": "Customers to the bathhouse (which could well be anyone in a given area)"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.bathhouse-attendant",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

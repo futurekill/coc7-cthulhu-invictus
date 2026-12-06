@@ -6,26 +6,75 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/travel.svg",
   "system": {
     "description": {
-      "value": "<p>Organize and lead caravans transporting goods across empire&#x27;s roads, negotiate prices, manage pack animals, and defend against bandits.</p>",
+      "value": "<p>Organize and lead caravans transporting goods across empire&#x27;s roads, negotiate prices, manage pack animals, and defend against bandits.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Merchants, craftsmen, farmers, publicans, guides, barbarians</p><p><strong>Occupation Skills (book p. 28):</strong> Accounting; Charm; Drive/Teamster; Navigate; Other Language; Ride; Status; +1 weapon skill</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 20,
       "max": 40
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Merchants, craftsmen, farmers, publicans, guides, barbarians"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [
+      {
+        "options": 1,
+        "itemDocuments": [],
+        "itemKeys": [
+          "i.skill.fighting-axe",
+          "i.skill.fighting-brawl",
+          "i.skill.fighting-spear",
+          "i.skill.fighting-staff",
+          "i.skill.fighting-sword",
+          "i.skill.fighting-whip",
+          "i.skill.ranged-weapons-bow",
+          "i.skill.ranged-weapons-crossbow",
+          "i.skill.ranged-weapons-net",
+          "i.skill.ranged-weapons-sling",
+          "i.skill.fighting-shield-improvised",
+          "i.skill.fighting-shield-small",
+          "i.skill.fighting-shield-medium",
+          "i.skill.fighting-shield-large"
+        ]
+      }
+    ],
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.charm",
+      "i.skill.drive-teamster",
+      "i.skill.navigate",
+      "i.skill.language-any",
+      "i.skill.ride",
+      "i.skill.credit-rating"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Merchants, craftsmen, farmers, publicans, guides, barbarians"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.caravanner",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

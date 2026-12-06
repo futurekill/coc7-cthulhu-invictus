@@ -6,26 +6,55 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/travel.svg",
   "system": {
     "description": {
-      "value": "<p>Crew on merchant vessel or naval warship transporting goods or legions across Mediterranean; more at home on deck than paved road.</p>",
+      "value": "<p>Crew on merchant vessel or naval warship transporting goods or legions across Mediterranean; more at home on deck than paved road.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Merchants, publicans, caravanners, other sailors</p><p><strong>Occupation Skills (book p. 35):</strong> Climb; Natural World; Navigation; Pilot Boat; Repair/Devise; Spot Hidden; Swim; Throw</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 1,
       "max": 40
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Merchants, publicans, caravanners, other sailors"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.climb",
+      "i.skill.natural-world",
+      "i.skill.navigate",
+      "i.skill.pilot-boat",
+      "i.skill.repair-devise",
+      "i.skill.spot-hidden",
+      "i.skill.swim",
+      "i.skill.throw"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Merchants, publicans, caravanners, other sailors"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.sailor",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

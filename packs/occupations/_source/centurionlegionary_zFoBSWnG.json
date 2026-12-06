@@ -6,26 +6,72 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/military.svg",
   "system": {
     "description": {
-      "value": "<p>Power and glory of Rome; well-trained soldier in legions drilling and guarding borders. Centurion commands ~100 men; Legionary is rank and file.</p>",
+      "value": "<p>Power and glory of Rome; well-trained soldier in legions drilling and guarding borders. Centurion commands ~100 men; Legionary is rank and file.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Publicans, civilian suppliers, public officials, archers, cavalry, charioteers (military), slingers</p><p><strong>Occupation Skills (book p. 28):</strong> Art/Craft; Climb; Empire; Fighting (Pilum); Fighting (Sword); Intimidate; Jump; Spot Hidden; Shield; Throw</p><p><strong>Note:</strong> Investigators wishing to play as either a legionary or centurion should review Chapter Ten: The Roman Legions before they begin character creation. With the Keeper's permission, starting legionary/centurion investigators may begin play with the skill Fighting (Siege Bows) 0%, or Fighting (Siege Launchers) 0% (see pp. 112-113).</p><p>Centurion/Legionary: Status Centurion 30–40, Legionary 0–20 (the item allows 0–40). Fighting (Pilum) is Fighting (Spear) when thrust (p. 53).</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 0,
-      "max": 0
+      "max": 40
     },
-    "occupationSkillPoints": "EDU x 2 + STR x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Publicans, civilian suppliers, public officials, archers, cavalry, charioteers (military), slingers"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "str": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [
+      {
+        "options": 1,
+        "itemDocuments": [],
+        "itemKeys": [
+          "i.skill.fighting-shield-improvised",
+          "i.skill.fighting-shield-small",
+          "i.skill.fighting-shield-medium",
+          "i.skill.fighting-shield-large"
+        ]
+      }
+    ],
+    "itemKeys": [
+      "i.skill.art-craft-any",
+      "i.skill.climb",
+      "i.skill.empire",
+      "i.skill.fighting-spear",
+      "i.skill.fighting-sword",
+      "i.skill.intimidate",
+      "i.skill.jump",
+      "i.skill.spot-hidden",
+      "i.skill.throw"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": "Investigators should review Chapter Ten: The Roman Legions. May start with Fighting (Siege Bows) 0% or Fighting (Siege Launchers) 0% with Keeper permission."
+      "specialNotes": "Investigators should review Chapter Ten: The Roman Legions. May start with Fighting (Siege Bows) 0% or Fighting (Siege Launchers) 0% with Keeper permission.",
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + STR x 2",
+        "contacts": {
+          "value": "Publicans, civilian suppliers, public officials, archers, cavalry, charioteers (military), slingers"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.centurion-legionary",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

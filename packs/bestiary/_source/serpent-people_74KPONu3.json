@@ -5,74 +5,652 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/serpent-people.svg",
   "system": {
-    "description": {
-      "value": "<p>Degenerate descendants of the serpent folk of Valusia who can disguise themselves as human.</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 70
+        "value": 50,
+        "formula": "3D6*5"
       },
       "con": {
-        "value": 55
+        "value": 50,
+        "formula": "3D6*5"
       },
       "siz": {
-        "value": 60
+        "value": 50,
+        "formula": "3D6*5"
       },
       "dex": {
-        "value": 80
-      },
-      "int": {
-        "value": 90
-      },
-      "pow": {
-        "value": 75
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "app": {
-        "value": 50
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 80,
+        "formula": "(3D6+6)*5"
+      },
+      "pow": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
-        "value": 14,
-        "max": 14
+        "value": 10,
+        "max": 10,
+        "auto": false
       },
       "mp": {
-        "value": 15,
-        "max": 15
+        "value": 13,
+        "max": 13,
+        "auto": false
       },
       "mov": {
-        "value": "8"
+        "value": 8,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "0"
+        "value": "0",
+        "auto": false
       },
       "build": {
-        "value": 0
+        "value": 0,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D6"
+      "armor": {
+        "notes": true,
+        "value": "1"
       }
     },
     "special": {
-      "value": "<p>Disguise as human</p><p>Venom</p><p>Sorcery</p>"
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Full atavism",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Upright serpents with ophidian heads, scales, tails, arms and legs: a refined race, often robed, who revere Yig. Their first kingdom, Valusia, flourished before the dinosaurs; later they were great sorcerers and scientists underground (Yoth), and their last human-era citadel, Yanyoga, fell in 10,000 B.C. Atavistic survivors, dwarfed degenerates (characteristics up to a third lower) and long-sleeping sorcerers remain. In the Empire, serpent folk sorcerers forge the blood blades of Germania and Britannia (Invictus guide p. 71).</p><p><strong>Technology:</strong> Great scientists; they may have or build useful devices (Keeper Rulebook ch. 13).</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> Call of Cthulhu 7th Edition Keeper Rulebook, p. 303.</p><p><strong>Armour:</strong> 1-point scales.</p><p><strong>Spells:</strong> Full serpent folk know at least 2D6 spells, often an illusion of human appearance (Consume Likeness, Keeper Rulebook p. 250). Degenerate forms rarely know magic.</p><p><strong>Fighting:</strong> Or any weapon known to man, held in taloned hands.</p><p><strong>Bite:</strong> Highly poisonous: the victim takes 1D8 damage unless an Extreme CON roll succeeds.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "EyLzqdEQuiGdWKAp",
+      "_key": "!actors.items!74KPONu3OujCeECO.EyLzqdEQuiGdWKAp",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "32",
+        "adjustments": {
+          "base": 32,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "hi6t1YmnocKzOpPc",
+      "_key": "!actors.items!74KPONu3OujCeECO.hi6t1YmnocKzOpPc",
+      "name": "Intimidate",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/tired-eye.svg",
+      "system": {
+        "skillName": "Intimidate",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.intimidate",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "3ISEkLrUr5GWztwh",
+      "_key": "!actors.items!74KPONu3OujCeECO.3ISEkLrUr5GWztwh",
+      "name": "Science (Biology)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dna2.svg",
+      "system": {
+        "skillName": "Biology",
+        "specialization": "Science",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.science-biology",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "7iO3nbZr3E2OmkNb",
+      "_key": "!actors.items!74KPONu3OujCeECO.7iO3nbZr3E2OmkNb",
+      "name": "Science (Chemistry)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/chemical-drop.svg",
+      "system": {
+        "skillName": "Chemistry",
+        "specialization": "Science",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.science-chemistry",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "bRaUNswk8tLlLic0",
+      "_key": "!actors.items!74KPONu3OujCeECO.bRaUNswk8tLlLic0",
+      "name": "Spot Hidden",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/magnifying-glass.svg",
+      "system": {
+        "skillName": "Spot Hidden",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "base": 35,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.spot-hidden",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "4TchpuyVl9pSnfzW",
+      "_key": "!actors.items!74KPONu3OujCeECO.4TchpuyVl9pSnfzW",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/mailed-fist.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "IMAHCV0bCRWxBCBV",
+      "_key": "!actors.items!74KPONu3OujCeECO.IMAHCV0bCRWxBCBV",
+      "name": "Fighting",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Or any weapon known to man, held in taloned hands.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "4TchpuyVl9pSnfzW"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D3"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 106000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.serpent-people-fighting",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "SsKCO6akwCBBTOx7",
+      "_key": "!actors.items!74KPONu3OujCeECO.SsKCO6akwCBBTOx7",
+      "name": "Fighting (Bite)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Bite",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "35",
+        "adjustments": {
+          "base": 35,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 107000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "4PV5NDY8mjMNsM1v",
+      "_key": "!actors.items!74KPONu3OujCeECO.4PV5NDY8mjMNsM1v",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Highly poisonous: the victim takes 1D8 damage unless an Extreme CON roll succeeds.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Bite)",
+            "id": "SsKCO6akwCBBTOx7"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D8"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": false
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 108000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.serpent-people-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
-      "source": "invictus-bestiary",
-      "armorValue": "1 point scales",
-      "attacks": [
-        "Bite 50% \u2014 1D8+poison"
-      ],
-      "specialAbilities": [
-        "Disguise as human",
-        "Venom",
-        "Sorcery"
-      ],
-      "skills": []
+      "source": "other-book",
+      "bookPage": 303
     }
   },
   "prototypeToken": {

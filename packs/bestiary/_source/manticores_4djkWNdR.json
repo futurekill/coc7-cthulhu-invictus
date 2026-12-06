@@ -5,76 +5,542 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/manticores.svg",
   "system": {
-    "description": {
-      "value": "<p>Immortal: Manticores are immortal unless slain, and heal 1 HP per hour. This power works even after death; the manticore returns to life after 24 hour</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 95
+        "value": 95,
+        "formula": "(2D6+12)*5"
       },
       "con": {
-        "value": 65
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "siz": {
-        "value": 80
+        "value": 80,
+        "formula": "(3D6+6)*5"
       },
       "dex": {
-        "value": 95
-      },
-      "int": {
-        "value": 65
-      },
-      "pow": {
-        "value": 65
+        "value": 95,
+        "formula": "(2D6+12)*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "pow": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 14,
-        "max": 14
+        "max": 14,
+        "auto": false
       },
       "mp": {
         "value": 13,
-        "max": 13
+        "max": 13,
+        "auto": false
       },
       "mov": {
-        "value": "10"
+        "value": 10,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+1D6"
+        "value": "+1D6",
+        "auto": false
       },
       "build": {
-        "value": 2
+        "value": 2,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D6"
+      "armor": {
+        "notes": true,
+        "value": null
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "2",
+      "movement": []
+    },
+    "infos": {
+      "type": "The Ravenous Cursed",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>A huge shaggy red lion with a spiked (or scorpion) tail and a human face; the name means man-eater. During the Lomarian exodus, captured human chieftains, kings and shamans were turned into manticores, conscious but helpless inside the beast, and loosed on their own people. The Izdonarii inherited the method and bred an arena variant. Their calls mix piping, roars and human screams; tales of manticores weeping as they eat, or speaking again, are probably wishful.</p><p><strong>Venomous Quills/Stinger:</strong> See the Quill/Sting attack.</p><p><strong>Immortal:</strong> Immortal unless slain; heals 1 HP an hour, even when dead, returning to life after 24 hours. Only burning the corpse or dissolving it in acid kills it for good.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 89.</p><p><strong>Armour:</strong> Half damage from non-magical weapons (enchanted hide).</p><p><strong>Quill/Sting:</strong> 1D8 + DB and Deadly poison (2D10). Quills: base range 30 yards, up to six a day, regrown in 12 hours. Scorpion-tailed variants sting up to six times a day, then need 12 hours.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "DVswn5SZlU6D2s33",
+      "_key": "!actors.items!4djkWNdRfrCQBFMC.DVswn5SZlU6D2s33",
+      "name": "Spot Hidden",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/magnifying-glass.svg",
+      "system": {
+        "skillName": "Spot Hidden",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.spot-hidden",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "3W0dnvGivjc1ByQ4",
+      "_key": "!actors.items!4djkWNdRfrCQBFMC.3W0dnvGivjc1ByQ4",
+      "name": "Stealth",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/hidden.svg",
+      "system": {
+        "skillName": "Stealth",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.stealth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "n1zFPmLAPzU4tBfv",
+      "_key": "!actors.items!4djkWNdRfrCQBFMC.n1zFPmLAPzU4tBfv",
+      "name": "Track",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/deer-track.svg",
+      "system": {
+        "skillName": "Track",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.track",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "8keRlMY0VIaEiyTp",
+      "_key": "!actors.items!4djkWNdRfrCQBFMC.8keRlMY0VIaEiyTp",
+      "name": "Fighting (Foreclaws and Teeth)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Foreclaws and Teeth",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-foreclaws-and-teeth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "OJhimHWy3Lq6Wvil",
+      "_key": "!actors.items!4djkWNdRfrCQBFMC.OJhimHWy3Lq6Wvil",
+      "name": "Foreclaws and Teeth",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Foreclaws and Teeth)",
+            "id": "8keRlMY0VIaEiyTp"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D8"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.manticores-foreclaws-and-teeth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "v7PWQzRxub0mpHbL",
+      "_key": "!actors.items!4djkWNdRfrCQBFMC.v7PWQzRxub0mpHbL",
+      "name": "Ranged (Quill/Sting)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/pocket-bow.svg",
+      "system": {
+        "skillName": "Quill/Sting",
+        "specialization": "Ranged",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "ranged": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.ranged-quill-sting",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "sRgGtwhbD5FeM7JY",
+      "_key": "!actors.items!4djkWNdRfrCQBFMC.sRgGtwhbD5FeM7JY",
+      "name": "Quill/Sting",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>1D8 + DB and Deadly poison (2D10). Quills: base range 30 yards, up to six a day, regrown in 12 hours. Scorpion-tailed variants sting up to six times a day, then need 12 hours.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Ranged (Quill/Sting)",
+            "id": "v7PWQzRxub0mpHbL"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D8+2D10"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": true,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": "1",
+          "burst": null
+        },
+        "bullets": 1,
+        "ammo": 1,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 106000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.manticores-quill-sting",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "Manticores take half damage from non\u0002magical weapons due to their enchanted hides.",
-      "attacks": [
-        "Fighting 50% \u2014 See Full Entry",
-        "Sting 40% \u2014 See Full Entry",
-        "Breath Weapon 25% \u2014 Special"
-      ],
-      "specialAbilities": [],
-      "skills": [
-        "Spot Hidden 45%",
-        "Stealth 40%",
-        "Track 40%"
-      ]
+      "bookPage": 89
     }
   },
   "prototypeToken": {

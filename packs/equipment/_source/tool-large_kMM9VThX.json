@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Any large two-handed tool (shovel, etc.)</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 2,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "2–10 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 3100,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 2,
+          "max": 10,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.tool-large",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

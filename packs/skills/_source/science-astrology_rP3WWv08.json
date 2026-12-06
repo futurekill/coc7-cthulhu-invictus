@@ -9,14 +9,11 @@
       "value": "<p>Understanding of astrology and reading celestial omens.</p>",
       "keeper": ""
     },
-    "base": 1,
-    "value": null,
-    "skillName": "Science (Astrology)",
-    "specialization": "Astrology",
+    "base": "1",
+    "skillName": "Astrology",
+    "specialization": "Science",
     "properties": {
-      "special": false,
-      "rpilobit": false,
-      "combat": false,
+      "special": true,
       "push": true
     }
   },
@@ -24,7 +21,23 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-new",
-      "replacesCoC7Skill": ""
+      "replacesCoC7Skill": "",
+      "legacy": {
+        "properties": {
+          "rpilobit": false,
+          "combat": false
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.science-astrology",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

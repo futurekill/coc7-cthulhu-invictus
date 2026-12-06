@@ -6,26 +6,60 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/military.svg",
   "system": {
     "description": {
-      "value": "<p>Skilled with a bow for hire to guard caravans, defend merchant ships, or perform mercenary work with poisoned or flaming arrows.</p>",
+      "value": "<p>Skilled with a bow for hire to guard caravans, defend merchant ships, or perform mercenary work with poisoned or flaming arrows.</p><p><strong>Skill Points:</strong> EDU x 2 + DEX x 2</p><p><strong>Suggested Contacts:</strong> Military contractors, legionaries, auxiliaries</p><p><strong>Occupation Skills (book p. 26):</strong> Climb; Dodge; Jump; Ranged Weapons (Bow); Repair/Devise; Ride; Stealth; Throw</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 1,
       "max": 40
     },
-    "occupationSkillPoints": "EDU x 2 + DEX x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Military contractors, legionaries, auxiliaries"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "dex": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.climb",
+      "i.skill.dodge",
+      "i.skill.jump",
+      "i.skill.ranged-weapons-bow",
+      "i.skill.repair-devise",
+      "i.skill.ride",
+      "i.skill.stealth",
+      "i.skill.throw"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + DEX x 2",
+        "contacts": {
+          "value": "Military contractors, legionaries, auxiliaries"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.archer",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

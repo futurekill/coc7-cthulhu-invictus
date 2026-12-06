@@ -5,71 +5,294 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/children-of-the-lamia.svg",
   "system": {
-    "description": {
-      "value": "<p>others flock to the cult of sun gods, such as Ra and Apollo. Invulnerability: Children of the Lamia are immune to non-magical attacks. Spells: 80% cha</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 70
+        "value": 70,
+        "formula": "4D6*5"
       },
       "con": {
-        "value": 70
+        "value": 70,
+        "formula": "4D6*5"
       },
       "siz": {
-        "value": 65
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "dex": {
-        "value": 60
-      },
-      "int": {
-        "value": 50
-      },
-      "pow": {
-        "value": 70
+        "value": 60,
+        "formula": "(3D6+2)*5"
       },
       "app": {
-        "value": 75
+        "value": 75,
+        "formula": "(1D6+12)*5"
+      },
+      "int": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "pow": {
+        "value": 70,
+        "formula": "4D6*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 13,
-        "max": 13
+        "max": 13,
+        "auto": false
       },
       "mp": {
         "value": 14,
-        "max": 14
+        "max": 14,
+        "auto": false
       },
       "mov": {
-        "value": "8"
+        "value": 8,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+1D4"
+        "value": "+1D4",
+        "auto": false
       },
       "build": {
-        "value": 1
+        "value": 1,
+        "auto": false
       },
-      "san": {
-        "loss": "1/1D6"
+      "armor": {
+        "notes": true,
+        "value": null
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "1",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Blood Drinking Daughters of the Serpent",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Egg-hatched children of a lamia and a human father who look human except for reptilian eyes and long hollow fangs. Cold-blooded, they must bask in sunlight daily or grow sluggish. Nine in ten are female, as mothers devour most sons. Their first taste of human blood gives them Yig's gifts: no ageing, no disease and invulnerability to non-magical attacks; most then feed on a victim weekly. Snakes defer to them. Most worship Yig; some worship their mother or sun gods.</p><p><strong>Invulnerability:</strong> Immune to non-magical attacks.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 79.</p><p><strong>Armour:</strong> None, but immune to non-magical attacks.</p><p><strong>Spells:</strong> 80% chance to know 1D4 spells.</p><p><strong>Sanity loss:</strong> Only if their eyes and fangs are noticed.</p><p><strong>Fighting:</strong> Or by weapon type + DB.</p><p><strong>Bite and Hold (Maneuver):</strong> A maneuver, not HP damage. Once held, the victim makes an opposed STR roll to break free; if it fails, the bite comes on her next action and drains 3D10 STR each round until death (STR 0). Bitten victims are helpless. Survivors regain 1D10 STR a day.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "ALggyWx3Ovzz3ntq",
+      "_key": "!actors.items!63QHtDP9bdE2zBRg.ALggyWx3Ovzz3ntq",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/mailed-fist.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "Xhtb9kzgMB1v7wcc",
+      "_key": "!actors.items!63QHtDP9bdE2zBRg.Xhtb9kzgMB1v7wcc",
+      "name": "Fighting",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Or by weapon type + DB.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "ALggyWx3Ovzz3ntq"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D3"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.children-of-the-lamia-fighting",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "6o4o3spP3bU3Cgnp",
+      "_key": "!actors.items!63QHtDP9bdE2zBRg.6o4o3spP3bU3Cgnp",
+      "name": "Fighting (Bite and Hold (Maneuver))",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Bite and Hold (Maneuver)",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-bite-and-hold-maneuver",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "None, but immune to non-magical attacks.",
-      "attacks": [
-        "Fighting 45% \u2014 See Full Entry",
-        "Breath Weapon 25% \u2014 Special"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 79
     }
   },
   "prototypeToken": {

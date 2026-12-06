@@ -6,26 +6,63 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/entertainment.svg",
   "system": {
     "description": {
-      "value": "<p>Make people forget their lives through performance as actor, musician, juggler, comedian, singer, dancer, storyteller, or street magician.</p>",
+      "value": "<p>Make people forget their lives through performance as actor, musician, juggler, comedian, singer, dancer, storyteller, or street magician.</p><p><strong>Skill Points:</strong> EDU x 2 + (APP x 2 or DEX x 2)</p><p><strong>Suggested Contacts:</strong> Courtesans, patricians, patrons, fans</p><p><strong>Occupation Skills (book p. 30):</strong> Art/Craft; Charm; Climb; Jump; Persuade; Sleight of Hand; +2 any</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 1,
       "max": 60
     },
-    "occupationSkillPoints": "EDU x 2 + (APP x 2 or DEX x 2)",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Courtesans, patricians, patrons, fans"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "app": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": true
+      },
+      "dex": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": true
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.art-craft-any",
+      "i.skill.charm",
+      "i.skill.climb",
+      "i.skill.jump",
+      "i.skill.persuade",
+      "i.skill.sleight-of-hand"
+    ],
+    "personal": 2,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": true,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + (APP x 2 or DEX x 2)",
+        "contacts": {
+          "value": "Courtesans, patricians, patrons, fans"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.entertainer",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

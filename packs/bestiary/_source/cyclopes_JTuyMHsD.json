@@ -5,70 +5,238 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/cyclopes.svg",
   "system": {
-    "description": {
-      "value": "<p>Most cyclopes still practice the dark religions of K\u2019n-yan, wor\u0002shipping Cthulhu, Ghatanothoa, Hastur, Nug and Yeb, Tsathoggua, and Yig, A few have ad</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 130
+        "value": 130,
+        "formula": "(4D6+12)*5"
       },
       "con": {
-        "value": 135
+        "value": 135,
+        "formula": "(7D6+3)*5"
       },
       "siz": {
-        "value": 135
+        "value": 135,
+        "formula": "(7D6+3)*5"
       },
       "dex": {
-        "value": 60
-      },
-      "int": {
-        "value": 50
-      },
-      "pow": {
-        "value": 50
+        "value": 60,
+        "formula": "(3D6+2)*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "pow": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 27,
-        "max": 27
+        "max": 27,
+        "auto": false
       },
       "mp": {
         "value": 10,
-        "max": 10
+        "max": 10,
+        "auto": false
       },
       "mov": {
-        "value": "10"
+        "value": 10,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+2D6"
+        "value": "+2D6",
+        "auto": false
       },
       "build": {
-        "value": 3
+        "value": 3,
+        "auto": false
       },
-      "san": {
-        "loss": "1/1D6"
+      "armor": {
+        "notes": true,
+        "value": "1"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "1",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "One-Eyed Craftsmen",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>About 20 feet tall and one-eyed, bred by the people of K'n-yan from captured Izdonarii giants as soldiers and, above all, craftsmen who forged arms and built fortifications. Abandoned when K'n-yan withdrew underground, they now live in remote clans; most are cruel and hunt, enslave and eat humans, but some are peaceful, and a few speak Greek and Latin and trade. Most still worship K'n-yan's gods (Cthulhu, Ghatanothoa, Hastur, Nug and Yeb, Tsathoggua, Yig); some have adopted local pantheons.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 80.</p><p><strong>Armour:</strong> 1 point of thick skin; worn armour gives half its value against human-sized or smaller foes.</p><p><strong>Fighting:</strong> Or by oversized weapon: weapon damage +4 + DB. Herdsmen favour fire-hardened staffs; few use missiles, though they may hurl large stones.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "SZItNj23jY8JxIEV",
+      "_key": "!actors.items!JTuyMHsDGMBgYSh2.SZItNj23jY8JxIEV",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/mailed-fist.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "H0yKp2x4PZmJHFo6",
+      "_key": "!actors.items!JTuyMHsDGMBgYSh2.H0yKp2x4PZmJHFo6",
+      "name": "Fighting",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Or by oversized weapon: weapon damage +4 + DB. Herdsmen favour fire-hardened staffs; few use missiles, though they may hurl large stones.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "SZItNj23jY8JxIEV"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D8"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.cyclopes-fighting",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "1 point of thick skin, sometimes augmented",
-      "attacks": [
-        "Fighting 50% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 80
     }
   },
   "prototypeToken": {

@@ -6,20 +6,9 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/chainmail.svg",
   "system": {
     "description": {
-      "value": "<p>Tunic of tightly interlocked metal rings</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
-    },
-    "armor": "1D8",
-    "armorType": "body",
-    "localization": 0,
-    "properties": {},
-    "cost": {
-      "value": 1000,
-      "unit": "sestertii"
-    },
-    "isEquipped": false
+      "value": "<p><strong>Armour:</strong> 1D8 (body). <strong>Burden:</strong> Moderate. <strong>Fits other SIZ:</strong> within 40 points. <strong>Rounds to don:</strong> 4. <strong>Cost:</strong> 1000 sestertii.</p><p>Tunic of tightly interlocked metal rings</p><p>Moderate armour is comfortable for only a few hours; the wearer can hardly sleep, climb or swim while wearing it (the Keeper may set one or two penalty dice). Book p. 51.</p>",
+      "keeper": ""
+    }
   },
   "effects": [],
   "folder": null,
@@ -28,7 +17,30 @@
     "coc7-cthulhu-invictus": {
       "subType": "body",
       "burden": "Moderate",
-      "roundsToDon": 4
+      "roundsToDon": 4,
+      "legacy": {
+        "armor": "1D8",
+        "armorType": "body",
+        "localization": 0,
+        "cost": {
+          "value": 1000,
+          "unit": "sestertii"
+        },
+        "isEquipped": false,
+        "burden": "Moderate",
+        "fitsOtherSiz": "within 40 points",
+        "roundsToDon": 4
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.armor.chainmail",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

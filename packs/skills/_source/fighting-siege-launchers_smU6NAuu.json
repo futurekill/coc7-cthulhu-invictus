@@ -1,0 +1,53 @@
+{
+  "_id": "smU6NAuungDcDghT",
+  "_key": "!items!smU6NAuungDcDghT",
+  "name": "Fighting (Siege Launchers)",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+  "system": {
+    "description": {
+      "value": "<p>For ballista and catapult (book p. 53; Chapter Ten, p. 113). Base 00%. Starting legionaries/centurions only with the Keeper's permission.</p>",
+      "keeper": ""
+    },
+    "base": "0",
+    "skillName": "Siege Launchers",
+    "specialization": "Fighting",
+    "properties": {
+      "special": true,
+      "fighting": true,
+      "rarity": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.fighting-siege-launchers",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

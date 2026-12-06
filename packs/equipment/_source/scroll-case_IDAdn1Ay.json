@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Sturdy case for carrying papyrus rolls</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 10,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "10 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 2300,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 10,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.scroll-case",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

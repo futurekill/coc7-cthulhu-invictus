@@ -1,0 +1,95 @@
+{
+  "_id": "69XWm4d6osoPP5Ge",
+  "_key": "!journal!69XWm4d6osoPP5Ge",
+  "name": "Rules Reference",
+  "pages": [
+    {
+      "_id": "JeSVkuhZq1zBSe44",
+      "name": "Prices and Status",
+      "type": "text",
+      "text": {
+        "content": "<p>Every item is handmade, so prices are guides only. A listed price can vary by up to a quarter either way with craftsmanship, quality and how scarce the materials are (Invictus guide p. 39).</p><p>People buy to their station, and dressing above or below it invites gossip, scorn or worse. Base prices change with Status:</p><ul><li><strong>Status 0–30 (vagabond to poor):</strong> used or poor goods, half the base price.</li><li><strong>Status 31–50 (middle class):</strong> quality goods at about the base price.</li><li><strong>Status 51–79 (upper middle class):</strong> fine, ornate goods at about five times the base price.</li><li><strong>Status 80–99 (wealthy):</strong> master work, ten times the base price or more.</li><li><strong>Status 100 (super rich):</strong> the rarest work, at least a hundred times the base price.</li></ul><p>The equipment pack stores the base price. Where the book gives a range, the price shows the range, and services show their unit (per visit, per day and so on).</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!69XWm4d6osoPP5Ge.JeSVkuhZq1zBSe44"
+    },
+    {
+      "_id": "w82JIj36Iqzmoy9q",
+      "name": "Armour and Shields",
+      "type": "text",
+      "text": {
+        "content": "<p>Roll armour each time a blow lands and subtract it from the damage. Total armour is body armour plus helmet plus a wielded shield: for example chainmail, a medium helmet and a medium shield give 1D8+1D2+1D4 (Invictus guide pp. 50–53).</p><p><strong>Burden.</strong> Light armour can be worn for long periods, and the wearer can sleep, climb and swim in it with difficulty. Moderate armour is comfortable for only a few hours; the wearer can hardly sleep, climb or swim while wearing it (one or two penalty dice).</p><p><strong>Helmets</strong> add to body armour. A heavy helmet gives one penalty die on skill rolls that need sight, hearing or speech.</p><p><strong>Piecemeal armour.</strong> The Keeper sets its value; mostly metal pieces suggest 1D4+1, mostly padding and leather 1D2+1.</p><p><strong>Shield skills.</strong> Each shield type (Improvised 10%, Small, Medium, Large 15%) is its own Fighting (Shield) skill; an unfamiliar type uses its base score.</p><p><strong>Blocking.</strong> A shield-user can block with Fighting (Shield) instead of Dodge, and can block several attacks; every later attack on them that round gets one bonus die. This does not work against missiles. The shield's armour counts even if the block fails.</p><p><strong>Protecting others.</strong> Drilled soldiers with medium shields may cover the comrade next to them rather than guard themselves. A large shield (it covers chin to ankle) can block melee blows aimed at the wielder or at those standing beside them.</p><p><strong>Full defence.</strong> Declared at the start of the round: the user takes no other action and gets one bonus die on every Fighting (Shield) roll that round.</p><p><strong>Fighting back with a shield.</strong> On a draw the shield's armour still counts; if the attacker wins with a higher level of success, the blow gets past the shield and it gives no armour.</p><p><strong>Shield life.</strong> A blocked blow up to the shield's Absorb value does it no harm; any excess damages the shield's HP. At 0 HP the shield still stops that blow, then is useless until repaired: 20 minutes per HP, materials worth half its cost, and a successful Repair/Devise roll.</p><p><strong>Missiles.</strong> Behind a medium or large shield, a crouching user loses their next action; missile attacks on them get one penalty die (medium) or two (large).</p>",
+        "format": 1,
+        "markdown": ""
+      },
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!69XWm4d6osoPP5Ge.w82JIj36Iqzmoy9q"
+    }
+  ],
+  "folder": null,
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

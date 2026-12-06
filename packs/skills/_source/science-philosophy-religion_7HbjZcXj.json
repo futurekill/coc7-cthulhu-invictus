@@ -1,0 +1,52 @@
+{
+  "_id": "7HbjZcXjezoWu4Wt",
+  "_key": "!items!7HbjZcXjezoWu4Wt",
+  "name": "Science (Philosophy/Religion)",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/lorc/materials-science.svg",
+  "system": {
+    "description": {
+      "value": "<p>Detailed knowledge of one philosophy or religion (such as the Cult of the Emperors, Sol Invictus, Epicureanism or Stoicism): teachings, history, customs, taboos. Knowledge only, not belief; can be taken more than once (book p. 48).</p><p>Base 01%.</p>",
+      "keeper": ""
+    },
+    "base": "1",
+    "skillName": "Philosophy/Religion",
+    "specialization": "Science",
+    "properties": {
+      "special": true,
+      "push": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.science-philosophy-religion",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

@@ -5,70 +5,243 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/harpies.svg",
   "system": {
-    "description": {
-      "value": "<p>coos, whistles, and blood-chilling screams. No human has ever learned their language as they have never attempted to commu\u0002nicate with other species. </p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 60
+        "value": 60,
+        "formula": "3D6*5"
       },
       "con": {
-        "value": 80
+        "value": 80,
+        "formula": "(3D6+6)*5"
       },
       "siz": {
-        "value": 80
+        "value": 80,
+        "formula": "(3D6+6)*5"
       },
       "dex": {
-        "value": 60
-      },
-      "int": {
-        "value": 50
-      },
-      "pow": {
-        "value": 50
+        "value": 60,
+        "formula": "(3D6+2)*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "pow": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 16,
-        "max": 16
+        "max": 16,
+        "auto": false
       },
       "mp": {
         "value": 10,
-        "max": 10
+        "max": 10,
+        "auto": false
       },
       "mov": {
-        "value": "6"
+        "value": 6,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+1D4"
+        "value": "+1D4",
+        "auto": false
       },
       "build": {
-        "value": 1
+        "value": 1,
+        "auto": false
       },
-      "san": {
-        "loss": "1/1D6"
+      "armor": {
+        "notes": true,
+        "value": "2"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "1",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": [
+        {
+          "value": 16,
+          "type": "fly"
+        }
+      ]
+    },
+    "infos": {
+      "type": "Filthy Winged Fiends",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Summoned from the moons of Saturn by pre-human Atlantean wizards as assassins, messengers and scouts, they broke free long ago, and the spells that bound them are lost. They look like huge filthy vultures with taloned feet and the heads of women with greasy hair and jagged teeth; two to five swollen glands ooze a foul oil, smelling of rotting fruit, that they rub over themselves and that alchemists prize. Three to twelve nest high in filthy lairs of bones and bright trinkets. They hunt any warm-blooded prey, humans above all, and speak among themselves in chirps, hoots and screams no human has learned.</p><p><strong>Seize (Maneuver):</strong> Carries smaller opponents into the air, gaining 16 feet a round, and drops those who survive the first attack.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 84.</p><p><strong>Armour:</strong> 2 points of thick hide and filthy feathers.</p><p><strong>Claws or Wings:</strong> Claws, or buffets with the wings; they strike when prey is most exposed (crossing a gorge, climbing, asleep).</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "a3ER6gJ6LWA0A2vj",
+      "_key": "!actors.items!JxhWrKoZB2JX0NNR.a3ER6gJ6LWA0A2vj",
+      "name": "Fighting (Claws or Wings)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Claws or Wings",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-claws-or-wings",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "Mh9s1CMPkCb0QCAD",
+      "_key": "!actors.items!JxhWrKoZB2JX0NNR.Mh9s1CMPkCb0QCAD",
+      "name": "Claws or Wings",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Claws, or buffets with the wings; they strike when prey is most exposed (crossing a gorge, climbing, asleep).</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Claws or Wings)",
+            "id": "a3ER6gJ6LWA0A2vj"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.harpies-claws-or-wings",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "2 points of thick hide and filthy feathers.",
-      "attacks": [
-        "Fighting 50% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 84
     }
   },
   "prototypeToken": {

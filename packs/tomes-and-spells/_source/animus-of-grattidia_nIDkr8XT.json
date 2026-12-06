@@ -6,23 +6,44 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/book.svg",
   "system": {
     "description": {
-      "value": "<p><em>A book of potions, poisons, and instructions for revenge written by the Neapolitan sorceress Grattidia. Explicitly intended to help practitioners of dark arts mete justice against those who executed thousands of accused witches and Dionysians around 180 B.C. The book invokes Hermes Trismegistus (Nyogtha), includes incantations, recipes for charms and curses, and a detailed pharmacopeia of hazardous plants and their deadly effects. Horace immortalized Grattidia in his poetry, renaming her Canida. The Animus is dedicated to him.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Greek</td></tr>\n<tr><td><strong>Author</strong></td><td>Grattidia of Naples</td></tr>\n<tr><td><strong>Date</strong></td><td>35 B.C.</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>2/1D8</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+3/+6 percentiles</td></tr>\n<tr><td><strong>Occult</strong></td><td>+5 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>27</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>36</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Contact Hermes Trismegistus (Thoth)</li>\n<li>Create Curse Tablet</li>\n<li>Evil Eye</li>\n<li>Hex of the Aether (Breath of Pazuzu)</li>\n<li>Hunger of Limos (Wasting Curse)</li>\n<li>Touch of Pestis (Maggots)</li>\n</ul>",
-      "keeper": "<p><strong>Mythos Rating:</strong> 27</p>"
+      "value": "<p>A book of potions, poisons, and instructions for revenge written by the Neapolitan sorceress Grattidia. The tome’s explicit intention is to help practitioners of dark arts to mete justice against those who executed thousands of accused witches and Dionysians around 180 B.C. The book invokes Hermes Trismegistus (which is the name by which Grattidia worshipped Nyogtha), and includes incantations, recipes for charms and curses, and a pharmacopeia of hazardous plants and elements, along with detailed descriptions of the deaths they cause. Horace immortalized Grattidia in his poetry, renaming her Canida. He described her as a hag and mocked those who believe in superstitions. The Animus is dedicated to him.</p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Greek</td></tr>\n<tr><td><strong>Author</strong></td><td>Grattidia of Naples</td></tr>\n<tr><td><strong>Date</strong></td><td>35 B.C.</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>2/1D8</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+3/+6 percentiles</td></tr>\n<tr><td><strong>Occult</strong></td><td>+5 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>27</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>36</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Contact Hermes Trismegistus (Thoth)</li>\n<li>Create Curse Tablet</li>\n<li>Evil Eye</li>\n<li>Hex of the Aether (Breath of Pazuzu)</li>\n<li>Hunger of Limos (Wasting Curse)</li>\n<li>Touch of Pestis (Maggots)</li>\n</ul>",
+      "keeper": "<p><strong>Mythos Rating:</strong> 27</p><p><strong>Reading gains:</strong> Reading gains (Invictus guide p. 67): Potions: +5 percentiles. CoC7 applies these on the initial reading.</p>"
     },
     "language": "Greek",
     "author": "Grattidia of Naples",
     "date": "35 B.C.",
-    "sanpiLoss": "2/1D8",
     "mythosRating": 27,
-    "study": 36,
-    "spells": "Contact Hermes Trismegistus (Thoth), Create Curse Tablet, Evil Eye, Hex of the Aether (Breath of Pazuzu), Hunger of Limos (Wasting Curse), Touch of Pestis (Maggots)",
-    "mythosGain": {
-      "initial": "3",
-      "full": "6 percentiles"
+    "study": {
+      "necessary": 36,
+      "units": "CoC7.weeks"
     },
-    "properties": {
-      "mythosTome": true
-    }
+    "sanityLoss": "2/1D8",
+    "gains": {
+      "cthulhuMythos": {
+        "initial": 3,
+        "final": 6
+      },
+      "occult": 0,
+      "others": [
+        {
+          "name": "Art/Craft (Potions)",
+          "value": "5"
+        }
+      ]
+    },
+    "type": {
+      "mythos": true,
+      "occult": false,
+      "other": true
+    },
+    "itemKeys": [
+      "i.spell.contact-hermes-trismegistus-thoth",
+      "i.spell.create-curse-tablet",
+      "i.spell.evil-eye",
+      "i.spell.hex-of-the-aether-breath-of-pazuzu",
+      "i.spell.hunger-of-limos-wasting-curse",
+      "i.spell.touch-of-pestis-maggots"
+    ]
   },
   "effects": [],
   "folder": null,
@@ -31,7 +52,27 @@
     "coc7-cthulhu-invictus": {
       "category": "tome",
       "studyWeeks": 36,
-      "mythosRating": 27
+      "mythosRating": 27,
+      "legacy": {
+        "mythosGain": {
+          "initial": "3",
+          "full": "6 percentiles"
+        },
+        "properties": {
+          "mythosTome": true
+        },
+        "spells": "Contact Hermes Trismegistus (Thoth), Create Curse Tablet, Evil Eye, Hex of the Aether (Breath of Pazuzu), Hunger of Limos (Wasting Curse), Touch of Pestis (Maggots)"
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.book.animus-of-grattidia",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

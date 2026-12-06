@@ -6,26 +6,55 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.svg",
   "system": {
     "description": {
-      "value": "<p>Student and teacher dedicated to learning proper life; committed to specific philosophy like Stoicism, Epicureanism, or Skepticism.</p>",
+      "value": "<p>Student and teacher dedicated to learning proper life; committed to specific philosophy like Stoicism, Epicureanism, or Skepticism.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Advocates/Jurisconsults, patricians, Scholars, teachers, writers, vigilis, any students of their discipline</p><p><strong>Occupation Skills (book p. 34):</strong> Charm; Insight; Library Use; Natural World; Oratory/Rhetoric; Persuade; Read/Write Language; Science (Philosophy/Religion)</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 10,
       "max": 50
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Advocates/Jurisconsults, patricians, Scholars, teachers, writers, vigilis, any students of their discipline"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.charm",
+      "i.skill.insight",
+      "i.skill.library-use",
+      "i.skill.natural-world",
+      "i.skill.oratory-rhetoric",
+      "i.skill.persuade",
+      "i.skill.read-write-language",
+      "i.skill.science-philosophy-religion"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Advocates/Jurisconsults, patricians, Scholars, teachers, writers, vigilis, any students of their discipline"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.philosopher",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

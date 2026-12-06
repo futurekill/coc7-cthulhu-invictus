@@ -5,74 +5,458 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/the-furies.svg",
   "system": {
-    "description": {
-      "value": "<p>unaffected by liquids, which vaporize before reaching them. A fury standing in the rain or immersed in water appears to be a cloud or bubble of steam </p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 65
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "con": {
-        "value": 70
+        "value": 70,
+        "formula": "4D6*5"
       },
       "siz": {
-        "value": 50
+        "value": 50,
+        "formula": "3D6*5"
       },
       "dex": {
-        "value": 65
-      },
-      "int": {
-        "value": 65
-      },
-      "pow": {
-        "value": 50
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "pow": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 12,
-        "max": 12
+        "max": 12,
+        "auto": false
       },
       "mp": {
         "value": 10,
-        "max": 10
+        "max": 10,
+        "auto": false
       },
       "mov": {
-        "value": "9"
+        "value": 9,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+0"
+        "value": "0",
+        "auto": false
       },
       "build": {
-        "value": 0
+        "value": 0,
+        "auto": false
       },
-      "san": {
-        "loss": "1/1D8"
+      "armor": {
+        "notes": true,
+        "value": null
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "1",
+        "checkFailled": "1D8"
+      },
+      "attacksPerRound": "2 per Fury",
+      "movement": []
+    },
+    "infos": {
+      "type": "Personification of Fiery Vengeance",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Always a pair, formed from cinder and ash when a caster stands in glowing coals and burns a lock of the target's hair; they hunt only a person by whom the caster feels truly wronged, else the spell fails. They look like two naked women burnt black, glowing veins showing through cracked flesh and shedding ash as they move, with white-hot eyes. They walk calmly after their prey, sprint once within 90 yards, and beat the victim to a smoking husk.</p><p><strong>Invisible:</strong> Seen only by the caster and the victim; others attack them with one penalty die. They still leave footprints and give off heat. Liquids vaporise before touching them; in rain or water they look like a steam cloud of vaguely human shape.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 82.</p><p><strong>Attacks per round:</strong> 2 per Fury.</p><p><strong>Armour:</strong> None, but non-magical weapons do half damage.</p><p><strong>Sanity loss:</strong> 1/1D6 to witness the furies' victim consumed by fire.</p><p><strong>Flaming Hands:</strong> Hard success: the victim also burns for Severe damage (1D10). Extreme success: engulfed in flames for Deadly damage (2D10).</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "SRvpK8VBOWEefbnH",
+      "_key": "!actors.items!zAUguBuQqx9jR7Ee.SRvpK8VBOWEefbnH",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "JRueUqP6qYejpRhZ",
+      "_key": "!actors.items!zAUguBuQqx9jR7Ee.JRueUqP6qYejpRhZ",
+      "name": "Climb",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/mountain-road.svg",
+      "system": {
+        "skillName": "Climb",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "65",
+        "adjustments": {
+          "base": 65,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.climb",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "nvlqAwKTCvZG7Xlw",
+      "_key": "!actors.items!zAUguBuQqx9jR7Ee.nvlqAwKTCvZG7Xlw",
+      "name": "Jump",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/jump-across.svg",
+      "system": {
+        "skillName": "Jump",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.jump",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "ddNOl2B6RSYmsNy5",
+      "_key": "!actors.items!zAUguBuQqx9jR7Ee.ddNOl2B6RSYmsNy5",
+      "name": "Track",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/deer-track.svg",
+      "system": {
+        "skillName": "Track",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "90",
+        "adjustments": {
+          "base": 90,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.track",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "HV70Q5erSLIYiz8I",
+      "_key": "!actors.items!zAUguBuQqx9jR7Ee.HV70Q5erSLIYiz8I",
+      "name": "Fighting (Flaming Hands)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Flaming Hands",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-flaming-hands",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "Sexae0VfIC6uo4Zo",
+      "_key": "!actors.items!zAUguBuQqx9jR7Ee.Sexae0VfIC6uo4Zo",
+      "name": "Flaming Hands",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Hard success: the victim also burns for Severe damage (1D10). Extreme success: engulfed in flames for Deadly damage (2D10).</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Flaming Hands)",
+            "id": "HV70Q5erSLIYiz8I"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.the-furies-flaming-hands",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "None, but attacks from non\u0002magical weapons do half damage.",
-      "attacks": [
-        "Fighting 45% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": [
-        "Climb 65%",
-        "Jump 60%",
-        "Track 90%."
-      ]
+      "bookPage": 82
     }
   },
   "prototypeToken": {

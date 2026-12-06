@@ -1,0 +1,198 @@
+{
+  "_id": "RbOVuKvCbeiFkXBA",
+  "_key": "!items!RbOVuKvCbeiFkXBA",
+  "name": "Cthulhu Invictus",
+  "type": "setup",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": {
+      "value": "<p>Character creation for <em>Cthulhu Invictus</em> (7th Edition Guide, Chapters 2 and 4): the p. 43 skill list, standard 7th Edition characteristic rolls, and money in sestertii from the Status table (pp. 15–17). Status / Infamy takes the place of Credit Rating.</p><p>Status 01–09 (Vagabond): starting coinage is 1D6 sestertii. Roll once at creation and note the result in Assets details; CoC7 shows 0 cash for this row. Status 0 uses the Vagabond row (the book table starts at 01).</p>",
+      "keeper": ""
+    },
+    "characteristics": {
+      "points": {
+        "enabled": false,
+        "value": 460
+      },
+      "rolls": {
+        "enabled": true,
+        "str": "(3D6)*5",
+        "con": "(3D6)*5",
+        "siz": "(2D6+6)*5",
+        "dex": "(3D6)*5",
+        "app": "(3D6)*5",
+        "int": "(2D6+6)*5",
+        "pow": "(3D6)*5",
+        "edu": "(2D6+6)*5",
+        "luck": "(3D6)*5"
+      }
+    },
+    "monetary": {
+      "format": "integerRight",
+      "symbol": "sestertii",
+      "values": [
+        {
+          "name": "Vagabond",
+          "min": null,
+          "max": 9,
+          "cashType": "value",
+          "cashValue": 0,
+          "assetsType": "value",
+          "assetsValue": 0,
+          "spendingType": "value",
+          "spendingValue": 2
+        },
+        {
+          "name": "Poor",
+          "min": 10,
+          "max": 30,
+          "cashType": "multiplier",
+          "cashValue": 1,
+          "assetsType": "multiplier",
+          "assetsValue": 10,
+          "spendingType": "value",
+          "spendingValue": 25
+        },
+        {
+          "name": "Lower Middle Class",
+          "min": 31,
+          "max": 50,
+          "cashType": "multiplier",
+          "cashValue": 2,
+          "assetsType": "multiplier",
+          "assetsValue": 30,
+          "spendingType": "value",
+          "spendingValue": 70
+        },
+        {
+          "name": "Upper Middle Class",
+          "min": 51,
+          "max": 79,
+          "cashType": "multiplier",
+          "cashValue": 10,
+          "assetsType": "multiplier",
+          "assetsValue": 500,
+          "spendingType": "value",
+          "spendingValue": 700
+        },
+        {
+          "name": "Rich",
+          "min": 80,
+          "max": 99,
+          "cashType": "multiplier",
+          "cashValue": 100,
+          "assetsType": "multiplier",
+          "assetsValue": 50000,
+          "spendingType": "value",
+          "spendingValue": 3500
+        },
+        {
+          "name": "Super Rich",
+          "min": 100,
+          "max": null,
+          "cashType": "multiplier",
+          "cashValue": 10000,
+          "assetsType": "multiplier",
+          "assetsValue": 50000000,
+          "spendingType": "value",
+          "spendingValue": 1000000
+        }
+      ]
+    },
+    "enableCharacterisitics": true,
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.animal-handling",
+      "i.skill.appraise",
+      "i.skill.art-craft-any",
+      "i.skill.charm",
+      "i.skill.climb",
+      "i.skill.cthulhu-mythos",
+      "i.skill.dodge",
+      "i.skill.drive-teamster",
+      "i.skill.empire",
+      "i.skill.fast-talk",
+      "i.skill.fighting-brawl",
+      "i.skill.fighting-axe",
+      "i.skill.fighting-spear",
+      "i.skill.fighting-staff",
+      "i.skill.fighting-sword",
+      "i.skill.fighting-whip",
+      "i.skill.first-aid",
+      "i.skill.insight",
+      "i.skill.intimidate",
+      "i.skill.jump",
+      "i.skill.language-any",
+      "i.skill.language-own",
+      "i.skill.library-use",
+      "i.skill.listen",
+      "i.skill.medicine",
+      "i.skill.natural-world",
+      "i.skill.navigate",
+      "i.skill.occult",
+      "i.skill.oratory-rhetoric",
+      "i.skill.other-kingdoms-any",
+      "i.skill.persuade",
+      "i.skill.pilot-boat",
+      "i.skill.ranged-weapons-bow",
+      "i.skill.ranged-weapons-crossbow",
+      "i.skill.ranged-weapons-net",
+      "i.skill.ranged-weapons-sling",
+      "i.skill.read-write-language",
+      "i.skill.repair-devise",
+      "i.skill.ride",
+      "i.skill.science-any",
+      "i.skill.sleight-of-hand",
+      "i.skill.fighting-shield-improvised",
+      "i.skill.fighting-shield-small",
+      "i.skill.fighting-shield-medium",
+      "i.skill.fighting-shield-large",
+      "i.skill.spot-hidden",
+      "i.skill.credit-rating",
+      "i.skill.stealth",
+      "i.skill.swim",
+      "i.skill.throw",
+      "i.skill.track"
+    ],
+    "bioSections": [
+      "Personal Description",
+      "Ideology/Beliefs",
+      "Significant People",
+      "Meaningful Locations",
+      "Treasured Possessions",
+      "Traits"
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.setup.invictus",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

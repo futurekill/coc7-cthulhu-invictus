@@ -6,17 +6,14 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/skills/empire.svg",
   "system": {
     "description": {
-      "value": "<p>Understanding of Roman imperial politics, history, and structure. Roman citizens know 25%, non-citizens 15%, foreigners 1%.</p>",
+      "value": "<p>Basic knowledge of the empire: its geography, cultures, laws, government, history, religions and mythology; where to get a permit and who to bribe (book p. 44).</p><p>Base: 25% if the investigator grew up in a city, 15% if rural, 0% if from outside the Empire. The skill item uses the city value; set the rural or foreign value on the sheet.</p>",
       "keeper": ""
     },
-    "base": 25,
-    "value": null,
+    "base": "25",
     "skillName": "Empire",
     "specialization": "",
     "properties": {
       "special": false,
-      "rpilobit": false,
-      "combat": false,
       "push": true
     }
   },
@@ -24,7 +21,23 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-new",
-      "replacesCoC7Skill": ""
+      "replacesCoC7Skill": "",
+      "legacy": {
+        "properties": {
+          "rpilobit": false,
+          "combat": false
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.empire",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

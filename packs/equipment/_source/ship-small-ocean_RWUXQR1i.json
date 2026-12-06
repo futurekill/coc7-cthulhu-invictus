@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Small sailing ship sturdy enough for open ocean</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 8000,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "8000 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 7700,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 8000,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.ship-small-ocean",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

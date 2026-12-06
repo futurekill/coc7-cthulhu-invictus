@@ -6,11 +6,8 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/artifact.svg",
   "system": {
     "description": {
-      "value": "<p><em>Red-glazed ceramic lamp that burns continuously without requiring oil or wicks, producing steady orange flame. Appears unadorned but closer inspection reveals: (1) symbols incised around wick hole identifiable as binding ritual via Cthulhu Mythos roll; (2) dots and lines inscribed on underside identifiable as star chart via Astronomy or INT roll, with central point being Os Piscis Meridiani (Hastorang to Persian magi). While sturdy, 30 points of damage breaks the lamp and releases the bound Fire Vampire inside. Such creatures are seldom grateful for their release.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Magical Item</td></tr>\n<tr><td><strong>Used By</strong></td><td>Anyone</td></tr>\n<tr><td><strong>Effect</strong></td><td>Burns continuously without oil or wicks; contains bound Fire Vampire; breaking lamp releases the trapped creature</td></tr>\n</table>",
+      "value": "<p>A Hastorang lamp burns continuously without requiring oil or wicks, producing a steady, orange flame. Made from red-glazed ceramic, these lamps appear unadorned at first glance, but closer inspection reveals two inscriptions. The first is a series of symbols incised into the clay surrounding the wick hole of the lamp, which a Cthulhu Mythos roll can identify as a binding ritual. The second, a series of dots and lines, is inscribed into the underside of the lamp. With an Astronomy or INT roll, this can be interpreted as a star chart, with the central point being identifiable as the star Roman scholars refer to as Os Piscis Meridiani, the “Mouth of the Southern Fish.” This star was known as Hastorang to the Persian magi who first created these lamps.</p><p>While sturdy, these lamps can be broken (30 points of damage dealt to the lamp is sufficient to break it), which has the unfortunate side effect of breaking the binding spell, releasing the Fire Vampire trapped within. Such creatures are seldom grateful for their release.</p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Magical Item</td></tr>\n<tr><td><strong>Used By</strong></td><td>Anyone</td></tr>\n<tr><td><strong>Effect</strong></td><td>Burns continuously without oil or wicks; contains bound Fire Vampire; breaking lamp releases the trapped creature</td></tr>\n</table>",
       "keeper": "<p><strong>Effect:</strong> Burns continuously without oil or wicks; contains bound Fire Vampire; breaking lamp releases the trapped creature</p>"
-    },
-    "properties": {
-      "special": true
     }
   },
   "effects": [],
@@ -19,7 +16,22 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "category": "artifact",
-      "artifactType": "Magical Item"
+      "artifactType": "Magical Item",
+      "legacy": {
+        "properties": {
+          "special": true
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.hastorang-lamp",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

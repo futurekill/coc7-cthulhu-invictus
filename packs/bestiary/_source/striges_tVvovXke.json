@@ -5,70 +5,243 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/striges.svg",
   "system": {
-    "description": {
-      "value": "<p>formidable opponents, for their alien metallic feathers grant them immunity to non-magical attacks. These feathers are greatly prized by alchemists, w</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 45
+        "value": 45,
+        "formula": "(2D6+2)*5"
       },
       "con": {
-        "value": 70
+        "value": 70,
+        "formula": "4D6*5"
       },
       "siz": {
-        "value": 40
+        "value": 40,
+        "formula": "(2D6+1)*5"
       },
       "dex": {
-        "value": 70
-      },
-      "int": {
-        "value": 55
-      },
-      "pow": {
-        "value": 65
+        "value": 70,
+        "formula": "4D6*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 55,
+        "formula": "(3D6+1)*5"
+      },
+      "pow": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 11,
-        "max": 11
+        "max": 11,
+        "auto": false
       },
       "mp": {
         "value": 13,
-        "max": 13
+        "max": 13,
+        "auto": false
       },
       "mov": {
-        "value": "3"
+        "value": 3,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+0"
+        "value": "0",
+        "auto": false
       },
       "build": {
-        "value": 0
+        "value": 0,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D4"
+      "armor": {
+        "notes": true,
+        "value": "0"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D4"
+      },
+      "attacksPerRound": "1",
+      "movement": [
+        {
+          "value": 12,
+          "type": "fly"
+        }
+      ]
+    },
+    "infos": {
+      "type": "Alien Avian Horrors",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Owl-like hunters from Mars, brought by the Martian Aihai as messengers and hunting birds; some escaped about three thousand years ago. Up close they show pupil-less olive eyes, metallic feathers, a second smaller pair of wings and a short tail that makes them very agile. Nocturnal, they lair in caves, hollows and ruins and hunt in flocks of 1D6+2, preferring humans; a flock strips a body in under an hour, and long exposure to their howling can drive people mad. Offerings of pork pacify them, Arbutus laurels repel them, and alchemists prize their feathers for love potions.</p><p><strong>Terrifying Howl:</strong> Hearing a strix howl costs 0/1D2 Sanity.</p><p><strong>Alien Feathers:</strong> Immune to non-magical attacks (Arbutus wood excepted).</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 95.</p><p><strong>Armour:</strong> None, but immune to non-magical attacks except an uncured staff or club of Arbutus wood.</p><p><strong>Sanity loss:</strong> 0/1D2 to hear a strix howl.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "z5tIeZT3USjYZTgf",
+      "_key": "!actors.items!tVvovXkeGOhHGm5X.z5tIeZT3USjYZTgf",
+      "name": "Fighting (Bite or Talons)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Bite or Talons",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-bite-or-talons",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "2Cxzc4ogS5Ep1Ciu",
+      "_key": "!actors.items!tVvovXkeGOhHGm5X.2Cxzc4ogS5Ep1Ciu",
+      "name": "Bite or Talons",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Bite or Talons)",
+            "id": "z5tIeZT3USjYZTgf"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": false
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.striges-bite-or-talons",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "None, but striges are immune to non\u0002magical attacks unless attacked with an",
-      "attacks": [
-        "Bite or Talons\nFighting 45% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 95
     }
   },
   "prototypeToken": {

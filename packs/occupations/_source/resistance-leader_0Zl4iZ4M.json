@@ -6,26 +6,84 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/civic.svg",
   "system": {
     "description": {
-      "value": "<p>Dream of throwing off empire&#x27;s oppression and leading people to freedom; bandit chieftain or political leader working in secret.</p>",
+      "value": "<p>Dream of throwing off empire&#x27;s oppression and leading people to freedom; bandit chieftain or political leader working in secret.</p><p><strong>Skill Points:</strong> EDU x 2 + (STR x 2 or POW x 2)</p><p><strong>Suggested Contacts:</strong> Barbarians, criminals, bards, druids, skops</p><p><strong>Occupation Skills (book p. 35):</strong> Charm; Empire; Fighting (Brawling); Insight; Listen; Sleight of Hand; Stealth; +1 weapon skill</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 1,
       "max": 35
     },
-    "occupationSkillPoints": "EDU x 2 + (STR x 2 or POW x 2)",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Barbarians, criminals, bards, druids, skops"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "str": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": true
+      },
+      "pow": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": true
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [
+      {
+        "options": 1,
+        "itemDocuments": [],
+        "itemKeys": [
+          "i.skill.fighting-axe",
+          "i.skill.fighting-spear",
+          "i.skill.fighting-staff",
+          "i.skill.fighting-sword",
+          "i.skill.fighting-whip",
+          "i.skill.ranged-weapons-bow",
+          "i.skill.ranged-weapons-crossbow",
+          "i.skill.ranged-weapons-net",
+          "i.skill.ranged-weapons-sling",
+          "i.skill.fighting-shield-improvised",
+          "i.skill.fighting-shield-small",
+          "i.skill.fighting-shield-medium",
+          "i.skill.fighting-shield-large"
+        ]
+      }
+    ],
+    "itemKeys": [
+      "i.skill.charm",
+      "i.skill.empire",
+      "i.skill.fighting-brawl",
+      "i.skill.insight",
+      "i.skill.listen",
+      "i.skill.sleight-of-hand",
+      "i.skill.stealth"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": true,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + (STR x 2 or POW x 2)",
+        "contacts": {
+          "value": "Barbarians, criminals, bards, druids, skops"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.resistance-leader",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

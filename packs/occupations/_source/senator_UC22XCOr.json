@@ -6,26 +6,56 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/noble.svg",
   "system": {
     "description": {
-      "value": "<p>Elite one of empire&#x27;s ruling body, speaking for people; may be incorruptible or corrupt selling favor to highest bidder.</p>",
+      "value": "<p>Elite one of empire&#x27;s ruling body, speaking for people; may be incorruptible or corrupt selling favor to highest bidder.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Wealthy constituents, patricians, publicans, lictors</p><p><strong>Occupation Skills (book p. 36):</strong> Empire; Fast Talk; Library Use; Oratory/Rhetoric; Other Kingdom; Other Language; Persuade; Read/Write Language; Status</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 40,
       "max": 70
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Wealthy constituents, patricians, publicans, lictors"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.empire",
+      "i.skill.fast-talk",
+      "i.skill.library-use",
+      "i.skill.oratory-rhetoric",
+      "i.skill.other-kingdoms-any",
+      "i.skill.language-any",
+      "i.skill.persuade",
+      "i.skill.read-write-language",
+      "i.skill.credit-rating"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Wealthy constituents, patricians, publicans, lictors"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.senator",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

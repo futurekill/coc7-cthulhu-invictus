@@ -5,70 +5,377 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/nemesis.svg",
   "system": {
-    "description": {
-      "value": "<p>mortal followers of Nemesis whose consciousness journeyed to the Dreamlands after their death in the Waking World. Divine Judgment: Nemesis can always</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 240
+        "value": 240,
+        "formula": ""
       },
       "con": {
-        "value": 150
+        "value": 150,
+        "formula": ""
       },
       "siz": {
-        "value": 70
+        "value": 70,
+        "formula": ""
       },
       "dex": {
-        "value": 180
-      },
-      "int": {
-        "value": 150
-      },
-      "pow": {
-        "value": 180
+        "value": 180,
+        "formula": ""
       },
       "app": {
-        "value": 99
+        "value": 99,
+        "formula": ""
+      },
+      "int": {
+        "value": 150,
+        "formula": ""
+      },
+      "pow": {
+        "value": 180,
+        "formula": ""
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 22,
-        "max": 22
+        "max": 22,
+        "auto": false
       },
       "mp": {
         "value": 36,
-        "max": 36
+        "max": 36,
+        "auto": false
       },
       "mov": {
-        "value": "18"
+        "value": 18,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+3D6"
+        "value": "+3D6",
+        "auto": false
       },
       "build": {
-        "value": 4
+        "value": 4,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D4"
+      "armor": {
+        "notes": true,
+        "value": "4"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D4"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Goddess of Divine Retribution",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Called Nemesis by the Greeks and Invidia by the Romans, she dwells in the Dreamlands but is worshipped in the Waking World: a handsome woman with great wings that change colour with her mood (usually black), always armed with a long double-edged blade, often with whip, dagger and scales. She flies, or rides a chariot drawn by two griffons, a gift from the Lomarians. Cold and calculating, terrible when roused, she deals with injustice, retribution and undeserved fortune, and is patron of gladiators, especially bestiarii. Chosen devotees are trained in their sleep at the Ludus Invidia in the Dreamlands to become the Hands of Vengeance: Fighting (Brawl) and one weapon 80%+, Stealth 80%+, Insight 90%, and 1-3 spells; they hunt her targets, usually alone.</p><p><strong>Divine Judgment:</strong> Always sees the truth of a situation; cannot be lied to or deceived.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 92.</p><p><strong>Armour:</strong> 4 points of lightning-fast evasion. In combat she glows with fury and heals 2 HP a round.</p><p><strong>Spells:</strong> Any desired by the Keeper.</p><p><strong>Sanity loss:</strong> For seeing Nemesis/Invidia.</p><p><strong>Flame of Vengeance:</strong> Her flaming black long-hilted sword, used one- or two-handed.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "qQU9Ed41G93anlPt",
+      "_key": "!actors.items!uhaFVBliyIToGJ1Q.qQU9Ed41G93anlPt",
+      "name": "Fighting (Unarmed)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Unarmed",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "100",
+        "adjustments": {
+          "base": 100,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-unarmed",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "KHGbXMBpGApnWxyD",
+      "_key": "!actors.items!uhaFVBliyIToGJ1Q.KHGbXMBpGApnWxyD",
+      "name": "Unarmed",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Unarmed)",
+            "id": "qQU9Ed41G93anlPt"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D3"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.nemesis-unarmed",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "Jr6YQ2fQN3JSBsLl",
+      "_key": "!actors.items!uhaFVBliyIToGJ1Q.Jr6YQ2fQN3JSBsLl",
+      "name": "Fighting (Flame of Vengeance)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Flame of Vengeance",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "100",
+        "adjustments": {
+          "base": 100,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-flame-of-vengeance",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "VLCQMaeNsYxaGU2w",
+      "_key": "!actors.items!uhaFVBliyIToGJ1Q.VLCQMaeNsYxaGU2w",
+      "name": "Flame of Vengeance",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Her flaming black long-hilted sword, used one- or two-handed.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Flame of Vengeance)",
+            "id": "Jr6YQ2fQN3JSBsLl"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D10"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.nemesis-flame-of-vengeance",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "4 points of lightning fast evasion. Also,",
-      "attacks": [
-        "Fighting 100% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 92
     }
   },
   "prototypeToken": {

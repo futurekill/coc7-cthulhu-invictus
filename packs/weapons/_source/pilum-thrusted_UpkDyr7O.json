@@ -6,14 +6,12 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/pilum-thrusted.svg",
   "system": {
     "description": {
-      "value": "<p>Heavy weighted throwing spear that bends</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "value": "<p>Heavy weighted throwing spear that bends</p><p>Book p. 54: 1D6, 1 hand, Long, parry Yes (20 HP), 45 sestertii.</p>",
+      "keeper": ""
     },
     "skill": {
       "main": {
-        "name": "Fighting: Spear",
+        "name": "i.skill.fighting-spear",
         "id": ""
       },
       "alternativ": {
@@ -23,44 +21,38 @@
     },
     "range": {
       "normal": {
-        "value": 15,
-        "units": "",
-        "damage": "1D8+1+DB"
+        "value": "0",
+        "damage": "1D6"
       },
       "long": {
-        "value": 30,
-        "units": "",
-        "damage": "1D8+1+DB"
+        "value": "0",
+        "damage": ""
       },
       "extreme": {
-        "value": 0,
-        "units": "",
+        "value": "0",
         "damage": ""
       }
     },
-    "damage": "1D8+1+DB",
     "properties": {
-      "melee": true,
       "rngd": false,
-      "thrown": true,
+      "thrown": false,
       "impl": true,
       "rare": false,
       "ahdb": false,
-      "addb": true
+      "addb": false
     },
-    "usesPerRound": 1,
-    "hands": 1,
-    "cost": {
-      "value": 45,
-      "unit": "sestertii"
+    "usesPerRound": {
+      "normal": "1",
+      "max": null,
+      "burst": null
     },
-    "isEquipped": false,
-    "wpnType": "",
     "bullets": null,
     "ammo": 0,
     "malfunction": null,
     "blastRadius": null,
-    "price": {}
+    "price": {
+      "invictus": "45 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
@@ -69,7 +61,25 @@
     "coc7-cthulhu-invictus": {
       "length": "Long",
       "specialNotes": "Heavy weighted throwing spear that bends",
-      "parry": "Yes (20 HP)"
+      "parry": "Yes (20 HP)",
+      "legacy": {
+        "hands": 1,
+        "cost": {
+          "value": 45,
+          "unit": "sestertii"
+        },
+        "isEquipped": false
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.weapon.pilum-thrusted",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

@@ -1,0 +1,51 @@
+{
+  "_id": "3cCjE8xolZOTOhyA",
+  "_key": "!items!3cCjE8xolZOTOhyA",
+  "name": "Persuade",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/lorc/conversation.svg",
+  "system": {
+    "description": {
+      "value": "<p>See the Call of Cthulhu - 7th Ed Core Rulebook</p><p><strong>Cthulhu Invictus:</strong> base 15% (p. 43; core 10%).</p><p>In Cthulhu Invictus, Charm, Fast Talk, Intimidate and Persuade are opposed by Insight, not Psychology (book p. 43).</p>",
+      "keeper": ""
+    },
+    "base": "15",
+    "properties": {
+      "push": true
+    },
+    "skillName": "Persuade",
+    "specialization": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "coc7-invictus-era-copy"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.persuade",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

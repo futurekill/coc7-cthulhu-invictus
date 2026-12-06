@@ -6,26 +6,55 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/scholarly.svg",
   "system": {
     "description": {
-      "value": "<p>Follow Greek and Babylonian teachings treating illnesses and injuries with salves, tonics, ointments, and diets; save lives without cutting.</p>",
+      "value": "<p>Follow Greek and Babylonian teachings treating illnesses and injuries with salves, tonics, ointments, and diets; save lives without cutting.</p><p><strong>Skill Points:</strong> EDU x 4</p><p><strong>Suggested Contacts:</strong> Anyone who needs medical attention, apothecaries</p><p><strong>Occupation Skills (book p. 35):</strong> Art/Craft (Potions); Fighting (Knife); First Aid; Insight; Library Use; Medicine; Natural World; Occult</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 31,
       "max": 60
     },
-    "occupationSkillPoints": "EDU x 4",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Anyone who needs medical attention, apothecaries"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 4,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.art-craft-potions",
+      "i.skill.fighting-brawl",
+      "i.skill.first-aid",
+      "i.skill.insight",
+      "i.skill.library-use",
+      "i.skill.medicine",
+      "i.skill.natural-world",
+      "i.skill.occult"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 4",
+        "contacts": {
+          "value": "Anyone who needs medical attention, apothecaries"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.physician",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

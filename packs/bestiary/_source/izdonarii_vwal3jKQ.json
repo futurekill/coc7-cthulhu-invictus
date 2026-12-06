@@ -5,73 +5,458 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/izdonarii.svg",
   "system": {
-    "description": {
-      "value": "<p>while sorcerers and priests/priestesses know on average 8\u201314 (1D8+6) spells. Izdonarii favor spells that kill opponents horribly, cloud the mind of se</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 70
+        "value": 70,
+        "formula": "4D6*5"
       },
       "con": {
-        "value": 80
+        "value": 80,
+        "formula": "(3D6+6)*5"
       },
       "siz": {
-        "value": 70
+        "value": 70,
+        "formula": "4D6*5"
       },
       "dex": {
-        "value": 65
-      },
-      "int": {
-        "value": 80
-      },
-      "pow": {
-        "value": 110
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "app": {
-        "value": 50
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "int": {
+        "value": 80,
+        "formula": "(3D6+6)*5"
+      },
+      "pow": {
+        "value": 110,
+        "formula": "(4D6+8)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 15,
-        "max": 15
+        "max": 15,
+        "auto": false
       },
       "mp": {
         "value": 22,
-        "max": 22
+        "max": 22,
+        "auto": false
       },
       "mov": {
-        "value": "8"
+        "value": 8,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+1D4"
+        "value": "+1D4",
+        "auto": false
       },
       "build": {
-        "value": 1
+        "value": 1,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D6"
+      "armor": {
+        "notes": true,
+        "value": "0"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1 (2 with four arms)",
+      "movement": []
+    },
+    "infos": {
+      "type": "The Forsaken",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Descendants of the Lomarians left behind when Lomar withdrew into the Dreamlands: a warrior caste mixed with Gnoph-keh blood who named themselves the Foresaken. They built a cruel, decadent empire of cities, magic schools and arenas, bred humans into slave races, and fell within a thousand years. Perhaps two thousand survive in the Empire, each a strong sorcerer by human standards, passing as human (a natural form with fine fur, cat-like ears, one curved horn and scars where a second pair of arms was cut off at birth; the change back to human form takes about four hours). An elixir makes them immortal but sterile, so they dwindle; many seek power as governors, senators or in the Praetorian Guard, and imprison dissenters in breeding pens. They rarely go unescorted, and 65% carry a magical weapon, item or artifact.</p><p><strong>Spells:</strong> See spells.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 87.</p><p><strong>Attacks per round:</strong> 2 for the rare Izdonarii that keep all four arms.</p><p><strong>Armour:</strong> None listed.</p><p><strong>Spells:</strong> Regular Izdonarii know 1D6+4 (5-10) spells; sorcerers and priests 1D8+6 (book: 8-14). They favour spells that kill horribly, cloud minds or alter their own bodies.</p><p><strong>Sanity loss:</strong> For seeing an Izdonar in its natural state.</p><p><strong>Claws or Horn:</strong> +2 damage if the claws are extended (natural form). In human form, the usual unarmed attacks; any weapon they carry.</p><p><strong>Printed values:</strong> Sorcerer spell count is printed \"8-14 (1D8+6)\"; 1D8+6 gives 7-14.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "1OjrMdu5zPIU0Ve5",
+      "_key": "!actors.items!vwal3jKQzejVObfV.1OjrMdu5zPIU0Ve5",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "32",
+        "adjustments": {
+          "base": 32,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "KAH8MpNcC3SCJaDT",
+      "_key": "!actors.items!vwal3jKQzejVObfV.KAH8MpNcC3SCJaDT",
+      "name": "Science (Biology)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dna2.svg",
+      "system": {
+        "skillName": "Biology",
+        "specialization": "Science",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.science-biology",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "EaEryi2KHAnryjrs",
+      "_key": "!actors.items!vwal3jKQzejVObfV.EaEryi2KHAnryjrs",
+      "name": "Science (Chemistry)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/chemical-drop.svg",
+      "system": {
+        "skillName": "Chemistry",
+        "specialization": "Science",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.science-chemistry",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "Xh4OlkmtWqkK1ZgK",
+      "_key": "!actors.items!vwal3jKQzejVObfV.Xh4OlkmtWqkK1ZgK",
+      "name": "Spot Hidden",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/magnifying-glass.svg",
+      "system": {
+        "skillName": "Spot Hidden",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.spot-hidden",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "kkFyv6tlRbGjRz22",
+      "_key": "!actors.items!vwal3jKQzejVObfV.kkFyv6tlRbGjRz22",
+      "name": "Fighting (Claws or Horn)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Claws or Horn",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-claws-or-horn",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "4KZcqwyuHwGDo11h",
+      "_key": "!actors.items!vwal3jKQzejVObfV.4KZcqwyuHwGDo11h",
+      "name": "Claws or Horn",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>+2 damage if the claws are extended (natural form). In human form, the usual unarmed attacks; any weapon they carry.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Claws or Horn)",
+            "id": "kkFyv6tlRbGjRz22"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D3"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 105000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.izdonarii-claws-or-horn",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "None",
-      "attacks": [
-        "Fighting 50% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": [
-        "Sciences: (Biology) 60%",
-        "(Chemistry)"
-      ]
+      "bookPage": 87
     }
   },
   "prototypeToken": {

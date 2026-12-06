@@ -6,26 +6,69 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/religious.svg",
   "system": {
     "description": {
-      "value": "<p>Serve divine powers in grand temples or small shrines; serve Roman pantheon, Emperor worship, or absorbed foreign faiths.</p>",
+      "value": "<p>Serve divine powers in grand temples or small shrines; serve Roman pantheon, Emperor worship, or absorbed foreign faiths.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Scholars, the faithful, public officials</p><p><strong>Occupation Skills (book p. 35):</strong> Empire; Fast Talk; Natural World; Occult; Oratory/Rhetoric; Persuade; Read/Write Language; Science (Augury or Astrology); Status</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 30,
       "max": 60
     },
-    "occupationSkillPoints": "EDU x 2 + POW x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Scholars, the faithful, public officials"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "pow": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [
+      {
+        "options": 1,
+        "itemDocuments": [],
+        "itemKeys": [
+          "i.skill.science-augury",
+          "i.skill.science-astrology"
+        ]
+      }
+    ],
+    "itemKeys": [
+      "i.skill.empire",
+      "i.skill.fast-talk",
+      "i.skill.natural-world",
+      "i.skill.occult",
+      "i.skill.oratory-rhetoric",
+      "i.skill.persuade",
+      "i.skill.read-write-language",
+      "i.skill.credit-rating"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + POW x 2",
+        "contacts": {
+          "value": "Scholars, the faithful, public officials"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.priest-priestess",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

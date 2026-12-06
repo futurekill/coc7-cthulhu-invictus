@@ -5,73 +5,353 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/hydrae.svg",
   "system": {
-    "description": {
-      "value": "<p>the rate of 1 HP per combat round, so long as it is living. It can heal from any sort of damage, including wounds suffered from fire, acid, or poison.</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 110
+        "value": 110,
+        "formula": "(3D6+12)*5"
       },
       "con": {
-        "value": 120
+        "value": 120,
+        "formula": "7D6*5"
       },
       "siz": {
-        "value": 185
+        "value": 185,
+        "formula": "(6D6+16)*5"
       },
       "dex": {
-        "value": 50
-      },
-      "int": {
-        "value": 15
-      },
-      "pow": {
-        "value": 60
+        "value": 50,
+        "formula": "3D6*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 15,
+        "formula": "1D6*5"
+      },
+      "pow": {
+        "value": 60,
+        "formula": "(3D6+2)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 30,
-        "max": 30
+        "max": 30,
+        "auto": false
       },
       "mp": {
         "value": 12,
-        "max": 12
+        "max": 12,
+        "auto": false
       },
       "mov": {
-        "value": "7"
+        "value": 7,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+3D6"
+        "value": "+3D6",
+        "auto": false
       },
       "build": {
-        "value": 4
+        "value": 4,
+        "auto": false
       },
-      "san": {
-        "loss": "1/1D8"
+      "armor": {
+        "notes": true,
+        "value": "5"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "1",
+        "checkFailled": "1D8"
+      },
+      "attacksPerRound": "3 or 4",
+      "movement": [
+        {
+          "value": 9,
+          "type": "swim"
+        }
+      ]
+    },
+    "infos": {
+      "type": "Sacred Proxies of Dark Gods",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Huge amphibious serpents with a back frill and six to nine heads, each with gills, small horns and many sharp teeth, found in swamps, salt marshes and tidal caves. Each is sacred to a Great Old One (Cthulhu, Gol-Goroth, Tsathoggua, Yig and others), was summoned to receive sacrifices, and will not harm true worshippers of its god; the god cannot be fooled. They sleep but wake when prey comes within 100 feet, unless the intruders get an Extreme Stealth success. Intelligent but mute, they understand their worshippers' languages. They breed a few young every 250 years; alchemists prize their blood, teeth and hide. A losing hydra retreats, ideally underwater, to heal.</p><p><strong>Regeneration:</strong> Regains 1 HP per combat round while alive, from any damage, including fire, acid and poison.</p><p><strong>Amphibian:</strong> Breathes as well underwater as in air.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 85.</p><p><strong>Attacks per round:</strong> Three bites with six or seven heads, four with eight or nine.</p><p><strong>Armour:</strong> 5 points of very thick scaly hide. Regenerates 1 HP a round and can regrow severed heads (they do not multiply).</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "9ESMWlbTUU7KlwXU",
+      "_key": "!actors.items!PJbM7Q1SrblrSWt6.9ESMWlbTUU7KlwXU",
+      "name": "Listen",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/delapouite/sound-on.svg",
+      "system": {
+        "skillName": "Listen",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "85",
+        "adjustments": {
+          "base": 85,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.listen",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "7lubOY99hIKB5geh",
+      "_key": "!actors.items!PJbM7Q1SrblrSWt6.7lubOY99hIKB5geh",
+      "name": "Stealth",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/hidden.svg",
+      "system": {
+        "skillName": "Stealth",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.stealth",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "aP6NTEz6PvGrIN7J",
+      "_key": "!actors.items!PJbM7Q1SrblrSWt6.aP6NTEz6PvGrIN7J",
+      "name": "Fighting (Bite)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Bite",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "9bf2YMx10Y4PikSi",
+      "_key": "!actors.items!PJbM7Q1SrblrSWt6.9bf2YMx10Y4PikSi",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Bite)",
+            "id": "aP6NTEz6PvGrIN7J"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.hydrae-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "5 points of very thick scaly hide. Also, while",
-      "attacks": [
-        "Fighting, bite 50% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": [
-        "Listen 85%",
-        "Stealth 50%"
-      ]
+      "bookPage": 85
     }
   },
   "prototypeToken": {

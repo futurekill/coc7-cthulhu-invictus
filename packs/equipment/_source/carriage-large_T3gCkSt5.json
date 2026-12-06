@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Large four-wheeled carriage for up to six passengers</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 500,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "500 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 7000,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 500,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.carriage-large",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

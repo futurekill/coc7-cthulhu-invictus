@@ -6,14 +6,12 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/club-small.svg",
   "system": {
     "description": {
-      "value": "<p>Short concealable club</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "value": "<p>Short concealable club</p><p>Book p. 54: 1D6+DB, 1 hand, Short, parry No (10 HP), 5 sestertii.</p>",
+      "keeper": ""
     },
     "skill": {
       "main": {
-        "name": "Fighting: Brawl",
+        "name": "i.skill.fighting-brawl",
         "id": ""
       },
       "alternativ": {
@@ -23,44 +21,38 @@
     },
     "range": {
       "normal": {
-        "value": 10,
-        "units": "",
-        "damage": "1D6+DB"
+        "value": "0",
+        "damage": "1D6"
       },
       "long": {
-        "value": 0,
-        "units": "",
+        "value": "0",
         "damage": ""
       },
       "extreme": {
-        "value": 0,
-        "units": "",
+        "value": "0",
         "damage": ""
       }
     },
-    "damage": "1D6+DB",
     "properties": {
-      "melee": true,
       "rngd": false,
-      "thrown": true,
+      "thrown": false,
       "impl": false,
       "rare": false,
       "ahdb": false,
       "addb": true
     },
-    "usesPerRound": 1,
-    "hands": 1,
-    "cost": {
-      "value": 5,
-      "unit": "sestertii"
+    "usesPerRound": {
+      "normal": "1",
+      "max": null,
+      "burst": null
     },
-    "isEquipped": false,
-    "wpnType": "",
     "bullets": null,
     "ammo": 0,
     "malfunction": null,
     "blastRadius": null,
-    "price": {}
+    "price": {
+      "invictus": "5 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
@@ -69,7 +61,25 @@
     "coc7-cthulhu-invictus": {
       "length": "Short",
       "specialNotes": "Short concealable club",
-      "parry": "No (10 HP)"
+      "parry": "No (10 HP)",
+      "legacy": {
+        "hands": 1,
+        "cost": {
+          "value": 5,
+          "unit": "sestertii"
+        },
+        "isEquipped": false
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.weapon.club-small",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

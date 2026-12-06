@@ -6,23 +6,41 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/book.svg",
   "system": {
     "description": {
-      "value": "<p><em>A running compendium of notes, field reports, rumors, and research conducted since Arax's time by those who held the scroll. Discusses the true manner of Caligula's death (assassinated by angry cats), warnings never to eat cats, differences between types of dreams and prophecy, details of battles against ancient demons across the Empire, investigations of stepped pyramids around the Danube, and conflicts with cults worshipping Summanus, Tyrian Melqart, and heretics of the Magna Mater. Guarded by the Vestal Virgins of the Temple of Vesta.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Latin</td></tr>\n<tr><td><strong>Author</strong></td><td>Various authors (compiled 42 A.D.\u2013present)</td></tr>\n<tr><td><strong>Date</strong></td><td>42 A.D.\u2013present</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>2D4</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+1/+4 percentiles</td></tr>\n<tr><td><strong>Dream Lore</strong></td><td>+10 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>15</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>12</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Create Sign of Ancient Hyperborea (Elder Sign)</li>\n<li>Eibon's Wheel of Mist</li>\n<li>Enchant Knife</li>\n</ul>",
-      "keeper": "<p><strong>Mythos Rating:</strong> 15</p>"
+      "value": "<p>This tome is made up of two parts, each kept separately by guardians who are aware of each other and of their duty to guard mankind from things beyond its ken. Each knows that there are things from long ago, forgotten by all but a few, that lurk at the edges of civilization, and that would destroy it if they could. These include things from nightmares given life, ancient gods of evil that still live, and madmen that use sorcery for their own ends.</p><p>Since the days of the scholarly Emperor Claudius, who found Arax’s diary and grimoire after Arax’s strange disappearance, <em>The First Scroll of Arax</em> is kept in the possession of the current Christian Bishop of Rome, handed down from one to the next. Somehow, Claudius knew that the upstart Popes should be the guardians of this scroll. In our period, these are St. Pius I until 155 A.D. and St. Anicetus until 166 A.D.</p><p><em>The Second Scroll of Arax</em> is kept in the possession of one of the Vestal Virgins at the Temple of Vesta, and handed down within the temple. The Vestal Virgins’ sacred flame plays a greater role in safeguarding humanity than most know.</p><p>At times of peril, Pope and Vestal Virgin may reach out to a trustworthy soul, and share some of the knowledge from one or both tomes as needed to combat an unusual threat. This is always done with great secrecy and by circuitous means. Usually, those so privileged will be allowed to view an excerpt from the far less dangerous Second Scroll. Those permitted to view any portion of either scroll are first required to swear many sacred oaths to maintain secrecy. Then, they are shown a certain prisoner, kept eternally in a vault beneath the Temple of Vesta, who has no need for food or water. Viewing this prisoner inflicts a 1D3/1D8 SAN loss, and has never failed to impress upon visitors the seriousness of their oaths to keep the scrolls’ secrets.</p><p>This scroll is a running compendium of notes, field reports, rumors, and research that has been conducted since the days of Arax by those who have held the scroll. Among the matters discussed are the true way in which Caligula died (assassinated by a horde of angry cats), a warning to never eat a cat, discussions of the difference between types of dreams and how to tell which are prophetic, the details of battles against certain ancient demons around the Empire, investigations into certain stepped pyramids around the Danube, and conflicts with cults worshipping the minor god Summanus; Tyrian worshippers of Melqart, Lord of the City; and heretics who worship a misinterpretation of the Magna Mater and believe in literal rebirth through self-sacrifice.</p>\n<hr/>\n<table>\n<tr><td><strong>Language</strong></td><td>Latin</td></tr>\n<tr><td><strong>Author</strong></td><td>Various authors (compiled 42 A.D.–present)</td></tr>\n<tr><td><strong>Date</strong></td><td>42 A.D.–present</td></tr>\n<tr><td><strong>Sanity Loss</strong></td><td>2D4</td></tr>\n<tr><td><strong>Cthulhu Mythos</strong></td><td>+1/+4 percentiles</td></tr>\n<tr><td><strong>Dream Lore</strong></td><td>+10 percentiles</td></tr>\n<tr><td><strong>Mythos Rating</strong></td><td>15</td></tr>\n<tr><td><strong>Study (weeks)</strong></td><td>12</td></tr>\n</table>\n<h3>Spells Contained</h3><ul>\n<li>Create Sign of Ancient Hyperborea (Elder Sign)</li>\n<li>Eibon's Wheel of Mist</li>\n<li>Enchant Knife</li>\n</ul>",
+      "keeper": "<p><strong>Mythos Rating:</strong> 15</p><p><strong>Reading gains:</strong> Reading gains (Invictus guide p. 69): Dream Lore: +10 percentiles. CoC7 applies these on the initial reading.</p>"
     },
     "language": "Latin",
-    "author": "Various authors (compiled 42 A.D.\u2013present)",
-    "date": "42 A.D.\u2013present",
-    "sanpiLoss": "2D4",
+    "author": "Various authors (compiled 42 A.D.–present)",
+    "date": "42 A.D.–present",
     "mythosRating": 15,
-    "study": 12,
-    "spells": "Create Sign of Ancient Hyperborea (Elder Sign), Eibon's Wheel of Mist, Enchant Knife",
-    "mythosGain": {
-      "initial": "1",
-      "full": "4 percentiles"
+    "study": {
+      "necessary": 12,
+      "units": "CoC7.weeks"
     },
-    "properties": {
-      "mythosTome": true
-    }
+    "sanityLoss": "2D4",
+    "gains": {
+      "cthulhuMythos": {
+        "initial": 1,
+        "final": 4
+      },
+      "occult": 0,
+      "others": [
+        {
+          "name": "Dream Lore",
+          "value": "10"
+        }
+      ]
+    },
+    "type": {
+      "mythos": true,
+      "occult": false,
+      "other": true
+    },
+    "itemKeys": [
+      "i.spell.elder-sign",
+      "i.spell.eibon-s-wheel-of-mist",
+      "i.spell.enchant-knife"
+    ]
   },
   "effects": [],
   "folder": null,
@@ -31,7 +49,27 @@
     "coc7-cthulhu-invictus": {
       "category": "tome",
       "studyWeeks": 12,
-      "mythosRating": 15
+      "mythosRating": 15,
+      "legacy": {
+        "mythosGain": {
+          "initial": "1",
+          "full": "4 percentiles"
+        },
+        "properties": {
+          "mythosTome": true
+        },
+        "spells": "Create Sign of Ancient Hyperborea (Elder Sign), Eibon's Wheel of Mist, Enchant Knife"
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.book.the-second-scroll-of-arax",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

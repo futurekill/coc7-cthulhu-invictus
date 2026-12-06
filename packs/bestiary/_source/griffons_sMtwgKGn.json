@@ -5,70 +5,243 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/griffons.svg",
   "system": {
-    "description": {
-      "value": "<p>World, a feat never duplicated since. However, after six days in the Waking World, all parts of a griffon fade into unreality, a fact which has severe</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 130
+        "value": 130,
+        "formula": "(4D6+12)*5"
       },
       "con": {
-        "value": 90
+        "value": 90,
+        "formula": "(3D6+8)*5"
       },
       "siz": {
-        "value": 165
+        "value": 165,
+        "formula": "(6D6+12)*5"
       },
       "dex": {
-        "value": 95
-      },
-      "int": {
-        "value": 35
-      },
-      "pow": {
-        "value": 65
+        "value": 95,
+        "formula": "(2D6+12)*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 35,
+        "formula": "2D6*5"
+      },
+      "pow": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 25,
-        "max": 25
+        "max": 25,
+        "auto": false
       },
       "mp": {
         "value": 13,
-        "max": 13
+        "max": 13,
+        "auto": false
       },
       "mov": {
-        "value": "6"
+        "value": 6,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+2D6"
+        "value": "+2D6",
+        "auto": false
       },
       "build": {
-        "value": 3
+        "value": 3,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D6"
+      "armor": {
+        "notes": true,
+        "value": null
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": [
+        {
+          "value": 12,
+          "type": "fly"
+        }
+      ]
+    },
+    "infos": {
+      "type": "Noble Winged Guardians",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Lion-bodied, eagle-fronted guardians made by the sorcerers of Lomar to bar the corrupted Izdonarii from following them into the Dreamlands. Griffons alone can cross at will from the dream realm to the waking one; they serve as mounts, fetchers and gate guardians and kill Izdonarii on sight, though most in the Waking World now live wild. They cannot stay in the Waking World more than six days without sickening, and every part of a dead griffon fades away after six days there. They mate for life; young and laying females need Waking World meat. Sorcerers will pay many times its weight in gold for even one feather or a scrap of shell.</p><p><strong>Seize (Maneuver):</strong> Swoops down, grabs prey and climbs 12 feet a round for a moment or two before dropping the victim.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 84.</p><p><strong>Armour:</strong> Half damage from non-magical weapons (made of Dreamlands and Waking World matter).</p><p><strong>DB/Build:</strong> as printed (+2D6, 3); the Keeper Rulebook table gives +3D6, 4 for STR+SIZ 295.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "WGDxVlos0ekOE9U8",
+      "_key": "!actors.items!sMtwgKGnjQEo2gw2.WGDxVlos0ekOE9U8",
+      "name": "Fighting (Beak and Talons)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Beak and Talons",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "60",
+        "adjustments": {
+          "base": 60,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-beak-and-talons",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "TF5SJc7J7eulHwri",
+      "_key": "!actors.items!sMtwgKGnjQEo2gw2.TF5SJc7J7eulHwri",
+      "name": "Beak and Talons",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Beak and Talons)",
+            "id": "WGDxVlos0ekOE9U8"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D8"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.griffons-beak-and-talons",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "Because of their mix of Dreamlands",
-      "attacks": [
-        "Fighting 60% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 84
     }
   },
   "prototypeToken": {

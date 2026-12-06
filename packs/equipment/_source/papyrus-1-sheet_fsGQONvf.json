@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>For recording messages more permanently than wax</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 75,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "75 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 1500,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 75,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.papyrus-1-sheet",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

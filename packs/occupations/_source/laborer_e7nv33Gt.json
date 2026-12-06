@@ -6,26 +6,58 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/trade.svg",
   "system": {
     "description": {
-      "value": "<p>Freedman or poorest citizen with strong back, moving from job to job; unload cargo, haul lumber, harvest crops, dig ditches; rely on grain dole.</p>",
+      "value": "<p>Freedman or poorest citizen with strong back, moving from job to job; unload cargo, haul lumber, harvest crops, dig ditches; rely on grain dole.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Publicans, merchants, patrons</p><p><strong>Occupation Skills (book p. 32):</strong> Art/Craft; Charm; Drive/Teamster; Empire; Fast Talk; Stealth; +4 any</p><p><strong>Note:</strong> +10 STR, +20 CON, -20 EDU, no Skill over 75%.</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 1,
       "max": 20
     },
-    "occupationSkillPoints": "EDU x 2 + STR x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Publicans, merchants, patrons"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "str": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.art-craft-any",
+      "i.skill.charm",
+      "i.skill.drive-teamster",
+      "i.skill.empire",
+      "i.skill.fast-talk",
+      "i.skill.stealth"
+    ],
+    "personal": 4,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": "+10 STR, +20 CON, -20 EDU, no Skill over 75%"
+      "specialNotes": "+10 STR, +20 CON, -20 EDU, no Skill over 75%",
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + STR x 2",
+        "contacts": {
+          "value": "Publicans, merchants, patrons"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.laborer",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

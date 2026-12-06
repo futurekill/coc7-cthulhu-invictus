@@ -1,0 +1,97 @@
+{
+  "_id": "Cw9sGABGeKlPiG0q",
+  "_key": "!items!Cw9sGABGeKlPiG0q",
+  "name": "Axe, thrown",
+  "type": "weapon",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/axe-dolabra.svg",
+  "system": {
+    "description": {
+      "value": "<p>A standard single-handed axe thrown at an opponent. Uses Throw (book pp. 53, 55: \"Ax (dolabra) 1D6/1D4, 5/10 yds\"; this item is the 1D6, 5 yds value).</p><p>Book p. 55: 1D6, 5 yds, 1 per round, 80 sestertii. Half damage bonus (thrown weapons, bows and slings; Keeper Rulebook p. 409).</p>",
+      "keeper": ""
+    },
+    "skill": {
+      "main": {
+        "name": "i.skill.throw",
+        "id": ""
+      },
+      "alternativ": {
+        "name": "",
+        "id": ""
+      }
+    },
+    "properties": {
+      "rngd": true,
+      "thrown": false,
+      "impl": false,
+      "rare": false,
+      "ahdb": true,
+      "addb": false
+    },
+    "bullets": 1,
+    "ammo": 1,
+    "malfunction": null,
+    "blastRadius": null,
+    "range": {
+      "normal": {
+        "value": "5",
+        "damage": "1D6"
+      },
+      "long": {
+        "value": "",
+        "damage": ""
+      },
+      "extreme": {
+        "value": "",
+        "damage": ""
+      }
+    },
+    "usesPerRound": {
+      "normal": "1",
+      "max": "1",
+      "burst": null
+    },
+    "price": {
+      "invictus": "80 sestertii"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "length": "",
+      "parry": "",
+      "legacy": {
+        "hands": 1,
+        "cost": {
+          "value": 80,
+          "unit": "sestertii"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.weapon.axe-thrown",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "OzuYQlxS2jEIFNoe",
+  "_key": "!items!OzuYQlxS2jEIFNoe",
+  "name": "Fighting (Shield, Large)",
+  "type": "skill",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": {
+      "value": "<p>Covers chin to ankles; the legion shield. Can block melee attacks on companions beside the wielder.</p><p>Fighting (Shield) blocks attacks instead of Dodge (later attacks that round get one bonus die; not against missiles) and attacks or fights back with the shield. Each shield type is its own skill; an unfamiliar type uses its base score (book pp. 52–53). Base 15%.</p>",
+      "keeper": ""
+    },
+    "base": "15",
+    "skillName": "Shield, Large",
+    "specialization": "Fighting",
+    "properties": {
+      "special": true,
+      "fighting": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.fighting-shield-large",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

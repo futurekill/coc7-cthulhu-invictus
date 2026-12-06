@@ -6,26 +6,85 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/military.svg",
   "system": {
     "description": {
-      "value": "<p>Killer and hero adored by thousands, facing death on arena sands; may be slave, POW, criminal, or voluntary pursuer of glory and fame.</p>",
+      "value": "<p>Killer and hero adored by thousands, facing death on arena sands; may be slave, POW, criminal, or voluntary pursuer of glory and fame.</p><p><strong>Skill Points:</strong> EDU x 2 + (STR x 2 for Scutarii/Heavy or DEX x 2 for Parmularii/Light)</p><p><strong>Suggested Contacts:</strong> Other gladiators, trainers, promoters, fans of the games (which could be anyone)</p><p><strong>Occupation Skills (book p. 31):</strong> Dodge; First Aid; Fighting (Brawling); Insight; Intimidate; Sleight of Hand; Stealth; Throw; +1 weapon skill</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 0,
       "max": 60
     },
-    "occupationSkillPoints": "EDU x 2 + (STR x 2 for Scutarii/Heavy or DEX x 2 for Parmularii/Light)",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Other gladiators, trainers, promoters, fans of the games (which could be anyone)"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "str": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": true
+      },
+      "dex": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": true
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [
+      {
+        "options": 1,
+        "itemDocuments": [],
+        "itemKeys": [
+          "i.skill.fighting-axe",
+          "i.skill.fighting-spear",
+          "i.skill.fighting-staff",
+          "i.skill.fighting-sword",
+          "i.skill.fighting-whip",
+          "i.skill.ranged-weapons-bow",
+          "i.skill.ranged-weapons-crossbow",
+          "i.skill.ranged-weapons-net",
+          "i.skill.ranged-weapons-sling",
+          "i.skill.fighting-shield-improvised",
+          "i.skill.fighting-shield-small",
+          "i.skill.fighting-shield-medium",
+          "i.skill.fighting-shield-large"
+        ]
+      }
+    ],
+    "itemKeys": [
+      "i.skill.dodge",
+      "i.skill.first-aid",
+      "i.skill.fighting-brawl",
+      "i.skill.insight",
+      "i.skill.intimidate",
+      "i.skill.sleight-of-hand",
+      "i.skill.stealth",
+      "i.skill.throw"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": true,
-      "specialNotes": "Scutarii types include Provocator, Secutor, Murmillo. Parmularii types include Hoplomachus, Thracian, Retiarius."
+      "specialNotes": "Scutarii types include Provocator, Secutor, Murmillo. Parmularii types include Hoplomachus, Thracian, Retiarius.",
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + (STR x 2 for Scutarii/Heavy or DEX x 2 for Parmularii/Light)",
+        "contacts": {
+          "value": "Other gladiators, trainers, promoters, fans of the games (which could be anyone)"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.gladiator",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

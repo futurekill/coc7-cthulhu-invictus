@@ -5,70 +5,437 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/chimera.svg",
   "system": {
-    "description": {
-      "value": "<p>\"Tail\" Attack: An attack from the rear head does 1D3 points of damage plus an additional 1D6 points of Moderate damage, as this head is always venomou</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 155
+        "value": 155,
+        "formula": "(2D6+24)*5"
       },
       "con": {
-        "value": 120
+        "value": 120,
+        "formula": "(7D6+6)*5"
       },
       "siz": {
-        "value": 165
+        "value": 165,
+        "formula": "(6D6+12)*5"
       },
       "dex": {
-        "value": 80
-      },
-      "int": {
-        "value": 50
-      },
-      "pow": {
-        "value": 95
+        "value": 80,
+        "formula": "(3D6+6)*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "pow": {
+        "value": 95,
+        "formula": "(2D6+12)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 28,
-        "max": 28
+        "max": 28,
+        "auto": false
       },
       "mp": {
         "value": 19,
-        "max": 19
+        "max": 19,
+        "auto": false
       },
       "mov": {
-        "value": "9"
+        "value": 9,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+3D6"
+        "value": "+3D6",
+        "auto": false
       },
       "build": {
-        "value": 4
+        "value": 4,
+        "auto": false
       },
-      "san": {
-        "loss": "1D3/1D10"
+      "armor": {
+        "notes": true,
+        "value": "2"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "1D3",
+        "checkFailled": "1D10"
+      },
+      "attacksPerRound": "3",
+      "movement": [
+        {
+          "value": 12,
+          "type": "fly"
+        }
+      ]
+    },
+    "infos": {
+      "type": "Agent of Destruction",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>A blend of beasts made by a two-month ritual of Shub-Niggurath's devotees, involving child sacrifice at the roots of an ancient tree; the chimera bursts from the tree a month later to carry out one task, and is immortal unless destroyed. No two are alike. Quick creation: body and main head of a wolf, lion or bear (1D3); a back head of a goat, sow, ram or deer (1D4) breathing fire, lightning, frost or acid (1D4); a tail of snake, eel, lamprey or worm (1D4). Half have wings, of which a quarter can glide or fly briefly. It cannot be dispelled or controlled. Its blood and hide are prized by sorcerers.</p><p><strong>Breath Weapon:</strong> Once every four rounds the head on its back breathes fire, acid, lightning or frost at one target, who takes Severe damage (1D10) unless the target fights back, dodges or blocks with a shield. No attack roll is printed for it.</p><p><strong>\"Tail\" Attack:</strong> See the attack.</p><p><strong>Enchanted Hide:</strong> Half damage from non-magical attacks.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 79.</p><p><strong>Movement:</strong> Flies 12 for 1 round only, unless gliding (only winged chimerae).</p><p><strong>Armour:</strong> 2 points of muscular hide; heals 1 HP every 10 minutes (6 HP an hour). Half damage from non-magical attacks.</p><p><strong>Claw or Bite:</strong> Claws with the front legs, bites with the front and rear heads.</p><p><strong>\"Tail\" Bite:</strong> The venomous rear head: 1D3 plus 1D6 Moderate venom damage; an Extreme CON success cuts the venom to 1D3.</p><p><strong>Printed values:</strong> CON average is printed 120, but the roll (7D6+6) x 5 averages 152.5. Both are kept as printed.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "TPPtRwyzpPXZWluo",
+      "_key": "!actors.items!FT6Ce5fuMjeirNOL.TPPtRwyzpPXZWluo",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "SfLScaZCFRtC6rvl",
+      "_key": "!actors.items!FT6Ce5fuMjeirNOL.SfLScaZCFRtC6rvl",
+      "name": "Fighting (Claw or Bite)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Claw or Bite",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-claw-or-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "dEqvHTRmKMZp84eQ",
+      "_key": "!actors.items!FT6Ce5fuMjeirNOL.dEqvHTRmKMZp84eQ",
+      "name": "Claw or Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Claws with the front legs, bites with the front and rear heads.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Claw or Bite)",
+            "id": "SfLScaZCFRtC6rvl"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.chimera-claw-or-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "KLQoOy0wSM33rTRE",
+      "_key": "!actors.items!FT6Ce5fuMjeirNOL.KLQoOy0wSM33rTRE",
+      "name": "Fighting (\"Tail\" Bite)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "\"Tail\" Bite",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-tail-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "QudqVT1HJExIQeoP",
+      "_key": "!actors.items!FT6Ce5fuMjeirNOL.QudqVT1HJExIQeoP",
+      "name": "\"Tail\" Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>The venomous rear head: 1D3 plus 1D6 Moderate venom damage; an Extreme CON success cuts the venom to 1D3.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (\"Tail\" Bite)",
+            "id": "KLQoOy0wSM33rTRE"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D3+1D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": false
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 104000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.chimera-tail-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "2 points of muscular hide and heals 1 HP",
-      "attacks": [
-        "Fighting 45% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 79
     }
   },
   "prototypeToken": {

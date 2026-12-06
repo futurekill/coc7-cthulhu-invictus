@@ -5,70 +5,298 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/pegasi.svg",
   "system": {
-    "description": {
-      "value": "<p>The most favored prey of pegasi is human, as they are plentiful and easy to catch (because most animals flee as soon as a shadow passes over them, whi</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 150
+        "value": 150,
+        "formula": "(7D6+6)*5"
       },
       "con": {
-        "value": 80
+        "value": 80,
+        "formula": "(3D6+6)*5"
       },
       "siz": {
-        "value": 175
+        "value": 175,
+        "formula": "(7D6+1)*5"
       },
       "dex": {
-        "value": 65
-      },
-      "int": {
-        "value": 50
-      },
-      "pow": {
-        "value": 60
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "pow": {
+        "value": 60,
+        "formula": "(2D6+6)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 25,
-        "max": 25
+        "max": 25,
+        "auto": false
       },
       "mp": {
         "value": 12,
-        "max": 12
+        "max": 12,
+        "auto": false
       },
       "mov": {
-        "value": "12"
+        "value": 12,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+3D6"
+        "value": "+3D6",
+        "auto": false
       },
       "build": {
-        "value": 3
+        "value": 3,
+        "auto": false
       },
-      "san": {
-        "loss": "0/1D3"
+      "armor": {
+        "notes": true,
+        "value": "6"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "0",
+        "checkFailled": "1D3"
+      },
+      "attacksPerRound": "1",
+      "movement": [
+        {
+          "value": 12,
+          "type": "fly"
+        }
+      ]
+    },
+    "infos": {
+      "type": "Beautiful Winged Steeds With a Dark Side",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Winged horses, mostly white but also black, grey, bay, pinto or spotted; once prized mounts of the Izdonarii, now wild herds on high mountains, plateaus and remote islands. No one is known to have truly tamed one. Skittish, they flee humans except in the breeding season (late summer or early autumn), when stallions fight and pegasi hunt for mineral-rich food, trampling prey to eat its bones and organs. Humans are favourite prey because they stop and look up at a passing shadow.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 93.</p><p><strong>Armour:</strong> 6 points of muscular hide.</p><p><strong>Kick, Trample or Bite:</strong> Kicks with front or rear legs or dives to trample; bites those who manage to mount it.</p><p><strong>Printed values:</strong> SIZ roll (7D6+1) x 5 averages about 130, not the printed 175 (HP 25 uses 175).</p><p><strong>DB/Build:</strong> as printed (+3D6, 3); the Keeper Rulebook table gives +3D6, 4 for STR+SIZ 325.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "cdGiwjHrTPI9oEfR",
+      "_key": "!actors.items!Zwez3VcBbD6e3uKB.cdGiwjHrTPI9oEfR",
+      "name": "Dodge",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/dodging.svg",
+      "system": {
+        "skillName": "Dodge",
+        "specialization": "",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": false
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.dodge",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "camIig4JHEEPkQX5",
+      "_key": "!actors.items!Zwez3VcBbD6e3uKB.camIig4JHEEPkQX5",
+      "name": "Fighting (Kick, Trample or Bite)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Kick, Trample or Bite",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "40",
+        "adjustments": {
+          "base": 40,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-kick-trample-or-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "Ere50QxrSgZ2VA9o",
+      "_key": "!actors.items!Zwez3VcBbD6e3uKB.Ere50QxrSgZ2VA9o",
+      "name": "Kick, Trample or Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Kicks with front or rear legs or dives to trample; bites those who manage to mount it.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Kick, Trample or Bite)",
+            "id": "camIig4JHEEPkQX5"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D6"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.pegasi-kick-trample-or-bite",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "6 points of muscular hide.",
-      "attacks": [
-        "See Full Entry 50% \u2014 "
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 93
     }
   },
   "prototypeToken": {

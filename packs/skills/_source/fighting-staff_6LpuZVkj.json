@@ -1,0 +1,52 @@
+{
+  "_id": "6LpuZVkjQa2ZGZok",
+  "_key": "!items!6LpuZVkjQa2ZGZok",
+  "name": "Fighting (Staff)",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+  "system": {
+    "description": {
+      "value": "<p>For staves (book p. 53). Base 25%.</p>",
+      "keeper": ""
+    },
+    "base": "25",
+    "skillName": "Staff",
+    "specialization": "Fighting",
+    "properties": {
+      "special": true,
+      "fighting": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.fighting-staff",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

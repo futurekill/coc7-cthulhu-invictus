@@ -6,20 +6,9 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/large-shield.svg",
   "system": {
     "description": {
-      "value": "<p></p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
-    },
-    "armor": "1D6",
-    "armorType": "shield",
-    "localization": 0,
-    "properties": {},
-    "cost": {
-      "value": 80,
-      "unit": "sestertii"
-    },
-    "isEquipped": false
+      "value": "<p><strong>Armour:</strong> 1D6 (shield, while wielded). <strong>Base:</strong> 15%. <strong>Damage:</strong> 1D4+1+DB. <strong>Absorb/HP:</strong> 7/28. <strong>Deflects missiles:</strong> Yes. <strong>STR/DEX:</strong> 40/40. <strong>Cost:</strong> 80 sestertii.</p><p></p><p>Block or attack with Fighting (Shield, Large); attack with the \"Shield, Large\" weapon. Rules: see the journal page Rules Reference: Armour and Shields. Book pp. 52–53.</p>",
+      "keeper": ""
+    }
   },
   "effects": [],
   "folder": null,
@@ -28,7 +17,33 @@
     "coc7-cthulhu-invictus": {
       "subType": "shield",
       "burden": "",
-      "roundsToDon": 0
+      "roundsToDon": 0,
+      "legacy": {
+        "armor": "1D6",
+        "armorType": "shield",
+        "localization": 0,
+        "cost": {
+          "value": 80,
+          "unit": "sestertii"
+        },
+        "isEquipped": false,
+        "base": "15%",
+        "damage": "1D4+1+DB",
+        "absorb": 7,
+        "shieldHp": 28,
+        "deflectMissiles": true,
+        "strDex": "40/40"
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.armor.large-shield",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

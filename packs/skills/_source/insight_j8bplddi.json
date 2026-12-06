@@ -1,0 +1,51 @@
+{
+  "_id": "j8bplddiV7dSO2qw",
+  "_key": "!items!j8bplddiV7dSO2qw",
+  "name": "Insight",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/delapouite/all-seeing-eye.svg",
+  "system": {
+    "description": {
+      "value": "<p>Tells when someone is lying, evasive or hiding something, by studying their body language and voice; the target must be clearly visible. Also used to control one's own body language and voice. Two Insight users who oppose each other make opposed Insight rolls (book pp. 44–45).</p><p>In Cthulhu Invictus, Charm, Fast Talk, Intimidate and Persuade are opposed by Insight, not Psychology (book p. 43).</p>",
+      "keeper": ""
+    },
+    "base": "5",
+    "skillName": "Insight",
+    "specialization": "",
+    "properties": {
+      "push": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.insight",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

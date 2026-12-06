@@ -6,11 +6,8 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/artifact.svg",
   "system": {
     "description": {
-      "value": "<p><em>Exceedingly rare weapons found mostly in Germania and Britannia. Can take any bladed weapon form, typically forged by powerful serpent folk sorcerers or humans who served them. Iron from human blood is extracted and processed to create a black metal with thirst for blood. Small knife requires 200 victims; sword requires 1000+. Blood must be harvested from victims, requiring their death. Each blade is crafted for a specific wielder and shatters if touched by another. Each wound does an additional 1D3 damage as blood is drawn into the weapon (1/1D3 SAN loss on first encounter). Wielders take half damage from non-magical weapons, regenerate 1 HP/round, are immune to shock/pain effects, don't age if used weekly, but drain 1D4 SAN per death. Most wielders go insane as the blade becomes sentient and forms telepathic bond, making wielders slaves to the blade's thirst for blood.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Enchanted Weapon</td></tr>\n<tr><td><strong>Used By</strong></td><td>Serpent people (primarily)</td></tr>\n<tr><td><strong>Effect</strong></td><td>Does normal weapon damage plus 1D3 additional damage; regenerates 1 HP/round for wielder; half damage from non-magical weapons; immunity to shock/pain; prevents aging if used regularly; telepathic bond with wielder; corrupts wielder with each kill</td></tr>\n</table>",
+      "value": "<p>These exceedingly rare weapons are found mostly in Germania and Britannia. They can take the form of any bladed weapon and are typically forged by powerful serpent folk sorcerers, or those humans who have served such masters. To form a blade, the iron found in human blood is extracted and processed to create a dangerous black metal with a thirst for blood. A small knife might require two hundred victims, but something the size of a sword could easily require over a thousand. The blood must be harvested from a victim for it to be usable in this process, which requires the death of the typically unwilling donor. Each blood blade is crafted for a specific wielder and, should it be touched by another person, the weapon instantly shatters into uselessness.</p><p>These enchanted blades do normal damage for their weapon type and can affect creatures harmed only by magical weapons. Each wound inflicted by a blood blade does an additional 1D3 points of damage, as blood is painfully drawn out of the victim and into the weapon. Victims of this attack must make a 1/1D3 Sanity roll the first time they encounter the effect.</p><p>Blood blades also grant their wielders a number of powers. Those armed with blood blades take half damage from non-magical weapons and regenerate 1 HP per round. The wielders are immune to any negative effects of shock or pain, feeling it, but not impeded by it. So long as the blood blade is used regularly (taking a life at least once per week), the wielder does not age. However, every death caused by such weapons drains the wielder of 1D4 Sanity points.</p><p>As the user’s mind begins to erode, a malevolent alien consciousness slowly builds within the blade. Most wielders of these weapons go completely insane as their blood blades become sentient and form a telepathic bond with the wielders. At this point, the wielders have no will of their own, becoming little more than slaves serving their blade’s endless thirst for blood.</p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Enchanted Weapon</td></tr>\n<tr><td><strong>Used By</strong></td><td>Serpent people (primarily)</td></tr>\n<tr><td><strong>Effect</strong></td><td>Does normal weapon damage plus 1D3 additional damage; regenerates 1 HP/round for wielder; half damage from non-magical weapons; immunity to shock/pain; prevents aging if used regularly; telepathic bond with wielder; corrupts wielder with each kill</td></tr>\n</table>",
       "keeper": "<p><strong>Effect:</strong> Does normal weapon damage plus 1D3 additional damage; regenerates 1 HP/round for wielder; half damage from non-magical weapons; immunity to shock/pain; prevents aging if used regularly; telepathic bond with wielder; corrupts wielder with each kill</p>"
-    },
-    "properties": {
-      "special": true
     }
   },
   "effects": [],
@@ -19,7 +16,22 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "category": "artifact",
-      "artifactType": "Enchanted Weapon"
+      "artifactType": "Enchanted Weapon",
+      "legacy": {
+        "properties": {
+          "special": true
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.blood-blades",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

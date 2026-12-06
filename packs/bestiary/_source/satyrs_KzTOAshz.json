@@ -5,70 +5,238 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/satyrs.svg",
   "system": {
-    "description": {
-      "value": "<p>urges and become somewhat civilized. Such creatures are exceedingly rare, but often become talented musicians, storytellers, and augurs. Immortal: Onc</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 110
+        "value": 110,
+        "formula": "(3D6+12)*5"
       },
       "con": {
-        "value": 95
+        "value": 95,
+        "formula": "(2D6+12)*5"
       },
       "siz": {
-        "value": 55
+        "value": 55,
+        "formula": "(3D6+1)*5"
       },
       "dex": {
-        "value": 65
-      },
-      "int": {
-        "value": 40
-      },
-      "pow": {
-        "value": 80
+        "value": 65,
+        "formula": "(2D6+6)*5"
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 40,
+        "formula": "(2D6+1)*5"
+      },
+      "pow": {
+        "value": 80,
+        "formula": "(3D6+6)*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 15,
-        "max": 15
+        "max": 15,
+        "auto": false
       },
       "mp": {
         "value": 16,
-        "max": 16
+        "max": 16,
+        "auto": false
       },
       "mov": {
-        "value": "9"
+        "value": 9,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+1D6"
+        "value": "+1D6",
+        "auto": false
       },
       "build": {
-        "value": 2
+        "value": 2,
+        "auto": false
       },
-      "san": {
-        "loss": "1/1D6"
+      "armor": {
+        "notes": true,
+        "value": "2"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "1",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Inhuman Woodland Brutes",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>Hyperborean alchemists of Shub-Niggurath made Black Milk, a festival drink that heightened every pleasure; men who overused it became satyrs: goat legs, horns, coarse hair, the mind reduced to drink, pranks and lust, but ageless. After their assaults the drink was banned and the satyrs hunted, and they escaped into the wilds. They still steal wine and beat to death those who resist; many play music well. The change is hereditary: few pregnancies come to term, all young are male satyrs grown in four years, often killed at birth or reclaimed by the father. The rare ones raised by humans may become musicians, storytellers and augurs. Satyrs chase dryad simulacra like cats after catnip.</p><p><strong>Immortal:</strong> Adult satyrs stop ageing and never fall ill.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 94.</p><p><strong>Armour:</strong> 2 points of thick hairy hide.</p><p><strong>Kick, Punch or Headbutt:</strong> Kicks, knobbly fists or horns. Some use clubs, slings, nets or whips: by weapon type + DB.</p><p><strong>Printed values:</strong> STR roll is printed \"(3D6+12) x12\"; the average 110 fits (3D6+12) x 5.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "msKhYxTKcPe79NKa",
+      "_key": "!actors.items!KzTOAshzb9ukZ8ND.msKhYxTKcPe79NKa",
+      "name": "Fighting (Kick, Punch or Headbutt)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Kick, Punch or Headbutt",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "45",
+        "adjustments": {
+          "base": 45,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-kick-punch-or-headbutt",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "EllrAfz0xXLWyfTx",
+      "_key": "!actors.items!KzTOAshzb9ukZ8ND.EllrAfz0xXLWyfTx",
+      "name": "Kick, Punch or Headbutt",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Kicks, knobbly fists or horns. Some use clubs, slings, nets or whips: by weapon type + DB.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Kick, Punch or Headbutt)",
+            "id": "msKhYxTKcPe79NKa"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.satyrs-kick-punch-or-headbutt",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "2 points of thick hairy hide.",
-      "attacks": [
-        "Fighting 45% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 94
     }
   },
   "prototypeToken": {

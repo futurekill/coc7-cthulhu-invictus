@@ -6,14 +6,12 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/staff.svg",
   "system": {
     "description": {
-      "value": "<p>Thin sturdy wood staff</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "value": "<p>Thin sturdy wood staff</p><p>Book p. 54: 1D6+DB, 2 hands, Long, parry Yes (15 HP), 5 sestertii.</p>",
+      "keeper": ""
     },
     "skill": {
       "main": {
-        "name": "Fighting: Staff",
+        "name": "i.skill.fighting-staff",
         "id": ""
       },
       "alternativ": {
@@ -23,24 +21,19 @@
     },
     "range": {
       "normal": {
-        "value": 0,
-        "units": "",
-        "damage": "1D8+DB"
+        "value": "0",
+        "damage": "1D6"
       },
       "long": {
-        "value": 0,
-        "units": "",
+        "value": "0",
         "damage": ""
       },
       "extreme": {
-        "value": 0,
-        "units": "",
+        "value": "0",
         "damage": ""
       }
     },
-    "damage": "1D8+DB",
     "properties": {
-      "melee": true,
       "rngd": false,
       "thrown": false,
       "impl": false,
@@ -48,19 +41,18 @@
       "ahdb": false,
       "addb": true
     },
-    "usesPerRound": 1,
-    "hands": 2,
-    "cost": {
-      "value": 5,
-      "unit": "sestertii"
+    "usesPerRound": {
+      "normal": "1",
+      "max": null,
+      "burst": null
     },
-    "isEquipped": false,
-    "wpnType": "",
     "bullets": null,
     "ammo": 0,
     "malfunction": null,
     "blastRadius": null,
-    "price": {}
+    "price": {
+      "invictus": "5 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
@@ -69,7 +61,25 @@
     "coc7-cthulhu-invictus": {
       "length": "Long",
       "specialNotes": "Thin sturdy wood staff",
-      "parry": "Yes (15 HP)"
+      "parry": "Yes (15 HP)",
+      "legacy": {
+        "hands": 2,
+        "cost": {
+          "value": 5,
+          "unit": "sestertii"
+        },
+        "isEquipped": false
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.weapon.staff",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

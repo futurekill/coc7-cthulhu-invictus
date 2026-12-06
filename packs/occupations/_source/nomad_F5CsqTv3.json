@@ -6,26 +6,60 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/travel.svg",
   "system": {
     "description": {
-      "value": "<p>From wastes or wilds, never stay anywhere long; exploit opportunities like lightly defended caravans; make friends for wise investments.</p>",
+      "value": "<p>From wastes or wilds, never stay anywhere long; exploit opportunities like lightly defended caravans; make friends for wise investments.</p><p><strong>Skill Points:</strong> EDU x 2 + POW x 2</p><p><strong>Suggested Contacts:</strong> Barbarians, hunters, merchants</p><p><strong>Occupation Skills (book p. 33-34):</strong> Charm; Fast Talk; Fighting (Large Knife); Natural World; Navigate; Ride; Spot Hidden; Track</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 0,
       "max": 25
     },
-    "occupationSkillPoints": "EDU x 2 + POW x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Barbarians, hunters, merchants"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "pow": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.charm",
+      "i.skill.fast-talk",
+      "i.skill.fighting-brawl",
+      "i.skill.natural-world",
+      "i.skill.navigate",
+      "i.skill.ride",
+      "i.skill.spot-hidden",
+      "i.skill.track"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + POW x 2",
+        "contacts": {
+          "value": "Barbarians, hunters, merchants"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.nomad",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

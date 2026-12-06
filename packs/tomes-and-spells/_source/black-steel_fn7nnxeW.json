@@ -6,11 +6,8 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/artifact.svg",
   "system": {
     "description": {
-      "value": "<p><em>Not actually metal, but a hardened ceramic made from clay and other materials. Technique originated with high-ranking agents of the Great Race of Yith, but also learned by mi-go agents, serpent people, and several cults in Greece and Asia Minor. Black steel weapons are only useful as bladed weapons; their lighter weight makes them ineffective as bludgeons. While not dealing additional damage, the superior edge allows penetration of armor, negating 3 points of protection from standard armor.</em></p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Weapon Material</td></tr>\n<tr><td><strong>Used By</strong></td><td>Anyone</td></tr>\n<tr><td><strong>Effect</strong></td><td>Ignores 3 points of standard armor; bladed weapons only; extremely light (half normal weight); never dulls or rusts; not considered enchanted against creatures needing magical weapons</td></tr>\n</table>",
+      "value": "<p>These weapons are often carried by high ranking agents working for the Great Race of Yith. However, the technique of making them has also been learned by cells of mi-go agents, the serpent people, and several cults active in Greece and Asia Minor. Black steel is not actually metal, but a form of hardened ceramic made from clay and other materials. Weapons made from black steel are very light (half the weight of what the weapon would normally be), extremely sharp, retain their edge without sharpening, and never rust. Black steel is only used to craft bladed weapons, as their lighter weight hinders their use as bludgeoning weapons. Weapons made from black steel do not do any additional damage to a target, nor are they considered enchanted weapons (they are ineffective against creatures who can only be hit by enchanted weapons). However, the superior edge these weapons carry do allow them to ignore 3 points of an opponent’s standard armor.</p><p>For example, a Yithian agent wielding a black steel pugio (1D4+2) strikes a guard wearing a suit of chain mail. The guard rolls for his armor’s protection (1D8), getting a 5. The Yithian agent rolls a 3, for a total of 5 points of damage. Normally, this would do no damage, but the black steel easily penetrates the rings of the guard’s armor, dropping its protective value to just 2 points, and the surprised guard takes 3 points of damage.</p>\n<hr/>\n<table>\n<tr><td><strong>Type</strong></td><td>Weapon Material</td></tr>\n<tr><td><strong>Used By</strong></td><td>Anyone</td></tr>\n<tr><td><strong>Effect</strong></td><td>Ignores 3 points of standard armor; bladed weapons only; extremely light (half normal weight); never dulls or rusts; not considered enchanted against creatures needing magical weapons</td></tr>\n</table>",
       "keeper": "<p><strong>Effect:</strong> Ignores 3 points of standard armor; bladed weapons only; extremely light (half normal weight); never dulls or rusts; not considered enchanted against creatures needing magical weapons</p>"
-    },
-    "properties": {
-      "special": true
     }
   },
   "effects": [],
@@ -19,7 +16,22 @@
   "flags": {
     "coc7-cthulhu-invictus": {
       "category": "artifact",
-      "artifactType": "Weapon Material"
+      "artifactType": "Weapon Material",
+      "legacy": {
+        "properties": {
+          "special": true
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.black-steel",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

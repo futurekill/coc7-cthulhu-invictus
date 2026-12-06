@@ -1,0 +1,52 @@
+{
+  "_id": "Uzd38hqpMEgrCQ9I",
+  "_key": "!items!Uzd38hqpMEgrCQ9I",
+  "name": "Ranged Weapons (Net)",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/delapouite/throwing-ball.svg",
+  "system": {
+    "description": {
+      "value": "<p>Combat nets of slavers and gladiators. A hit entangles the target: a round, a DEX check and a bladed weapon to cut free, or a DEX check and three rounds to get free without damaging the net. A Hard or Extreme success may give the victim 1 or 2 penalty dice on that DEX check.</p><p>Ranged Weapons covers bows, crossbows, nets and slings; hurled weapons (pila, javelins, spears) use Throw. Points go to a specialization; the generic Ranged Weapons skill cannot be bought (book p. 47). Base 05%.</p>",
+      "keeper": ""
+    },
+    "base": "5",
+    "skillName": "Net",
+    "specialization": "Ranged Weapons",
+    "properties": {
+      "special": true,
+      "ranged": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.ranged-weapons-net",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

@@ -6,22 +6,37 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/transport.svg",
   "system": {
     "description": {
-      "value": "<p>Fast two-wheeled platform for 1\u20132 passengers</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "value": "<p>Fast two-wheeled platform for 1–2 passengers</p>",
+      "keeper": ""
     },
-    "cost": {
-      "value": 1500,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "1500 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 7200,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 1500,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.chariot-light",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

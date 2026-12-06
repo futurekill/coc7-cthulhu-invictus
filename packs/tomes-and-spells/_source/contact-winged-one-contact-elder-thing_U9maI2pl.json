@@ -1,0 +1,67 @@
+{
+  "_id": "U9maI2plibcziwiY",
+  "_key": "!items!U9maI2plibcziwiY",
+  "name": "Contact Winged One (Contact Elder Thing)",
+  "type": "spell",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/tomes/spell.svg",
+  "system": {
+    "castingTime": "See source",
+    "costs": {
+      "hitPoints": "0",
+      "magicPoints": "0",
+      "others": "See source",
+      "sanity": "0",
+      "power": "0"
+    },
+    "costList": [],
+    "source": "Keeper Rulebook or Grand Grimoire (Keeper's choice); listed in the Invictus guide pp. 66–70.",
+    "description": {
+      "value": "<p><strong>Reference only.</strong> The Invictus guide names this spell in a tome but does not give its rules. Use the version in the Keeper Rulebook or the Grand Grimoire of Cthulhu Mythos Magic, or the Keeper's own; the parenthesis in the name, if any, says which standard spell it is.</p><p>Found in: Pnakotic Fragments (Hyperborean Version) (p. 70); The Pnakotica (Greek Version) (p. 70).</p>",
+      "keeper": "",
+      "alternativeNames": "Contact Elder Thing"
+    },
+    "type": {
+      "bind": false,
+      "call": false,
+      "combat": false,
+      "contact": true,
+      "dismiss": false,
+      "enchantment": false,
+      "gate": false,
+      "summon": false
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 500049,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "category": "spell",
+      "source": "reference",
+      "referenceOnly": true
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.spell.contact-winged-one-contact-elder-thing",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

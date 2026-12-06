@@ -6,26 +6,80 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/underworld.svg",
   "system": {
     "description": {
-      "value": "<p>Member of criminal club controlling territory or industry, providing loans and solutions authorities won&#x27;t, collecting protection fees.</p>",
+      "value": "<p>Member of criminal club controlling territory or industry, providing loans and solutions authorities won&#x27;t, collecting protection fees.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Vigiles, public officials, advocates, merchants, other collegium members</p><p><strong>Occupation Skills (book p. 29):</strong> Accounting; Appraise; Dodge; Fighting (Brawling); Insight; Intimidate; Sleight of Hand; Stealth; +1 weapon skill</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 20,
       "max": 60
     },
-    "occupationSkillPoints": "EDU x 2 + STR x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Vigiles, public officials, advocates, merchants, other collegium members"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "str": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [
+      {
+        "options": 1,
+        "itemDocuments": [],
+        "itemKeys": [
+          "i.skill.fighting-axe",
+          "i.skill.fighting-spear",
+          "i.skill.fighting-staff",
+          "i.skill.fighting-sword",
+          "i.skill.fighting-whip",
+          "i.skill.ranged-weapons-bow",
+          "i.skill.ranged-weapons-crossbow",
+          "i.skill.ranged-weapons-net",
+          "i.skill.ranged-weapons-sling",
+          "i.skill.fighting-shield-improvised",
+          "i.skill.fighting-shield-small",
+          "i.skill.fighting-shield-medium",
+          "i.skill.fighting-shield-large"
+        ]
+      }
+    ],
+    "itemKeys": [
+      "i.skill.accounting",
+      "i.skill.appraise",
+      "i.skill.dodge",
+      "i.skill.fighting-brawl",
+      "i.skill.insight",
+      "i.skill.intimidate",
+      "i.skill.sleight-of-hand",
+      "i.skill.stealth"
+    ],
+    "personal": 0,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": true,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + STR x 2",
+        "contacts": {
+          "value": "Vigiles, public officials, advocates, merchants, other collegium members"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.criminal-collegium-member",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

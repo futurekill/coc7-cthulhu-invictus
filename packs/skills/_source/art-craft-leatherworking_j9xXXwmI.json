@@ -1,0 +1,52 @@
+{
+  "_id": "j9xXXwmIx5RyAFcF",
+  "_key": "!items!j9xXXwmIx5RyAFcF",
+  "name": "Art/Craft (Leatherworking)",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/delapouite/paint-brush.svg",
+  "system": {
+    "description": {
+      "value": "<p>Art/Craft specialization named by the Cthulhu Invictus occupations. Art and Craft (05%) covers artistic performance, the creation of art and the production of craft items (book p. 44).</p>",
+      "keeper": ""
+    },
+    "base": "5",
+    "skillName": "Leatherworking",
+    "specialization": "Art/Craft",
+    "properties": {
+      "special": true,
+      "push": true
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "invictus-new"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.art-craft-leatherworking",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

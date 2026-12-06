@@ -7,21 +7,36 @@
   "system": {
     "description": {
       "value": "<p>Case for arrows, crossbow bolts, and javelins</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "keeper": ""
     },
-    "cost": {
-      "value": 4,
-      "unit": "sestertii"
-    },
-    "properties": {}
+    "price": {
+      "invictus": "4 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
   "sort": 1800,
   "flags": {
-    "coc7-cthulhu-invictus": {}
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 4,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.quiver",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

@@ -6,26 +6,63 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/civic.svg",
   "system": {
     "description": {
-      "value": "<p>Life not your own, belonging to master or mistress; work their behalf dreaming of freedom; earn coin toward manumission if allowed.</p>",
+      "value": "<p>Life not your own, belonging to master or mistress; work their behalf dreaming of freedom; earn coin toward manumission if allowed.</p><p><strong>Skill Points:</strong> EDU x 2 + (STR x 2 or APP x 2)</p><p><strong>Suggested Contacts:</strong> Slavers, overseers, your master</p><p><strong>Occupation Skills (book p. 36):</strong> Art/Craft; Charm; Empire; Insight; Natural World; Stealth; +3 any</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 1,
       "max": 30
     },
-    "occupationSkillPoints": "EDU x 2 + (STR x 2 or APP x 2)",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Slavers, overseers, your master"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "str": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": true
+      },
+      "app": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": true
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.art-craft-any",
+      "i.skill.charm",
+      "i.skill.empire",
+      "i.skill.insight",
+      "i.skill.natural-world",
+      "i.skill.stealth"
+    ],
+    "personal": 3,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": true,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + (STR x 2 or APP x 2)",
+        "contacts": {
+          "value": "Slavers, overseers, your master"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.slave",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

@@ -1,0 +1,52 @@
+{
+  "_id": "ZisupD0kf6j8eMcE",
+  "_key": "!items!ZisupD0kf6j8eMcE",
+  "name": "Art/Craft (Forgery)",
+  "type": "skill",
+  "img": "systems/CoC7/assets/game-icons/delapouite/paper-tray.svg",
+  "system": {
+    "description": {
+      "value": "<p>See the Call of Cthulhu - 7th Ed Core Rulebook</p><p><strong>Cthulhu Invictus:</strong> base 5% (p. 44).</p>",
+      "keeper": ""
+    },
+    "base": "5",
+    "properties": {
+      "special": true,
+      "push": true
+    },
+    "skillName": "Forgery",
+    "specialization": "Art/Craft"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "source": "coc7-invictus-era-copy"
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.skill.art-craft-forgery",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

@@ -6,26 +6,60 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/occupations/underworld.svg",
   "system": {
     "description": {
-      "value": "<p>Capture slaves or purchase prisoners, care for and train them for value, bargain with buyers, broker sales, take wares to auction.</p>",
+      "value": "<p>Capture slaves or purchase prisoners, care for and train them for value, bargain with buyers, broker sales, take wares to auction.</p><p><strong>Skill Points:</strong> EDU x 2 + STR x 2</p><p><strong>Suggested Contacts:</strong> Slaves, overseers, other slavers, legionaries/centurions, gladiators</p><p><strong>Occupation Skills (book p. 36):</strong> Charm; Fast Talk; First Aid; Insight; Intimidate; Medicine; Persuade; Status; +1 any</p>",
       "keeper": ""
     },
     "creditRating": {
       "min": 25,
       "max": 55
     },
-    "occupationSkillPoints": "EDU x 2 + STR x 2",
-    "skills": [],
-    "groups": [],
-    "contacts": {
-      "value": "Slaves, overseers, other slavers, legionaries/centurions, gladiators"
+    "occupationSkillPoints": {
+      "edu": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      },
+      "str": {
+        "multiplier": 2,
+        "selected": true,
+        "optional": false
+      }
     },
-    "personalSkillPoints": 0
+    "groups": [],
+    "itemKeys": [
+      "i.skill.charm",
+      "i.skill.fast-talk",
+      "i.skill.first-aid",
+      "i.skill.insight",
+      "i.skill.intimidate",
+      "i.skill.medicine",
+      "i.skill.persuade",
+      "i.skill.credit-rating"
+    ],
+    "personal": 1,
+    "personalText": ""
   },
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "infamy": false,
-      "specialNotes": null
+      "specialNotes": null,
+      "legacy": {
+        "occupationSkillPoints": "EDU x 2 + STR x 2",
+        "contacts": {
+          "value": "Slaves, overseers, other slavers, legionaries/centurions, gladiators"
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.occupation.slaver",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "folder": null,

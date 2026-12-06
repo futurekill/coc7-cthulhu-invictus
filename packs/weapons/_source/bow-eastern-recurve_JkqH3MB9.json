@@ -6,14 +6,12 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/weapons/bow-eastern-recurve.svg",
   "system": {
     "description": {
-      "value": "<p>Bone/leather reinforced, improved range and penetration</p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
+      "value": "<p>Bone/leather reinforced, improved range and penetration</p><p>Book p. 55: 1D8+1, 70 yds, 1 per round, 120 sestertii. Half damage bonus (thrown weapons, bows and slings; Keeper Rulebook p. 409).</p>",
+      "keeper": ""
     },
     "skill": {
       "main": {
-        "name": "Fighting: Bow",
+        "name": "i.skill.ranged-weapons-bow",
         "id": ""
       },
       "alternativ": {
@@ -23,24 +21,19 @@
     },
     "range": {
       "normal": {
-        "value": 30,
-        "units": "",
+        "value": "70",
         "damage": "1D8+1"
       },
       "long": {
-        "value": 60,
-        "units": "",
-        "damage": "1D8+1"
+        "value": "",
+        "damage": ""
       },
       "extreme": {
-        "value": 100,
-        "units": "",
-        "damage": "1D8+1"
+        "value": "",
+        "damage": ""
       }
     },
-    "damage": "1D8+1",
     "properties": {
-      "melee": false,
       "rngd": true,
       "thrown": false,
       "impl": true,
@@ -48,19 +41,18 @@
       "ahdb": true,
       "addb": false
     },
-    "usesPerRound": 1,
-    "hands": 2,
-    "cost": {
-      "value": 120,
-      "unit": "sestertii"
+    "usesPerRound": {
+      "normal": "1",
+      "max": "1",
+      "burst": null
     },
-    "isEquipped": false,
-    "wpnType": "",
-    "bullets": null,
-    "ammo": 0,
+    "bullets": 1,
+    "ammo": 1,
     "malfunction": null,
     "blastRadius": null,
-    "price": {}
+    "price": {
+      "invictus": "120 sestertii"
+    }
   },
   "effects": [],
   "folder": null,
@@ -69,7 +61,25 @@
     "coc7-cthulhu-invictus": {
       "length": "Medium",
       "specialNotes": "Bone/leather reinforced, improved range and penetration",
-      "parry": ""
+      "parry": "",
+      "legacy": {
+        "hands": 2,
+        "cost": {
+          "value": 120,
+          "unit": "sestertii"
+        },
+        "isEquipped": false
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.weapon.bow-eastern-recurve",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

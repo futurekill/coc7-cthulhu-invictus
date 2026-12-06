@@ -6,20 +6,9 @@
   "img": "modules/coc7-cthulhu-invictus/assets/icons/armor/medium-shield.svg",
   "system": {
     "description": {
-      "value": "<p></p>",
-      "keeper": "",
-      "chat": "",
-      "special": ""
-    },
-    "armor": "1D4",
-    "armorType": "shield",
-    "localization": 0,
-    "properties": {},
-    "cost": {
-      "value": 60,
-      "unit": "sestertii"
-    },
-    "isEquipped": false
+      "value": "<p><strong>Armour:</strong> 1D4 (shield, while wielded). <strong>Base:</strong> 15%. <strong>Damage:</strong> 1D4+DB. <strong>Absorb/HP:</strong> 6/24. <strong>Deflects missiles:</strong> Yes. <strong>STR/DEX:</strong> 30/40. <strong>Cost:</strong> 60 sestertii.</p><p></p><p>Block or attack with Fighting (Shield, Medium); attack with the \"Shield, Medium\" weapon. Rules: see the journal page Rules Reference: Armour and Shields. Book pp. 52–53.</p>",
+      "keeper": ""
+    }
   },
   "effects": [],
   "folder": null,
@@ -28,7 +17,33 @@
     "coc7-cthulhu-invictus": {
       "subType": "shield",
       "burden": "",
-      "roundsToDon": 0
+      "roundsToDon": 0,
+      "legacy": {
+        "armor": "1D4",
+        "armorType": "shield",
+        "localization": 0,
+        "cost": {
+          "value": 60,
+          "unit": "sestertii"
+        },
+        "isEquipped": false,
+        "base": "15%",
+        "damage": "1D4+DB",
+        "absorb": 6,
+        "shieldHp": 24,
+        "deflectMissiles": true,
+        "strDex": "30/40"
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.armor.medium-shield",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
     }
   },
   "ownership": {

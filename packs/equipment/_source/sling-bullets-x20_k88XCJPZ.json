@@ -1,0 +1,55 @@
+{
+  "_id": "k88XCJPZlgRjvEB8",
+  "_key": "!items!k88XCJPZlgRjvEB8",
+  "name": "Sling Bullets (x20)",
+  "type": "item",
+  "img": "modules/coc7-cthulhu-invictus/assets/icons/equipment/misc.svg",
+  "system": {
+    "description": {
+      "value": "<p>Twenty cast lead sling bullets. Book p. 55.</p>",
+      "keeper": ""
+    },
+    "price": {
+      "invictus": "5 sestertii"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "coc7-cthulhu-invictus": {
+      "legacy": {
+        "cost": {
+          "value": 5,
+          "max": null,
+          "unit": "sestertii",
+          "per": null
+        }
+      }
+    },
+    "CoC7": {
+      "cocidFlag": {
+        "id": "i.item.sling-bullets-x20",
+        "lang": "en",
+        "priority": 1,
+        "eras": {
+          "invictus": true
+        }
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13",
+    "systemId": "CoC7",
+    "systemVersion": "0.10.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  }
+}

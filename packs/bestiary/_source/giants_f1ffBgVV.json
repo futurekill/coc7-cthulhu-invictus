@@ -5,70 +5,238 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/giants.svg",
   "system": {
-    "description": {
-      "value": "<p>Regionally, giants tend to be about the same size, indicating possi\u0002ble subspecies. For example, the giants of the Caledonian highlands have red hair </p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 130
+        "value": 130,
+        "formula": "(4D6+12)*5"
       },
       "con": {
-        "value": 135
+        "value": 135,
+        "formula": "(5D6+6)*5"
       },
       "siz": {
-        "value": 130
+        "value": 130,
+        "formula": "(4D6+12)*5"
       },
       "dex": {
-        "value": 60
-      },
-      "int": {
-        "value": 65
-      },
-      "pow": {
-        "value": 50
+        "value": 60,
+        "formula": "(3D6+2)*5"
       },
       "app": {
-        "value": 40
+        "value": 40,
+        "formula": "(1D6+6)*5"
+      },
+      "int": {
+        "value": 65,
+        "formula": "(2D6+6)*5"
+      },
+      "pow": {
+        "value": 50,
+        "formula": "3D6*5"
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 26,
-        "max": 26
+        "max": 26,
+        "auto": false
       },
       "mp": {
         "value": 10,
-        "max": 10
+        "max": 10,
+        "auto": false
       },
       "mov": {
-        "value": "10"
+        "value": 10,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+2D6"
+        "value": "+2D6",
+        "auto": false
       },
       "build": {
-        "value": 3
+        "value": 3,
+        "auto": false
       },
-      "san": {
-        "loss": "1/1D6"
+      "armor": {
+        "notes": true,
+        "value": "2"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "1",
+        "checkFailled": "1D6"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Hulking Brutes",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>A slave race of the Izdonarii (soldiers, labourers, arena fighters), human in form but 12 to 20 feet tall and unaware of their origins. They live in remote lands, are mostly savage and territorial, and treat humans as playthings, slaves or livestock. Regional kinds differ: red-haired, 14-foot Caledonian giants; swarthy 12-foot Greek giants; dark-haired, nearly 20-foot giants of the Hispanian mountains.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 82.</p><p><strong>Armour:</strong> 2 points of thick skin; worn armour gives half its value against human-sized or smaller foes.</p><p><strong>Fighting:</strong> Or by oversized weapon (spears, clubs, thrown rocks): weapon damage +4 + DB. Those who see humans as prey often bite.</p><p><strong>Printed values:</strong> CON average is printed 135, but the roll (5D6+6) x 5 averages 117.5. Both are kept as printed.</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "6pZGmxC5oFZd8epr",
+      "_key": "!actors.items!f1ffBgVVxZiJdL9J.6pZGmxC5oFZd8epr",
+      "name": "Fighting (Brawl)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/mailed-fist.svg",
+      "system": {
+        "skillName": "Brawl",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "50",
+        "adjustments": {
+          "base": 50,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-brawl",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "QK2hi3Av7HJRUqne",
+      "_key": "!actors.items!f1ffBgVVxZiJdL9J.QK2hi3Av7HJRUqne",
+      "name": "Fighting",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Or by oversized weapon (spears, clubs, thrown rocks): weapon damage +4 + DB. Those who see humans as prey often bite.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Brawl)",
+            "id": "6pZGmxC5oFZd8epr"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D8"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.giants-fighting",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "2 points of thick skin, rarely augmented",
-      "attacks": [
-        "Fighting 50% \u2014 See Full Entry"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 82
     }
   },
   "prototypeToken": {

@@ -5,72 +5,377 @@
   "type": "creature",
   "img": "modules/coc7-cthulhu-invictus/assets/icons/bestiary/apepi-serpent-of-night.svg",
   "system": {
-    "description": {
-      "value": "<p>twitches, swishing about, and cracking loudly like a whip. Cult: This avatar of Yig is worshipped across the ancient world under various different nam</p>",
-      "keeper": ""
-    },
     "characteristics": {
       "str": {
-        "value": 150
+        "value": 150,
+        "formula": ""
       },
       "con": {
-        "value": 600
+        "value": 600,
+        "formula": ""
       },
       "siz": {
-        "value": 500
+        "value": 500,
+        "formula": ""
       },
       "dex": {
-        "value": 80
-      },
-      "int": {
-        "value": 900
-      },
-      "pow": {
-        "value": 140
+        "value": 80,
+        "formula": ""
       },
       "app": {
-        "value": 0
+        "value": null,
+        "formula": ""
+      },
+      "int": {
+        "value": 900,
+        "formula": ""
+      },
+      "pow": {
+        "value": 140,
+        "formula": ""
+      },
+      "edu": {
+        "value": null,
+        "formula": ""
       }
     },
     "attribs": {
       "hp": {
         "value": 110,
-        "max": 110
+        "max": 110,
+        "auto": false
       },
       "mp": {
         "value": 28,
-        "max": 28
+        "max": 28,
+        "auto": false
       },
       "mov": {
-        "value": "8"
+        "value": 8,
+        "type": "walk",
+        "auto": false
       },
       "db": {
-        "value": "+7D6"
+        "value": "+7D6",
+        "auto": false
       },
       "build": {
-        "value": 8
+        "value": 8,
+        "auto": false
       },
-      "san": {
-        "loss": "1D3/1D20"
+      "armor": {
+        "notes": true,
+        "value": "6"
       }
     },
     "special": {
-      "value": ""
+      "sanLoss": {
+        "checkPassed": "1D3",
+        "checkFailled": "1D20"
+      },
+      "attacksPerRound": "1",
+      "movement": []
+    },
+    "infos": {
+      "type": "Avatar of the Great Old One Yig",
+      "occupation": "",
+      "organization": "",
+      "age": ""
+    },
+    "biography": {
+      "personalDescription": {
+        "value": "<p>An avatar of Yig: an enormous black cobra whose hood shows iridescent scales shaped like a pharaoh's headdress, with burning red eyes and a whip-cracking tail. Worshipped across the ancient world under many names.</p>"
+      }
+    },
+    "description": {
+      "keeper": "<p><strong>Source:</strong> The 7th Edition Guide to Cthulhu Invictus, p. 75.</p><p><strong>Armour:</strong> 6-point scales.</p><p><strong>Spells:</strong> All the usual Summon/Bind and Contact spells, though it seldom casts them.</p><p><strong>Bite, Coils or Tail:</strong> A fearsome bite, crushing coils or a whip-like tail.</p><p><strong>Hypnotic Gaze:</strong> One target per round, opposed POW. Hard success: no effect; success: stands motionless 1 round; failure: paralysed 5D10 minutes; fumble: loses 4D10 Sanity and is unconscious 1D10 hours.</p><p><strong>Venom Spit:</strong> Once every half hour. Range 100 ft (base 25 ft), a stream 2 yards wide; hits all in it. Can be dodged; large shields may block it (Keeper).</p>"
     }
   },
-  "items": [],
+  "items": [
+    {
+      "_id": "zbt1ux0MKIbxXkPQ",
+      "_key": "!actors.items!0DfQnPOMbdYvpiYK.zbt1ux0MKIbxXkPQ",
+      "name": "Fighting (Bite, Coils or Tail)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/sword-clash.svg",
+      "system": {
+        "skillName": "Bite, Coils or Tail",
+        "specialization": "Fighting",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "85",
+        "adjustments": {
+          "base": 85,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "fighting": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.fighting-bite-coils-or-tail",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "ep2get0bQubYUMFH",
+      "_key": "!actors.items!0DfQnPOMbdYvpiYK.ep2get0bQubYUMFH",
+      "name": "Bite, Coils or Tail",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>A fearsome bite, crushing coils or a whip-like tail.</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Fighting (Bite, Coils or Tail)",
+            "id": "zbt1ux0MKIbxXkPQ"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "1D4"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": false,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": true
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": null,
+          "burst": null
+        },
+        "bullets": null,
+        "ammo": 0,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.apepi-serpent-of-night-bite-coils-or-tail",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "Ivrxa3UdeaLwSEiC",
+      "_key": "!actors.items!0DfQnPOMbdYvpiYK.Ivrxa3UdeaLwSEiC",
+      "name": "Ranged (Venom Spit)",
+      "type": "skill",
+      "img": "systems/CoC7/assets/game-icons/lorc/pocket-bow.svg",
+      "system": {
+        "skillName": "Venom Spit",
+        "specialization": "Ranged",
+        "description": {
+          "value": "",
+          "keeper": ""
+        },
+        "base": "100",
+        "adjustments": {
+          "base": 100,
+          "personal": 0,
+          "occupation": 0,
+          "archetype": 0,
+          "experiencePackage": 0,
+          "experience": 0
+        },
+        "properties": {
+          "special": true,
+          "ranged": true
+        }
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.skill.ranged-venom-spit",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_id": "3ULN3HEGZCW6ZH3a",
+      "_key": "!actors.items!0DfQnPOMbdYvpiYK.3ULN3HEGZCW6ZH3a",
+      "name": "Venom Spit",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": {
+          "value": "<p>Once every half hour. Range 100 ft (base 25 ft), a stream 2 yards wide; hits all in it. Can be dodged; large shields may block it (Keeper).</p>",
+          "keeper": ""
+        },
+        "skill": {
+          "main": {
+            "name": "Ranged (Venom Spit)",
+            "id": "Ivrxa3UdeaLwSEiC"
+          },
+          "alternativ": {
+            "name": "",
+            "id": ""
+          }
+        },
+        "range": {
+          "normal": {
+            "value": "0",
+            "damage": "4D10"
+          },
+          "long": {
+            "value": "0",
+            "damage": ""
+          },
+          "extreme": {
+            "value": "0",
+            "damage": ""
+          }
+        },
+        "properties": {
+          "rngd": true,
+          "thrown": false,
+          "impl": false,
+          "rare": false,
+          "ahdb": false,
+          "addb": false
+        },
+        "usesPerRound": {
+          "normal": "1",
+          "max": "1",
+          "burst": null
+        },
+        "bullets": 1,
+        "ammo": 1,
+        "malfunction": null,
+        "blastRadius": null,
+        "price": {}
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 103000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "CoC7": {
+          "cocidFlag": {
+            "id": "i.weapon.apepi-serpent-of-night-venom-spit",
+            "lang": "en",
+            "priority": 1,
+            "eras": {
+              "invictus": true
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13",
+        "systemId": "CoC7",
+        "systemVersion": "0.10.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
   "effects": [],
   "flags": {
     "coc7-cthulhu-invictus": {
       "source": "invictus-bestiary",
-      "armorValue": "6-point scales.",
-      "attacks": [
-        "Fighting 85% \u2014 See Full Entry",
-        "Venom Spit 100% \u2014 See Full Entry",
-        "Gaze 50% \u2014 Special"
-      ],
-      "specialAbilities": [],
-      "skills": []
+      "bookPage": 75
     }
   },
   "prototypeToken": {

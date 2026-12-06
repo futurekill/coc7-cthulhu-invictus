@@ -8,6 +8,7 @@
  */
 
 const MODULE_ID = 'coc7-cthulhu-invictus';
+import { THEMES, THEME_STYLES, applyTheme } from './theme.js';
 
 export function registerSettings() {
 
@@ -97,6 +98,29 @@ export function registerSettings() {
     onChange: (value) => {
       Hooks.callAll(`${MODULE_ID}.settingChanged`, 'currencyUnit', value);
     }
+  });
+
+  // ── Display: Interface Theme (per player) ─────────────────────────────
+  game.settings.register(MODULE_ID, 'theme', {
+    name: game.i18n.localize('INVICTUS.Settings.Theme.Name'),
+    hint: game.i18n.localize('INVICTUS.Settings.Theme.Hint'),
+    scope: 'client',
+    config: true,
+    type: String,
+    default: 'default',
+    choices: Object.fromEntries(THEMES.map(t => [t, `INVICTUS.Theme.${t[0].toUpperCase()}${t.slice(1)}`])),
+    onChange: () => applyTheme()
+  });
+
+  game.settings.register(MODULE_ID, 'themeStyle', {
+    name: game.i18n.localize('INVICTUS.Settings.ThemeStyle.Name'),
+    hint: game.i18n.localize('INVICTUS.Settings.ThemeStyle.Hint'),
+    scope: 'client',
+    config: true,
+    type: String,
+    default: 'colours',
+    choices: Object.fromEntries(THEME_STYLES.map(s => [s, `INVICTUS.ThemeStyle.${s[0].toUpperCase()}${s.slice(1)}`])),
+    onChange: () => applyTheme()
   });
 }
 
