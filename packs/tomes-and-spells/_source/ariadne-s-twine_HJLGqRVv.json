@@ -12,12 +12,19 @@
     "source": "Grand Grimoire of Cthulhu Mythos Magic, p. 29; listed in the Invictus guide p. 66.",
     "castingTime": "See source",
     "costs": {
-      "hitPoints": "0",
-      "magicPoints": "0",
-      "others": "See source",
-      "sanity": "0",
-      "power": "0"
-    }
+      "hitPoints": "",
+      "magicPoints": "",
+      "others": "",
+      "sanity": "",
+      "power": ""
+    },
+    "costList": [
+      {
+        "config": "{\"prompt\":\"See source\"}",
+        "if": "",
+        "type": "additionalInformation"
+      }
+    ]
   },
   "effects": [],
   "folder": null,

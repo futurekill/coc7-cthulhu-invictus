@@ -33,6 +33,7 @@ Last full run: 2026-12-05 — Foundry 13.351, CoC7 9.2. Results under "Known fai
 | S2e | Weapons on an actor | Add all 33 weapons of the Weapons pack to a new character: each links to a skill (Throw, Ranged Weapons (…), Fighting (…); "Shield, Medium" → Fighting (Shield, Medium)). Bow ranges 60 / 120 / 240 yds. Target a token and attack with the Bow: a hit offers Roll damage (1D8 + half DB) and ammo goes 1 → 0. The Net hits for 0 damage without errors. The Rock card shows "Shots: 0/2". |
 | S2f | Tome reading (new character, World Era: Invictus) | Add The Book of Thoth, Animus of Grattidia and The First Scroll of Arax; run each one's initial reading. Cthulhu Mythos +1, +3, +3; Occult +5; Art/Craft (Potions) +5; Dream Lore +10 (CoC7 adds a missing skill). The Book of Thoth lists 5 spells. |
 | S2g | Reference spells and prices | Elder Sign opens with "Reference only", Casting Time and Other costs "See source", alternative name "Create Sign of Ancient Hyperborea (Elder Sign)". Barber shows "1–4 sestertii per visit". Journal "Rules Reference" has two pages. |
+| S2h | CoC7 update prompt | In a world that last ran an older version, CoC7's *Update required* prompt does not list this module. Before a release, remove `flags.coc7Model` locally, accept the update, and compare the packs before and after: nothing changes. |
 | S3 | Open every compendium window | All open with entries and icons; no 404s in the network log. |
 | S4 | Create a character, open the sheet | Sheet is "Cthulhu Invictus Investigator" (`InvictusCharacterSheet`, parent `CoC7ModelsActorCharacterSheetV3`). All CoC7 tabs (Skills, Combat, Gear & Cash, Backstory, Effects, Keeper) work. The Invictus helmet ribbon is at the top of the tab bar. |
 | S5 | Invictus tab | Roman name, Status, Infamy, Religion render. Status `150`→100, `-5`→0, `12.6`→13; social class and wealth follow. Values survive close/reopen and a page reload. Editing a CoC7 field while on the Invictus tab keeps the Invictus tab open. |
@@ -157,9 +158,9 @@ Test each rule on, then off. When off, its UI and commands must do nothing.
 
 ## Known failures (2026-12-05, Foundry 13.351 + CoC7 9.2)
 
-- **B1 fails (art).** 404s for `coc7-britannia-beyond/assets/icons/{bestiary,adventures}/default-*.webp`.
-- **B2 fails.** Each adventure pack holds 18–21 *empty* Adventure documents (one per NPC/item), not one
-  Adventure that contains them.
+- B1 and B2 pass with Britannia & Beyond 1.1.0 (2026-12-11).
+- S2, S2b, S2h pass (2026-12-11, spell costs): 394 documents, 0 invalid; 379 built, 0 values changed; CoC7's update
+  changed nothing; Animate Mummy shows "See source" and casts from an actor with no points taken.
 - **Vagabond starting coinage** (Status 0–9) is "1D6 sestertii". CoC7's money rows take fixed values only, so
   CoC7's Cash shows 0; the player rolls once and notes the result (setup description, Invictus tab).
 - **Wizard limits (CoC7):** the age field allows 15–89 (the book: 13–70, with its own age table p. 15); the

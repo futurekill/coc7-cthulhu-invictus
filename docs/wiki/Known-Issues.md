@@ -19,5 +19,7 @@ Version 0.5.2, Foundry 13.351, CoC7 9.2.
   instead), lists CoC7's "Street Vendor", and labels the Status range "Credit Rating".
 - Vagabond starting coinage is "1D6 sestertii": CoC7's money table takes fixed values, so Cash shows 0; roll once
   and note the result.
+- Spells copied from version 0.5.2 or earlier can show no cost on their Details tab. Add them again from the
+  compendium.
 - Skills already on an actor keep their old base and name. To update one, delete it and add it again.
 - CoC7's V3 characteristic boxes can clip two-digit values at narrow sheet widths.

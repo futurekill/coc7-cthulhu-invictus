@@ -7,13 +7,19 @@
   "system": {
     "castingTime": "See source",
     "costs": {
-      "hitPoints": "0",
-      "magicPoints": "0",
-      "others": "See source",
-      "sanity": "0",
-      "power": "0"
+      "hitPoints": "",
+      "magicPoints": "",
+      "others": "",
+      "sanity": "",
+      "power": ""
     },
-    "costList": [],
+    "costList": [
+      {
+        "config": "{\"prompt\":\"See source\"}",
+        "if": "",
+        "type": "additionalInformation"
+      }
+    ],
     "source": "Keeper Rulebook or Grand Grimoire (Keeper's choice); listed in the Invictus guide pp. 66–70.",
     "description": {
       "value": "<p><strong>Reference only.</strong> The Invictus guide names this spell in a tome but does not give its rules. Use the version in the Keeper Rulebook or the Grand Grimoire of Cthulhu Mythos Magic, or the Keeper's own; the parenthesis in the name, if any, says which standard spell it is.</p><p>Found in: Pnakotic Fragments (Hyperborean Version) (p. 70); The Pnakotica (Greek Version) (p. 70).</p>",

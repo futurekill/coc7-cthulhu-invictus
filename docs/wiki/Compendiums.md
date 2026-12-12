@@ -41,6 +41,7 @@ gives +4 Occult more on full study: add it by hand.
 
 The 14 Invictus spells point to their page in the *Grand Grimoire of Cthulhu Mythos Magic*. The 57 other tome
 spells are **Reference only**: the guide names them but gives no rules. Take the rules from the Keeper Rulebook or
-the Grand Grimoire. Their casting time and costs read "See source".
+the Grand Grimoire. The casting time and costs of all 71 spells read "See source": casting one posts its card but takes
+no magic points or Sanity. Apply the costs by hand.
 
 Artifacts are items with their full book text.

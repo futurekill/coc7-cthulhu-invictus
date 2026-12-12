@@ -4,6 +4,14 @@ All notable changes to the Cthulhu Invictus Foundry VTT module will be documente
 
 ## [Unreleased]
 
+### Fixed
+- The 71 spells use CoC7 9's cost list. Their cost still reads "See source"; it now shows on the spell's Details tab
+  without CoC7's data update.
+- CoC7 no longer shows its *Update required* prompt for this module after each new version. The manifest declares the
+  CoC7 9.0 data model (`flags.coc7Model`); CoC7's update changes nothing in the 394 compendium documents.
+  Spells already copied to an actor or the Items tab do not change. If such a copy shows no cost, add it again from the
+  compendium.
+
 ## [0.5.2] - 2026-12-06
 
 ### Fixed
