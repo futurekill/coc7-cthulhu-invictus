@@ -4,6 +4,8 @@ All notable changes to the Cthulhu Invictus Foundry VTT module will be documente
 
 ## [Unreleased]
 
+## [0.5.3] - 2026-12-12
+
 ### Fixed
 - The 71 spells use CoC7 9's cost list. Their cost still reads "See source"; it now shows on the spell's Details tab
   without CoC7's data update.
